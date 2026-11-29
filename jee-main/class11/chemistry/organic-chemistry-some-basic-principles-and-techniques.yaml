@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: organic-chemistry-some-basic-principles-and-techniques
+title: Organic Chemistry – Some Basic Principles and Techniques
+order: 9
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

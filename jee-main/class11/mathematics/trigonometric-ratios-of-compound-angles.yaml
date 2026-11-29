@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: trigonometric-ratios-of-compound-angles
+title: Trigonometric Ratios of Compound Angles
+order: 7
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: scalar-or-dot-product
+title: Scalar or Dot Product
+order: 23
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: kinetic-theory-of-gases
+title: Kinetic Theory of Gases
+order: 13
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

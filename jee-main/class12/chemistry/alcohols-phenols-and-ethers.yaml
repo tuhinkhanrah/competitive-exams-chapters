@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: alcohols-phenols-and-ethers
+title: Alcohols, Phenols and Ethers
+order: 8
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

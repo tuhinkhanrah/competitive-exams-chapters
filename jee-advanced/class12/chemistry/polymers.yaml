@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: polymers
+title: Polymers
+order: 15
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

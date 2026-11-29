@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: semiconductor-electronics-materials-devices-and-simple-circuits
+title: 'Semiconductor Electronics: Materials, Devices And Simple Circuits'
+order: 14
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.

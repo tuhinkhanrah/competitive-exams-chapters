@@ -1,0 +1,389 @@
+schema_version: 1
+document_type: ncert-exemplar-crosswalk
+source_set: ncert
+scope: chapter-association
+notes:
+  - Match chapter topics within the same class and subject, not chapter numbers.
+  - Different language-specific question counts do not invalidate a mapping.
+  - Chapter association does not certify every old question against the current exam syllabus.
+  - The ncert source set is NEET syllabus-aligned and may intentionally include old NCERT chapters omitted from newer textbooks.
+  - P-block supplementation is intended for both Class 11 and Class 12; add the Class 12 association when its source PDF is present.
+mappings:
+  - chapter: neet-ug:ncert:class11:physics:keph101
+    title: Units and Measurement
+    exemplar_sources: [class11:physics:keep302]
+    exemplar_title: Units and Measurements
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph102
+    title: Motion in a Straight Line
+    exemplar_sources: [class11:physics:keep303]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph103
+    title: Motion in a Plane
+    exemplar_sources: [class11:physics:keep304]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph104
+    title: Laws of Motion
+    exemplar_sources: [class11:physics:keep305]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph105
+    title: Work, Energy and Power
+    exemplar_sources: [class11:physics:keep306]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph106
+    title: Systems of Particles and Rotational Motion
+    exemplar_sources: [class11:physics:keep307]
+    exemplar_title: System of Particles and Rotational Motion
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph107
+    title: Gravitation
+    exemplar_sources: [class11:physics:keep308]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph201
+    title: Mechanical Properties of Solids
+    exemplar_sources: [class11:physics:keep309]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph202
+    title: Mechanical Properties of Fluids
+    exemplar_sources: [class11:physics:keep310]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph203
+    title: Thermal Properties of Matter
+    exemplar_sources: [class11:physics:keep311]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph204
+    title: Thermodynamics
+    exemplar_sources: [class11:physics:keep312]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph205
+    title: Kinetic Theory
+    exemplar_sources: [class11:physics:keep313]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph206
+    title: Oscillations
+    exemplar_sources: [class11:physics:keep314]
+    status: matched
+  - chapter: neet-ug:ncert:class11:physics:keph207
+    title: Waves
+    exemplar_sources: [class11:physics:keep315]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech101
+    title: Some Basic Concepts of Chemistry
+    exemplar_sources: [class11:chemistry:keep501]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech102
+    title: Structure of Atom
+    exemplar_sources: [class11:chemistry:keep502]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech103
+    title: Classification of Elements and Periodicity in Properties
+    exemplar_sources: [class11:chemistry:keep503]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech104
+    title: Chemical Bonding and Molecular Structure
+    exemplar_sources: [class11:chemistry:keep504]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech105
+    title: Thermodynamics
+    exemplar_sources: [class11:chemistry:keep506]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech106
+    title: Equilibrium
+    exemplar_sources: [class11:chemistry:keep507]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech201
+    title: Redox Reactions
+    exemplar_sources: [class11:chemistry:keep508]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech202
+    title: Organic Chemistry - Some Basic Principles and Techniques
+    exemplar_sources: [class11:chemistry:keep512]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech203
+    title: Hydrocarbons
+    exemplar_sources: [class11:chemistry:keep513]
+    status: matched
+  - chapter: neet-ug:ncert:class11:chemistry:kech204
+    title: The p-Block Elements
+    exemplar_sources: [class11:chemistry:keep511]
+    status: matched
+    reason: Confirmed intentional NEET syllabus supplement copied from old NCERT because newer textbooks omit this chapter.
+  - chapter: neet-ug:ncert:class11:biology:kebo101
+    title: The Living World
+    exemplar_sources: [class11:biology:keep401]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo102
+    title: Biological Classification
+    exemplar_sources: [class11:biology:keep402]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo103
+    title: Plant Kingdom
+    exemplar_sources: [class11:biology:keep403]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo104
+    title: Animal Kingdom
+    exemplar_sources: [class11:biology:keep404]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo105
+    title: Morphology of Flowering Plants
+    exemplar_sources: [class11:biology:keep405]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo106
+    title: Anatomy of Flowering Plants
+    exemplar_sources: [class11:biology:keep406]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo107
+    title: Structural Organisation in Animals
+    exemplar_sources: [class11:biology:keep407]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo108
+    title: 'Cell: The Unit of Life'
+    exemplar_sources: [class11:biology:keep408]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo109
+    title: Biomolecules
+    exemplar_sources: [class11:biology:keep409]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo110
+    title: Cell Cycle and Cell Division
+    exemplar_sources: [class11:biology:keep410]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo111
+    title: Photosynthesis in Higher Plants
+    exemplar_sources: [class11:biology:keep413]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo112
+    title: Respiration in Plants
+    exemplar_sources: [class11:biology:keep414]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo113
+    title: Plant Growth and Development
+    exemplar_sources: [class11:biology:keep415]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo114
+    title: Breathing and Exchange of Gases
+    exemplar_sources: [class11:biology:keep417]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo115
+    title: Body Fluids and Circulation
+    exemplar_sources: [class11:biology:keep418]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo116
+    title: Excretory Products and Their Elimination
+    exemplar_sources: [class11:biology:keep419]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo117
+    title: Locomotion and Movement
+    exemplar_sources: [class11:biology:keep420]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo118
+    title: Neural Control and Coordination
+    exemplar_sources: [class11:biology:keep421]
+    status: matched
+  - chapter: neet-ug:ncert:class11:biology:kebo119
+    title: Chemical Coordination and Integration
+    exemplar_sources: [class11:biology:keep422]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph101
+    title: Electric Charges and Fields
+    exemplar_sources: [class12:physics:leep101]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph102
+    title: Electrostatic Potential and Capacitance
+    exemplar_sources: [class12:physics:leep102]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph103
+    title: Current Electricity
+    exemplar_sources: [class12:physics:leep103]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph104
+    title: Moving Charges and Magnetism
+    exemplar_sources: [class12:physics:leep104]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph105
+    title: Magnetism and Matter
+    exemplar_sources: [class12:physics:leep105]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph106
+    title: Electromagnetic Induction
+    exemplar_sources: [class12:physics:leep106]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph107
+    title: Alternating Current
+    exemplar_sources: [class12:physics:leep107]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph108
+    title: Electromagnetic Waves
+    exemplar_sources: [class12:physics:leep108]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph201
+    title: Ray Optics and Optical Instruments
+    exemplar_sources: [class12:physics:leep109]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph202
+    title: Wave Optics
+    exemplar_sources: [class12:physics:leep110]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph203
+    title: Dual Nature of Radiation and Matter
+    exemplar_sources: [class12:physics:leep111]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph204
+    title: Atoms
+    exemplar_sources: [class12:physics:leep112]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph205
+    title: Nuclei
+    exemplar_sources: [class12:physics:leep113]
+    status: matched
+  - chapter: neet-ug:ncert:class12:physics:leph206
+    title: 'Semiconductor Electronics: Materials, Devices and Simple Circuits'
+    exemplar_sources: [class12:physics:leep114]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech101
+    title: Solutions
+    exemplar_sources: [class12:chemistry:leep502]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech102
+    title: Electrochemistry
+    exemplar_sources: [class12:chemistry:leep503]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech103
+    title: Chemical Kinetics
+    exemplar_sources: [class12:chemistry:leep504]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech107
+    title: The p-Block Elements
+    exemplar_sources: [class12:chemistry:leep507]
+    status: matched
+    reason: The added Class 12 p-block chapter and Exemplar cover groups 15 to 18.
+  - chapter: neet-ug:ncert:class12:chemistry:lech104
+    title: The d- and f-Block Elements
+    exemplar_sources: [class12:chemistry:leep508]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech105
+    title: Coordination Compounds
+    exemplar_sources: [class12:chemistry:leep509]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech201
+    title: Haloalkanes and Haloarenes
+    exemplar_sources: [class12:chemistry:leep510]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech202
+    title: Alcohols, Phenols and Ethers
+    exemplar_sources: [class12:chemistry:leep511]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech203
+    title: Aldehydes, Ketones and Carboxylic Acids
+    exemplar_sources: [class12:chemistry:leep512]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech204
+    title: Amines
+    exemplar_sources: [class12:chemistry:leep513]
+    status: matched
+  - chapter: neet-ug:ncert:class12:chemistry:lech205
+    title: Biomolecules
+    exemplar_sources: [class12:chemistry:leep514]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo101
+    title: Sexual Reproduction in Flowering Plants
+    exemplar_sources: [class12:biology:leep402]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo102
+    title: Human Reproduction
+    exemplar_sources: [class12:biology:leep403]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo103
+    title: Reproductive Health
+    exemplar_sources: [class12:biology:leep404]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo104
+    title: Principles of Inheritance and Variation
+    exemplar_sources: [class12:biology:leep405]
+    exemplar_title: Principle of Inheritance and Variation
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo105
+    title: Molecular Basis of Inheritance
+    exemplar_sources: [class12:biology:leep406]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo106
+    title: Evolution
+    exemplar_sources: [class12:biology:leep407]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo107
+    title: Human Health and Disease
+    exemplar_sources: [class12:biology:leep408]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo108
+    title: Microbes in Human Welfare
+    exemplar_sources: [class12:biology:leep410]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo109
+    title: Biotechnology - Principles and Processes
+    exemplar_sources: [class12:biology:leep411]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo110
+    title: Biotechnology and Its Applications
+    exemplar_sources: [class12:biology:leep412]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo111
+    title: Organisms and Populations
+    exemplar_sources: [class12:biology:leep413]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo112
+    title: Ecosystem
+    exemplar_sources: [class12:biology:leep414]
+    status: matched
+  - chapter: neet-ug:ncert:class12:biology:lebo113
+    title: Biodiversity and Conservation
+    exemplar_sources: [class12:biology:leep415]
+    status: matched
+unmapped_exemplars:
+  - exemplar: class11:biology:keep411
+    title: Transport in Plants
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:biology:keep412
+    title: Mineral Nutrition
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:biology:keep416
+    title: Digestion and Absorption
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:chemistry:keep505
+    title: States of Matter
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:chemistry:keep509
+    title: Hydrogen
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:chemistry:keep510
+    title: The s-Block Elements
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class11:chemistry:keep514
+    title: Environmental Chemistry
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:biology:leep401
+    title: Reproduction in Organisms
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:biology:leep409
+    title: Strategies for Enhancement in Food Production
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:biology:leep416
+    title: Environmental Issues
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:chemistry:leep501
+    title: Solid State
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:chemistry:leep505
+    title: Surface Chemistry
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:chemistry:leep506
+    title: General Principles and Processes of Isolation of Elements
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:chemistry:leep515
+    title: Polymers
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:chemistry:leep516
+    title: Chemistry in Everyday Life
+    reason: No standalone counterpart in the selected ncert source set.
+  - exemplar: class12:physics:leep115
+    title: Communication Systems
+    reason: No standalone counterpart in either local textbook source set.

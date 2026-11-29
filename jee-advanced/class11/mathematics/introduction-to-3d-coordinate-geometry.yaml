@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: introduction-to-3d-coordinate-geometry
+title: Introduction to 3D coordinate geometry
+order: 29
+placeholder: true
+topics: []
+exclusions:
+- Production course chapter title only; topics and official syllabus coverage require
+  review.
