@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: sets
 title: Sets
-order: 1
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Sets
+      subtopics:
+        - Set concepts, types, subsets and power sets
+        - Complement, union, intersection, difference and symmetric difference
+        - Venn diagrams and De Morgan's laws
+        - Inclusion-exclusion formula for up to three sets
+        - Cartesian products of sets

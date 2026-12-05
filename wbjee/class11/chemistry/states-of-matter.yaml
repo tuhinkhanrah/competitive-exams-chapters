@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: states-of-matter
 title: States of Matter
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Gases
+    subtopics:
+      - Kinetic theory of gas, molecular speeds, Dalton's law of partial pressure, Graham's
+        law, deviation from ideal behaviour and van der Waals' equation of state, liquefaction
+        of gases, critical parameters
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

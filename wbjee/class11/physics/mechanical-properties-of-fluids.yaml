@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: mechanical-properties-of-fluids
 title: Mechanical Properties of Fluids
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: Fluid Pressure
+    subtopics:
+      - Pressure due to a fluid column, buoyancy, Pascal's law, effect of gravity on
+        fluid pressure
+  - title: Surface Tension
+    subtopics:
+      - Surface energy, phenomena involving surface tension, excess pressure, application
+        of surface tension for drops and bubbles, angle of contact, and capillary rise
+  - title: Viscosity
+    subtopics:
+      - Coefficient of viscosity, streamline & turbulent motion, Reynolds' number, Stokes'
+        law, terminal velocity, Bernoulli's theorem and its applications
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

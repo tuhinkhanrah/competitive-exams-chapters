@@ -2,9 +2,21 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-d-and-f-block-elements
 title: The d-and f-Block Elements
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Transition Elements (d-block)
+    subtopics:
+      - General introduction, electronic configuration, occurrence and characteristics,
+        general trends in properties of first-row transition elements (physical properties,
+        ionization enthalpy, oxidation states, atomic radii, colour, catalytic behaviour,
+        magnetic properties, complex formation, interstitial compounds, alloy formation).
+        Preparation, properties, and uses of $K_2Cr_2O_7$ and $KMnO_4$
+  - title: Inner Transition Elements (f-block)
+    subtopics: []
+  - title: d and f-BLOCK ELEMENTS
+    subtopics:
+      - 'Lanthanoids: Electronic configuration, oxidation states, Lanthanoid contraction'
+      - 'Actinoids: Electronic configuration and oxidation states'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: matrices
+title: Matrices
+placeholder: false
+topics:
+    - title: Matrices
+      subtopics:
+        - Matrices, their orders, types and algebra
+        - Addition, scalar multiplication and multiplication of matrices

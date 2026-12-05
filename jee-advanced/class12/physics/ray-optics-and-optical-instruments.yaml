@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: ray-optics-and-optical-instruments
 title: Ray Optics and Optical Instruments
-order: 9
 placeholder: true
-topics: []
+topics:
+  - title: Ray Optics
+    subtopics:
+      - Rectilinear propagation of light
+      - Reflection and refraction at plane and spherical surfaces
+      - Total internal reflection
+      - Deviation and dispersion of light by a prism
+      - Thin lenses
+      - Combinations of mirrors and thin lenses
+      - Magnification
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

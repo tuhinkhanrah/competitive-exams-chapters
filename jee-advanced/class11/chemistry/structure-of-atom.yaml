@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: structure-of-atom
 title: Structure of Atom
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Atomic Structure
+    subtopics:
+      - Bohr model, spectrum of hydrogen atom
+      - Wave-particle duality, de Broglie hypothesis
+      - Uncertainty principle
+      - 'Qualitative quantum mechanical picture of hydrogen atom: Energies, quantum
+        numbers, wave function and probability density (plots only), shapes of $s, p$
+        and $d$ orbitals'
+      - Aufbau principle
+      - Pauli's exclusion principle and Hund's rule
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

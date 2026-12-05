@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: coordination-compounds
 title: Coordination Compounds
-order: 9
 placeholder: true
-topics: []
+topics:
+  - title: Coordination Compounds
+    subtopics:
+      - Werner's theory
+      - Nomenclature, cis-trans and ionization isomerism, hybridization and geometries
+        (linear, tetrahedral, square planar and octahedral) of mononuclear coordination
+        compounds
+      - Bonding [VBT and CFT (octahedral and tetrahedral fields)]
+      - Magnetic properties (spin-only) and colour of $3d$-series coordination compounds
+      - Ligands and spectrochemical series
+      - Stability
+      - Importance and applications
+      - Metal carbonyls
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

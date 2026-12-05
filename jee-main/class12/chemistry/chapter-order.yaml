@@ -1,0 +1,15 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - solutions
+  - electrochemistry
+  - chemical-kinetics
+  - the-p-block-elements-group-15-18
+  - the-d-and-f-block-elements
+  - coordination-compounds
+  - haloalkanes-and-haloarenes
+  - alcohols-phenols-and-ethers
+  - aldehydes-ketones-and-carboxylic-acids
+  - amines
+  - biomolecules
+  - principles-related-to-practical-chemistry

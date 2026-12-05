@@ -2,9 +2,23 @@ schema_version: 1
 document_type: chapter-syllabus
 id: electrostatic-potential-and-capacitance
 title: Electrostatic Potential and Capacitance
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Electric Potential
+    subtopics:
+      - 'Electric potential, potential difference, relation between electric field intensity
+        and potential, electric potential: due to a point charge, a dipole and a system
+        of point charges, equipotential surface and its properties, electrical potential
+        energy of a system of two-point charges and of an electric dipole in an electrostatic
+        field'
+  - title: Capacitors
+    subtopics:
+      - Conductors and insulators, free charges and bound charges inside a conductor.
+        Dielectrics and electric polarization. Capacitors and capacitance, combination
+        of capacitors in series and in parallel. Capacitance of parallel plate capacitors
+        with or without a dielectric medium between the plates. Capacitances of solid
+        and hollow spherical capacitors. Energy stored in a capacitor. Examples of capacitors
+        in daily life (qualitative ideas)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

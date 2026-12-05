@@ -2,9 +2,22 @@ schema_version: 1
 document_type: chapter-syllabus
 id: thermal-properties-of-matter
 title: Thermal Properties of Matter
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: Heat & Thermal Physics
+    subtopics:
+      - Heat & temperature, thermal expansion of solids, liquids & gases, ideal gas
+        laws, isothermal & adiabatic processes
+      - anomalous expansion of water & its effects, specific heat capacity
+      - Black body radiation, Kirchhoff's law, thermal conductivity, Newton's law of
+        cooling, Wien's displacement law, Stefan's law and Boltzmann's correction
+  - title: Calorimetry
+    subtopics:
+      - Change of state, specific latent heat capacity
+  - title: Heat Transfer
+    subtopics:
+      - Conduction, convection and radiation, conduction of heat through slabs in series
+        and parallel combination and the idea of equivalent thermal conductance
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

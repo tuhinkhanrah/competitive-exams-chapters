@@ -1,0 +1,13 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: three-dimensional-geometry
+title: Three Dimensional Geometry
+placeholder: false
+topics:
+    - title: Three-dimensional analytical geometry
+      subtopics:
+        - Distance, direction ratios and direction cosines
+        - Equations of lines and planes
+        - Angles between lines, planes and a line and a plane
+        - Distance of a point from a plane; skew and coplanar lines
+        - Shortest distance between two lines

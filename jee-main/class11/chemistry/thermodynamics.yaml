@@ -2,9 +2,23 @@ schema_version: 1
 document_type: chapter-syllabus
 id: thermodynamics
 title: Thermodynamics
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: CHEMICAL THERMODYNAMICS
+    subtopics:
+      - 'Fundamentals: System and surroundings, extensive and intensive properties,
+        state functions, entropy, types of processes'
+  - title: First Law of Thermodynamics
+    subtopics:
+      - Concept of work, heat, internal energy, and enthalpy, heat capacity, molar heat
+        capacity, Hess's law of constant heat summation. Enthalpies of bond dissociation,
+        combustion, formation, atomization, sublimation, phase transition, hydration,
+        ionization, and solution
+  - title: Second Law of Thermodynamics
+    subtopics:
+      - Spontaneity of processes, $\Delta S$ of universe and $\Delta G$ of system as
+        criteria for spontaneity. Standard Gibbs energy change ($\Delta G^\circ$) and
+        equilibrium constant
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

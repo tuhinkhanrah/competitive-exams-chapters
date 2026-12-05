@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: ray-optics-and-optical-instruments
 title: Ray Optics and Optical Instruments
-order: 9
 placeholder: true
-topics: []
+topics:
+  - title: Optics I (Ray Optics)
+    subtopics:
+      - 'Reflection of light, spherical mirrors, mirror formula. Refraction of light,
+        total internal reflection & its applications, optical fibres, refraction at
+        spherical surfaces, lenses, thin lens formula, lens maker''s formula. Newton''s
+        relation: Displacement method to find position of images (conjugate points),
+        Magnification, power of a lens, combination of thin lenses in contact, combination
+        of a lens & a mirror'
+      - Refraction and dispersion of light through a prism
+      - optical instruments, image formation & accommodation, correction of eye defects
+        (myopia, hypermetropia) using lenses, microscopes & astronomical telescopes
+        (reflecting & refracting) & their magnifying powers
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

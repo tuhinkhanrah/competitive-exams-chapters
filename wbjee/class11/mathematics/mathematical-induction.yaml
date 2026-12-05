@@ -2,9 +2,10 @@ schema_version: 1
 document_type: chapter-syllabus
 id: mathematical-induction
 title: Mathematical Induction
-order: 12
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Mathematical induction
+      subtopics:
+        - Principle of mathematical induction
+        - Induction proofs for sums of squares and cubes
+        - Induction proofs of divisibility properties

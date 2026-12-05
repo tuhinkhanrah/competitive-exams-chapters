@@ -2,9 +2,22 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alcohols-phenols-and-ethers
 title: Alcohols, Phenols and Ethers
-order: 8
 placeholder: true
-topics: []
+topics:
+  - title: ORGANIC COMPOUNDS CONTAINING OXYGEN
+    subtopics:
+      - 'General methods of preparation, properties, reactions, and uses of:'
+  - title: Alcohols
+    subtopics:
+      - Identification of primary, secondary, tertiary alcohols
+      - mechanism of dehydration
+  - title: Phenols
+    subtopics:
+      - Acidic nature, electrophilic substitution reactions (halogenation, nitration,
+        sulphonation), Reimer-Tiemann reaction
+  - title: Ethers
+    subtopics:
+      - Structure and properties
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

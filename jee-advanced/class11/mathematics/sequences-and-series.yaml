@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: sequences-and-series
+title: Sequences and Series
+placeholder: false
+topics:
+    - title: Sequences and series
+      subtopics:
+        - Arithmetic and geometric progressions and arithmetic and geometric means
+        - Sums of finite arithmetic and geometric progressions
+        - Infinite geometric series
+        - Sums of the first n natural numbers and of their squares and cubes

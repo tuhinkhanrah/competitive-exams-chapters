@@ -1,0 +1,16 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - electric-charges-and-fields
+  - electrostatic-potential-and-capacitance
+  - current-electricity
+  - moving-charges-and-magnetism
+  - magnetism-and-matter
+  - electromagnetic-induction
+  - alternating-current
+  - electromagnetic-waves
+  - ray-optics-and-optical-instruments
+  - wave-optics
+  - dual-nature-of-radiation-and-matter
+  - atoms
+  - nuclei

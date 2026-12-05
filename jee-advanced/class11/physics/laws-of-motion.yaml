@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: laws-of-motion
 title: Laws of Motion
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Laws of Motion & Work
+    subtopics:
+      - Newton's laws of motion
+      - Inertial and uniformly accelerated frames of reference
+      - Static and dynamic friction
+      - Conservation of linear momentum and mechanical energy
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

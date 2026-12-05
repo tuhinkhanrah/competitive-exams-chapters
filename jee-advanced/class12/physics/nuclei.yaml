@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: nuclei
 title: Nuclei
-order: 13
 placeholder: true
-topics: []
+topics:
+  - title: Modern Physics
+    subtopics:
+      - Atomic nucleus
+      - $\alpha, \beta$ and $\gamma$ radiations
+      - Law of radioactive decay
+      - Decay constant
+      - Half-life and mean life
+      - Binding energy and its calculation
+      - Fission and fusion processes
+      - Energy calculation in these processes
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

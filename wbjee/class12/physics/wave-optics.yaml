@@ -2,9 +2,24 @@ schema_version: 1
 document_type: chapter-syllabus
 id: wave-optics
 title: Wave Optics
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: Optics II (Wave Optics)
+    subtopics:
+      - Wavefront and Huygens' principle, reflection and refraction of a plane wave
+        at a plane surface using Huygens' principle
+      - Resolving power of microscope and astronomical telescope
+      - Polarisation, plane polarised light. Brewster's law, uses of plane-polarised
+        light and polaroid
+      - Scattering of light - blue colour of sky as an elementary example of Raman effect
+  - title: Interference
+    subtopics:
+      - Interference of monochromatic light by double slits, Young's experiment, conditions
+        for sustained interference, coherent sources, conditions of maxima and minima
+        in terms of path difference and phase difference, expression for fringe width
+  - title: Diffraction
+    subtopics:
+      - Fraunhofer diffraction due to a single slit, width of central maximum
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

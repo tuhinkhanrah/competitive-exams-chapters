@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: classification-of-elements-and-periodicity-in-properties
 title: Classification of Elements and Periodicity in Properties
-order: 3
 placeholder: true
-topics: []
+topics:
+  - title: CLASSIFICATION OF ELEMENTS AND PERIODICITY IN PROPERTIES
+    subtopics:
+      - Modern periodic law and present form of periodic table, s, p, d, and f block
+        elements
+      - 'Periodic trends in properties: atomic and ionic radii, ionization enthalpy,
+        electron gain enthalpy, valence, oxidation states, chemical reactivity'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

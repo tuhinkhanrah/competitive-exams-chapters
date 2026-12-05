@@ -2,9 +2,19 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-bonding-and-molecular-structure
 title: Chemical Bonding and Molecular Structure
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Chemical Bonding and Molecular Structure
+    subtopics:
+      - Valence electrons, ionic bond, bond parameters, covalent bond, Lewis structure,
+        formal charge, polar character of covalent bond, covalent character of ionic
+        bond, valence bond theory, resonance, geometry of covalent molecules, VSEPR
+        theory, concept of hybridization involving s, p and d orbitals and shapes of
+        some simple molecules
+      - Intermolecular interactions (dipolar interactions, London dispersion forces,
+        van der Waals' interactions), intra- and intermolecular hydrogen bonding
+      - Molecular orbital theory of homonuclear diatomic molecules ($H_2, He_2, O_2,
+        N_2, F_2$ - qualitative idea only)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

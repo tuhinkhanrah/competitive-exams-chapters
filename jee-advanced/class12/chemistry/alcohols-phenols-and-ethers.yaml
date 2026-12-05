@@ -2,9 +2,29 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alcohols-phenols-and-ethers
 title: Alcohols, Phenols and Ethers
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: Phenols
+    subtopics:
+      - Physical properties
+      - Preparation, Electrophilic substitution reactions of phenol (halogenation, nitration,
+        sulphonation)
+      - Reimer-Tiemann reaction, Kolbe reaction
+      - Esterification
+      - Etherification
+      - Aspirin synthesis
+      - Oxidation and reduction reactions of phenol
+  - title: Alcohols
+    subtopics:
+      - Physical properties
+      - 'Reactions: esterification, dehydration (formation of alkenes and ethers)'
+      - 'Reactions with: sodium, phosphorus halides, $\text{ZnCl}_2$/concentrated $\text{HCl}$,
+        thionyl chloride'
+      - Conversion of alcohols into aldehydes, ketones and carboxylic acids
+  - title: Ethers
+    subtopics:
+      - Preparation by Williamson's synthesis
+      - C-O bond cleavage reactions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

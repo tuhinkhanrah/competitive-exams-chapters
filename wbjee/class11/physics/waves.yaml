@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: waves
 title: Waves
-order: 15
 placeholder: true
-topics: []
+topics:
+  - title: Waves
+    subtopics:
+      - Wave motion, equation for progressive wave, longitudinal & transverse waves,
+        sound waves. Newton's formula & Laplace's correction, factors affecting the
+        velocity of sound in air, principles of superposition of waves, reflection of
+        waves, standing waves in strings & organ pipes, fundamental mode, harmonics
+        & overtones, beats, Doppler effect of sound
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

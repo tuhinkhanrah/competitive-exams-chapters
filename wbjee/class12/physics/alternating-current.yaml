@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alternating-current
 title: Alternating Current
-order: 7
 placeholder: true
-topics: []
+topics:
+  - title: Alternating Current
+    subtopics:
+      - 'Peak and RMS values of alternating current/voltage, reactance and impedance.
+        Concept of phasor diagram: only resistive circuit, only inductive circuit, only
+        capacitive circuit. LR circuit, CR circuit, and LCR series circuit, resonance.
+        LC oscillator (qualitative idea only). Power in an AC circuit, power factor
+        in an AC circuit, wattless current. AC generator and transformer'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,19 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-s-block-elements
 title: The s-Block Elements
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: s-Block Elements
+    subtopics:
+      - Alkali and alkaline earth metals - reactivity towards air, water, dihydrogen,
+        halogens, acids
+      - their reducing nature including solutions in liquid ammonia
+      - uses of these elements
+      - general characteristics of their oxides, hydroxides, halides, salts of oxoacids
+      - anomalous behaviour of lithium and beryllium
+      - preparation, properties, and uses of compounds of sodium (sodium carbonate,
+        sodium chloride, sodium hydroxide, sodium hydrogen carbonate) and calcium (calcium
+        oxide, calcium hydroxide, calcium carbonate, calcium sulphate)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

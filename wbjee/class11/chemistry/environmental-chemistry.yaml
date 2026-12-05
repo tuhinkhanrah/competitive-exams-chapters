@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: environmental-chemistry
 title: Environmental Chemistry
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Environmental Chemistry
+    subtopics:
+      - 'Environmental pollution: air, water and soil pollution (causes and effects),
+        primary and secondary pollutants (solid and liquid), chemical reactions in atmosphere,
+        smog, pollution due to industrial wastes, solid waste management, SPM, RSPM,
+        green chemistry as an alternative tool for reducing pollution. Water preservation
+        and protection. Strategy for control of environmental pollution'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-s-block-elements
 title: The s-Block Elements
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: s-Block Elements (Group 1 and Group 2 Elements)
+    subtopics:
+      - Electronic configuration, occurrence, trends in the variation of properties
+        (ionization enthalpy, atomic and ionic radii), trends in chemical reactivity
+        with oxygen, water, hydrogen and halogens, hydrides (ionic, covalent and interstitial),
+        hydrogen peroxide (preparation, properties, structure & use), hydrogen as a
+        fuel. Biological importance of Na, K, Mg, and Ca
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

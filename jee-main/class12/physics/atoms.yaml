@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: atoms
 title: Atoms
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Atoms
+    subtopics:
+      - Alpha-particle scattering experiment, Rutherford's model of atom, Bohr model,
+        energy levels, hydrogen spectrum
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

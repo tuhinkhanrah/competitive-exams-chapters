@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: current-electricity
 title: Current Electricity
-order: 3
 placeholder: true
-topics: []
+topics:
+  - title: Current Electricity
+    subtopics:
+      - Electric current, drift velocity, mobility and their relation with electric
+        current, Ohm's law, electrical resistance, I-V characteristics of Ohmic and
+        non-ohmic conductors
+      - Electrical energy and power, electrical resistivity and conductivity, series
+        and parallel combinations of resistors, temperature dependence of resistance
+      - Internal resistance, potential difference, and emf of a cell, combination of
+        cells in series and parallel
+      - Kirchhoff's laws and their applications, Wheatstone bridge, Metre Bridge
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

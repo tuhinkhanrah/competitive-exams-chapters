@@ -2,9 +2,16 @@ schema_version: 1
 document_type: chapter-syllabus
 id: environmental-chemistry
 title: Environmental Chemistry
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Environmental Chemistry
+    subtopics:
+      - Atmospheric pollution
+      - water pollution
+      - soil pollution
+      - industrial waste
+      - strategies to control environmental pollution
+      - green chemistry
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

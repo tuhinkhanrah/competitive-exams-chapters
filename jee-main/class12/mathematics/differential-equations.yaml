@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: differential-equations
 title: Differential Equations
-order: 22
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Ordinary differential equations
+      subtopics:
+        - Order and degree of an ordinary differential equation
+        - Solutions by separation of variables
+        - Homogeneous differential equations
+        - Linear first-order equations dy/dx + p(x)y = q(x)

@@ -2,9 +2,10 @@ schema_version: 1
 document_type: chapter-syllabus
 id: statistics
 title: Statistics
-order: 33
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Statistics
+      subtopics:
+        - Mean, median and mode for grouped and ungrouped data
+        - Standard deviation, variance and mean deviation for grouped and ungrouped data
+        - Measures of dispersion

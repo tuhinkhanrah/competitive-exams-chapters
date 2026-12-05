@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: vector-algebra
+title: Vector Algebra
+placeholder: false
+topics:
+    - title: Vector algebra
+      subtopics:
+        - Vectors and scalars; addition and components in two and three dimensions
+        - Scalar (dot) product and vector (cross) product

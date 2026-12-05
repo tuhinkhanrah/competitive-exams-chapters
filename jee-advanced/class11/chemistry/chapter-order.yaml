@@ -1,0 +1,17 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - some-basic-concepts-of-chemistry
+  - structure-of-atom
+  - classification-of-elements-and-periodicity-in-properties
+  - chemical-bonding-and-molecular-structure
+  - states-of-matter-gases-and-liquids
+  - thermodynamics
+  - equilibrium
+  - redox-reactions
+  - hydrogen
+  - the-s-block-elements
+  - the-p-block-elements-group-13-14
+  - organic-chemistry-some-basic-principles-and-techniques
+  - hydrocarbons
+  - environmental-chemistry

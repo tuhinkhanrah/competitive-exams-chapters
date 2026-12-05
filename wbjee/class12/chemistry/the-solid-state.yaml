@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-solid-state
 title: The Solid State
-order: 1
 placeholder: true
-topics: []
+topics:
+  - title: Solids
+    subtopics:
+      - Classification of solids (molecular, ionic, covalent and metallic solids), amorphous
+        and crystalline solids, unit cell in 2D and 3D lattices, packing efficiency,
+        calculation of density of unit cell, packing in solids, voids, number of atoms
+        per unit cell in a cubic unit cell, point defects
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

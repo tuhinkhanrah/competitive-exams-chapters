@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: kinetic-theory-of-gases
 title: Kinetic Theory of Gases
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Thermal Physics
+    subtopics:
+      - Ideal gas laws
+      - Specific heats ($C_v$ and $C_p$ for monoatomic and diatomic gases)
+      - Isothermal and adiabatic processes, bulk modulus of gases
+      - First law of thermodynamics and its applications (only for ideal gases)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

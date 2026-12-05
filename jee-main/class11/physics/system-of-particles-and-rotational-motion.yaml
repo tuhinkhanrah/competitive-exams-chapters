@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: system-of-particles-and-rotational-motion
 title: System of Particles and Rotational Motion
-order: 6
 placeholder: true
-topics: []
+topics:
+  - title: Rotational Motion
+    subtopics:
+      - Centre of mass of a two-particle system, centre of mass of a rigid body
+      - Basic concepts of rotational motion, moment of a force, torque, angular momentum,
+        conservation of angular momentum and its applications
+      - Moment of inertia, radius of gyration, values of moments of inertia for simple
+        geometrical objects, parallel and perpendicular axes theorems and their applications
+      - Equilibrium of rigid bodies, rigid body rotation and equations of rotational
+        motion, comparison of linear and rotational motions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

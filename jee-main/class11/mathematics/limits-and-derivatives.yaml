@@ -1,0 +1,15 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: limits-and-derivatives
+title: Limits and Derivatives
+placeholder: false
+topics:
+    - title: Functions, limits and differentiation
+      subtopics:
+        - Real-valued functions and algebra of functions
+        - Polynomial, rational, trigonometric, logarithmic and exponential functions
+        - Inverse functions and graphs of simple functions
+        - Limits, continuity and differentiability
+        - Sum, difference, product and quotient rules
+        - Derivatives of trigonometric, inverse trigonometric, logarithmic, exponential, composite and implicit functions
+        - Derivatives up to order two

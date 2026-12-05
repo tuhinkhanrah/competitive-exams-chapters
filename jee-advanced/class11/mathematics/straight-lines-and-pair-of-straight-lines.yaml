@@ -1,0 +1,13 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: straight-lines-and-pair-of-straight-lines
+title: Straight Lines and Pair of Straight Lines
+placeholder: false
+topics:
+    - title: Two-dimensional analytical geometry
+      subtopics:
+        - Cartesian coordinates, distance and section formulae; shift of origin
+        - Straight lines in different forms, angles, point-to-line distance and angle bisectors
+        - Lines through the intersection of two lines and conditions for concurrency
+        - Centroid, orthocentre, incentre and circumcentre of a triangle
+        - Locus problems

@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: units-and-measurements
 title: Units and Measurements
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Physical World, Measurements, Units & Dimensions
+    subtopics:
+      - Units & Dimensions of physical quantities, dimensional analysis & its applications
+      - Need for measurement, units of measurement, accuracy and precision of measurements,
+        error in measurement, rounding off and order of magnitude, significant figures
+        and their application
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

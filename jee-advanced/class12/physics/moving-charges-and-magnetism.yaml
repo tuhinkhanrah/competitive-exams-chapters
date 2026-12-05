@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: moving-charges-and-magnetism
 title: Moving Charges and Magnetism
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Magnetics
+    subtopics:
+      - Biot-Savart's law and Ampere's law
+      - Magnetic field near a current-carrying straight wire, along the axis of a circular
+        coil and inside a long straight solenoid
+      - Force on a moving charge and on a current-carrying wire in a uniform magnetic
+        field
+  - title: Magnetic Dipole & Instruments
+    subtopics:
+      - Moving coil galvanometer, voltmeter, ammeter and their conversions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

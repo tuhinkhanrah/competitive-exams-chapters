@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: continuity-and-differentiability
+title: Continuity and Differentiability
+placeholder: false
+topics:
+    - title: Continuity and differentiation
+      subtopics:
+        - Limits, continuity and differentiability of functions
+        - Differentiation rules for sums, differences, products and quotients
+        - Derivatives of trigonometric, inverse trigonometric, logarithmic, exponential and composite functions
+        - Implicit differentiation and derivatives up to order two

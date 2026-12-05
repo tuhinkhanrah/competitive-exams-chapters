@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: atoms
 title: Atoms
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Modern Physics
+    subtopics:
+      - Bohr's theory of hydrogen-like atoms
+      - Characteristic and continuous X-rays, Moseley's law
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: work-energy-and-power
 title: Work, Energy and Power
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Laws of Motion & Work
+    subtopics:
+      - Kinetic and potential energy
+      - Work and power
+      - Conservation of linear momentum and mechanical energy
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

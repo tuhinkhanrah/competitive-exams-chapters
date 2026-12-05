@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: magnetism-and-matter
 title: Magnetism and Matter
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Magnetic Dipole & Instruments
+    subtopics:
+      - Magnetic moment of a current loop
+      - Effect of a uniform magnetic field on a current loop
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

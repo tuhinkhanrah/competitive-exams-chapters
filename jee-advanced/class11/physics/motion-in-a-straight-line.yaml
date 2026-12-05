@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: motion-in-a-straight-line
 title: Motion in a Straight Line
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Kinematics
+    subtopics:
+      - Kinematics in one and two dimensions (Cartesian coordinates only), projectiles
+      - Uniform circular motion
+      - Relative velocity
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

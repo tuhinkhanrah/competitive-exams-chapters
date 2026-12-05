@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: relations-and-functions
+title: Relations and Functions
+placeholder: false
+topics:
+    - title: Functions
+      subtopics:
+        - One-one, into and onto functions
+        - Composition and inverse of functions

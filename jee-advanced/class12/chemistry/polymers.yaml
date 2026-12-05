@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: polymers
 title: Polymers
-order: 15
 placeholder: true
-topics: []
+topics:
+  - title: Polymers
+    subtopics:
+      - Types of polymerization (addition, condensation)
+      - Homo and copolymers
+      - Natural rubber
+      - Cellulose
+      - Nylon
+      - Teflon
+      - Bakelite
+      - PVC
+      - Bio-degradable polymers
+      - Applications of polymers
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

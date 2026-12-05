@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: sets
 title: Sets
-order: 1
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Sets
+      subtopics:
+        - Empty, finite and infinite sets and set representations
+        - Union, intersection, complement, difference and symmetric difference
+        - Algebra of sets and De Morgan's laws for a finite number of sets
+        - Practical problems involving set operations

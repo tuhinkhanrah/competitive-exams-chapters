@@ -2,9 +2,22 @@ schema_version: 1
 document_type: chapter-syllabus
 id: states-of-matter-gases-and-liquids
 title: 'States of Matter: Gases and Liquids'
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Gases
+    subtopics:
+      - Gas laws and ideal gas equation, absolute scale of temperature
+      - Deviation from ideality, van der Waals equation
+      - Kinetic theory of gases, average, root mean square and most probable velocities
+        and their relation with temperature
+      - Law of partial pressures
+      - Diffusion of gases
+  - title: Intermolecular Interactions
+    subtopics:
+      - Types, distance dependence, and their effect on properties
+  - title: Liquids
+    subtopics:
+      - Vapour pressure, surface tension, viscosity
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

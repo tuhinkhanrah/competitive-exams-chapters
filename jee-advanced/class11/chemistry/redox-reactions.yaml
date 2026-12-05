@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: redox-reactions
 title: Redox Reactions
-order: 8
 placeholder: true
-topics: []
+topics:
+  - title: General Topics
+    subtopics:
+      - Calculations (based on mole concept and stoichiometry) involving common oxidation-reduction,
+        neutralisation, and displacement reactions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

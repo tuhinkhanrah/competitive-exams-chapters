@@ -2,9 +2,22 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alcohols-phenols-and-ethers
 title: Alcohols, Phenols and Ethers
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: Alcohols
+    subtopics:
+      - Nomenclature, methods of preparation, physical and chemical properties (primary
+        alcohols only), identification of primary, secondary and tertiary alcohols,
+        mechanism of dehydration, uses of methanol and ethanol
+  - title: Phenols
+    subtopics:
+      - Nomenclature, methods of preparation, physical and chemical properties, acidic
+        nature of phenols, electrophilic substitution reaction, and uses of phenolic
+        compounds
+  - title: Ethers
+    subtopics:
+      - Nomenclature, methods of preparation, physical and chemical properties, and
+        uses
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

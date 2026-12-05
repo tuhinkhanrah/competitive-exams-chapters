@@ -2,9 +2,10 @@ schema_version: 1
 document_type: chapter-syllabus
 id: probability
 title: Probability
-order: 34
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Probability
+      subtopics:
+        - Probability of an event; mutually exclusive and exhaustive events
+        - Equally likely events, unions and intersections
+        - Use of set operations and Venn diagrams in probability

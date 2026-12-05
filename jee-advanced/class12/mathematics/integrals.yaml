@@ -1,0 +1,13 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: integrals
+title: Integrals
+placeholder: false
+topics:
+    - title: Integral calculus
+      subtopics:
+        - Integration as the inverse process of differentiation
+        - Indefinite integrals of standard functions
+        - Definite integrals as limits of sums and their properties
+        - Fundamental theorem of integral calculus
+        - Integration by parts, substitution and partial fractions

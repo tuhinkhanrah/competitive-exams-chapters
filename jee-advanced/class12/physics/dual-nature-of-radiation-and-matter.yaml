@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: dual-nature-of-radiation-and-matter
 title: Dual Nature of Radiation and Matter
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: Modern Physics
+    subtopics:
+      - Photoelectric effect
+      - de Broglie wavelength of matter waves
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

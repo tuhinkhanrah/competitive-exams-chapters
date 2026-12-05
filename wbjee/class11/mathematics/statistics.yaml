@@ -2,9 +2,9 @@ schema_version: 1
 document_type: chapter-syllabus
 id: statistics
 title: Statistics
-order: 33
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Statistics
+      subtopics:
+        - Mean, variance and standard deviation
+        - Frequency distributions and measures of dispersion

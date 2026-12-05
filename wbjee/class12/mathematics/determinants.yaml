@@ -2,9 +2,10 @@ schema_version: 1
 document_type: chapter-syllabus
 id: determinants
 title: Determinants
-order: 6
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Determinants and linear systems
+      subtopics:
+        - Determinants, properties, minors and cofactors
+        - Adjoint, non-singular matrices and inverse
+        - Solutions of systems of linear equations in up to three variables

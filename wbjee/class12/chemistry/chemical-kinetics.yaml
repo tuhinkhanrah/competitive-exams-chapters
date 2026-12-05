@@ -2,9 +2,16 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-kinetics
 title: Chemical Kinetics
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Chemical Kinetics
+    subtopics:
+      - 'Rate of a reaction (average and instantaneous), factors affecting the rate
+        of reaction: concentration, temperature and catalyst. Order and molecularity
+        of a reaction, rate law and specific rate constant, integrated rate equations
+        and half-life (zero and first order reactions only), Arrhenius equation, activation
+        energy, collision theory concept (elementary idea, no mathematical treatment)'
+      - 'Catalysis: homogeneous and heterogeneous catalysis, enzyme catalysis'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

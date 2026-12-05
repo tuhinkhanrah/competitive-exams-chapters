@@ -2,9 +2,24 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-p-block-elements
 title: The p-Block Elements
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: p-Block Elements
+    subtopics:
+      - General introduction to p-block elements, electronic configuration, occurrence,
+        variation in properties, oxidation states, and trends in chemical reactivity
+  - title: Group 13
+    subtopics:
+      - 'Boron - physical and chemical properties of compounds of Boron, boron oxides,
+        boric acid, borates, $B_2H_6$ and inorganic graphite. Aluminum: Reactions of
+        Al with acid and alkali, uses of Al, preparation and uses of $LiAlH_4$ and $Al_2O_3$'
+  - title: Group 14
+    subtopics:
+      - 'Carbon: Catenation, allotropic forms, nano carbon, graphene, physical and chemical
+        properties of oxides of carbon ($CO$ and $CO_2$). Silicon: Compounds of silicon
+        and their uses - silicon tetrachloride (structure, preparation, hydrolysis,
+        reduction), silicates [structure of open chain silicates constructing of $(SiO_3)_n^{2n-}$
+        ions], use of zeolites'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

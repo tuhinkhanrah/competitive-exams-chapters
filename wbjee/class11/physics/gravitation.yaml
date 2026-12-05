@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: gravitation
 title: Gravitation
-order: 8
 placeholder: true
-topics: []
+topics:
+  - title: Gravitation
+    subtopics:
+      - Universal law of gravitation, acceleration due to gravity ($g$), variation of
+        $g$, Kepler's laws and applications, gravitational potential & PE, escape velocity,
+        orbital velocity of satellites, time period of satellites, geostationary satellites
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

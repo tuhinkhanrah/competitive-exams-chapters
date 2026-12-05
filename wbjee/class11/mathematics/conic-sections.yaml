@@ -1,0 +1,21 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: conic-sections
+title: Conic Sections
+placeholder: false
+topics:
+    - title: Circle
+      subtopics:
+        - Equation of a circle with a given centre and radius
+        - Condition for a general second-degree equation in x and y to represent a circle
+        - Equation of a circle from the endpoints of a diameter
+        - Parametric equation of a circle
+        - Equations of tangents, normals and chords of a circle
+        - Intersection of a straight line and a circle
+        - Common chord and common tangent of two intersecting circles
+    - title: Conic sections
+      subtopics:
+        - Definition; focus, directrix and eccentricity
+        - Classification of conics by eccentricity
+        - Standard equations of the parabola, ellipse and hyperbola
+        - Foci, directrices, eccentricities and parametric equations

@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: semiconductor-electronics-materials-devices-and-simple-circuits
 title: 'Semiconductor Electronics: Materials, Devices And Simple Circuits'
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Electronic Devices
+    subtopics:
+      - 'Semiconductors, semiconductor diode: I-V characteristics in forward and reverse
+        bias, diode as a rectifier'
+      - I-V characteristics of LED, photodiode, solar cell, Zener diode
+      - Zener diode as a voltage regulator
+      - Logic gates (OR, AND, NOT, NAND, and NOR)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

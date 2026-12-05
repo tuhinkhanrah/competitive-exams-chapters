@@ -8,14 +8,19 @@ Canonical chapter sources for the existing academic-content pipeline:
 - Other exams: use lowercase kebab-case paths such as
   `jee-main/class11/physics/units-and-measurements.yaml`. These default to the
   `syllabus` source set. An explicit source-set folder is also supported.
-- Display title and ordering are explicit metadata, independent of permanent
-  chapter IDs. Do not change an ID when correcting a title.
+- Display titles and ordering are independent of permanent chapter IDs. Do not
+  change an ID when correcting a title.
 
-  For subjects that need an explicit ordering independent of source filenames,
-  `chapter-order.yaml` lists every chapter ID exactly once. The offline index
-  validates complete coverage and uses this sequence instead of inferred filename
-  weights. The NEET `ncert` Class 11 and 12 Chemistry manifests place the
-  supplemental p-block chapters in their production-reference positions.
+  JEE Main, JEE Advanced and WBJEE use a `chapter-order.yaml` in each
+  exam/class/subject folder. It lists every chapter ID exactly once; insert or
+  remove IDs there when the chapter inventory changes. The offline index
+  validates complete coverage and uses this sequence. The NEET `ncert` Class 11
+  and 12 Chemistry manifests place the supplemental p-block chapters in their
+  production-reference positions.
+  Rebuild index and proposal snapshots after changing chapters or their order.
+  Removing an `order` field changes the source-file checksum even when syllabus
+  text is unchanged, so existing generated-artifact provenance may be reported
+  as stale and must be reviewed.
 
 ## Chapter-syllabus YAML, version 1
 
@@ -24,7 +29,6 @@ schema_version: 1
 document_type: chapter-syllabus
 id: units-and-measurement
 title: Units and Measurement
-order: 1
 placeholder: true
 topics:
   - title: Units
@@ -37,23 +41,47 @@ exclusions:
 All shown fields except `exclusions` are required; `subtopics` is optional.
 An empty `topics` list is allowed only when `placeholder: true`; it records
 that topic-level syllabus information is unavailable, not an approved syllabus.
-`order` is a positive integer sorting weight. Duplicate YAML keys and unknown
-fields are rejected. `.yaml` and `.yml` use the same schema; unrelated YAML
-specifications are not chapter sources.
+An optional `order` is a positive integer sorting weight for chapters without a
+manifest. A manifest overrides individual chapter order values; if neither
+provides an order, the index reports `missing-chapter-order`. Duplicate YAML
+keys and unknown fields are rejected. `.yaml` and `.yml` use the same schema;
+unrelated YAML specifications are not chapter sources.
 
-The three dummy Class 11 Physics workflow fixtures are isolated under each exam's
-`workflow-fixtures` source set. They are not verified syllabi and deliberately
-use `placeholder: true`.
+## Syllabus-to-chapter rules
 
-The direct JEE Main, JEE Advanced and WBJEE class/subject folders contain 370
-title-only placeholders from the respective production Class 11 and 12 course
-structures. They use the default `syllabus` source set. Titles and order were
-compared across the available language variants. In all three Class 11
-Mathematics courses, Logarithms is chapter 21, between Geometric Progressions
-and Some Special Series. These are not verified official syllabi and have no
-topic-level content; review and complete them before generating content.
-The production Class 12+ courses were empty shells, so no chapters were inferred
-for them.
+The collected subject syllabus references are organized under
+[`syllabus-references/`](./syllabus-references/):
+
+- [Mathematics](./syllabus-references/mathematics-syllabus.md)
+- [Chemistry](./syllabus-references/chemistry-syllabus.md)
+- [Physics](./syllabus-references/physics-syllabus.md)
+
+Use the exam-specific official syllabus prompts in
+[`academic-content-pipeline/prompts/generator/syllabus`](../academic-content-pipeline/prompts/generator/syllabus)
+as the authority for exam coverage. Use the collected subject references to
+guide chapter boundaries, names, and topic grouping; do not include reference
+topics that are outside the applicable official syllabus.
+
+Keep separate chapter inventories for each exam, class, and subject. Preserve
+the chapter IDs, titles, and order unless a syllabus-driven structural change is
+needed. Map each applicable official syllabus item into its chapter with enough
+detail to retain its stated concepts, methods, conditions, and named cases;
+avoid compressing distinct requirements into vague umbrella topics.
+
+When an official syllabus explicitly names a subject area that the reference
+does not provide as a separate chapter, it may be represented by its own
+exam-specific chapter rather than hidden inside a broader chapter. For example,
+WBJEE Class 11 Mathematics has a standalone `Logarithms` chapter because the
+official syllabus lists it explicitly (definition, general properties, and
+change of base); the collected Mathematics reference groups topics differently.
+WBJEE Class 11 also has a `Mathematical Induction` chapter because the official
+syllabus includes it, although it is absent from the collected Mathematics
+reference.
+
+Treat these YAMLs as syllabus compilations that still need review against the
+relevant official prompt and reference before content generation. Physics and
+Chemistry chapter files remain marked as placeholders until that review is
+complete.
 
 The [pipeline](../academic-content-pipeline/README.md#shared-chapter-sources-and-offline-index)
 normalizes these inputs to Markdown for the existing generators. It derives

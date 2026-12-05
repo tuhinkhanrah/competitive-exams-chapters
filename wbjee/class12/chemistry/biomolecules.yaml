@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: biomolecules
 title: Biomolecules
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Carbohydrates
+    subtopics:
+      - Classification (aldoses and ketoses), monosaccharides (glucose and fructose),
+        $D/L$ configuration, oligosaccharides (sucrose), polysaccharides (starch, cellulose)
+  - title: Proteins
+    subtopics:
+      - Elementary idea of $\alpha$-amino acids, zwitterionic structures of amino acids,
+        peptide bonds, polypeptides, structure of proteins (primary structure only),
+        denaturation of proteins, and enzymes
+  - title: Nucleic Acids
+    subtopics:
+      - DNA & RNA (introduction and basic concept)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

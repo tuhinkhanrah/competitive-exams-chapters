@@ -1,0 +1,14 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: conic-sections
+title: Conic Sections
+placeholder: false
+topics:
+    - title: Circle
+      subtopics:
+        - Standard and general equations of a circle; centre and radius
+        - Equation of a circle when endpoints of a diameter are given
+        - Intersections of a line and a circle centred at the origin
+    - title: Parabola, ellipse and hyperbola
+      subtopics:
+        - Standard-form equations of the parabola, ellipse and hyperbola

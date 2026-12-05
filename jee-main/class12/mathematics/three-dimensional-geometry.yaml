@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: three-dimensional-geometry
+title: Three Dimensional Geometry
+placeholder: false
+topics:
+    - title: Three-dimensional geometry
+      subtopics:
+        - Coordinates of points in space; distance and section formulae
+        - Direction ratios and direction cosines
+        - Angle between intersecting lines
+        - Equation of a line in space; skew lines and their shortest distance

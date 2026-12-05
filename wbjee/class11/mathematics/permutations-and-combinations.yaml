@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: permutations-and-combinations
+title: Permutations and Combinations
+placeholder: false
+topics:
+    - title: Permutations and combinations
+      subtopics:
+        - Fundamental principle of counting
+        - Permutations of distinct objects and of objects that are not all different
+        - Permutations with repetition and combinations
+        - Mixed permutation and combination problems

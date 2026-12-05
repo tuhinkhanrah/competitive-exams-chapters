@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: mechanical-properties-of-fluids
 title: Mechanical Properties of Fluids
-order: 9
 placeholder: true
-topics: []
+topics:
+  - title: Fluid Mechanics
+    subtopics:
+      - Pressure in a fluid
+      - Pascal's law
+      - Buoyancy
+      - Surface energy and surface tension, angle of contact, drops, bubbles and capillary
+        rise. Viscosity (Poiseuille's equation excluded). Stoke's law
+      - Terminal velocity, Streamline flow, equation of continuity, Bernoulli's theorem
+        and its applications
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

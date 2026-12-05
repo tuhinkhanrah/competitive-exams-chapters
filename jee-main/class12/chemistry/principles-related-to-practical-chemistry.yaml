@@ -2,9 +2,26 @@ schema_version: 1
 document_type: chapter-syllabus
 id: principles-related-to-practical-chemistry
 title: Principles Related to Practical Chemistry
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: PRINCIPLES RELATED TO PRACTICAL CHEMISTRY
+    subtopics:
+      - Detection of extra elements (N, S, Halogens) in organic compounds
+      - 'Detection of functional groups: hydroxyl (alcoholic, phenolic), carbonyl (aldehyde,
+        ketone), carboxyl, amino'
+      - Preparation of inorganic compounds (Mohr's salt, potash alum) and organic compounds
+        (acetanilide, p-nitro acetanilide, aniline yellow, iodoform)
+      - 'Titrimetric exercises: acid-base titrations, indicators, Oxalic acid vs $KMnO_4$,
+        Mohr''s salt vs $KMnO_4$'
+      - 'Qualitative salt analysis:'
+      - 'Cations: $Pb^{2+}, Cu^{2+}, Al^{3+}, Fe^{3+}, Zn^{2+}, Ni^{2+}, Ca^{2+}, Ba^{2+},
+        Mg^{2+}, NH_4^+$'
+      - 'Anions: $CO_3^{2-}, S^{2-}, SO_4^{2-}, NO_3^-, NO_2^-, Cl^-, Br^-, I^-$'
+      - 'Experimental principles:'
+      - Enthalpy of solution of $CuSO_4$
+      - Enthalpy of neutralization of strong acid and strong base
+      - Preparation of lyophilic and lyophobic sols
+      - Kinetic study of reaction of iodide ions with hydrogen peroxide at room temperature
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: thermodynamics
 title: Thermodynamics
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Thermodynamics
+    subtopics:
+      - Thermal equilibrium (Zeroth law of thermodynamics), concept of heat, external
+        work and internal energy
+      - 1st law of thermodynamics, $C_p$ and $C_v$ determination and relation between
+        them, isothermal & adiabatic processes and relation equations, P-V diagrams,
+        calculation of external works
+      - 2nd law of thermodynamics, reversible & irreversible processes, Carnot engine
+        and its efficiency, efficiency of refrigerator (only qualitative idea)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

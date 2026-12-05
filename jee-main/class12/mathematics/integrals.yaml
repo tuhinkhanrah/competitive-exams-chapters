@@ -1,0 +1,14 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: integrals
+title: Integrals
+placeholder: false
+topics:
+    - title: Integral calculus
+      subtopics:
+        - Integration as anti-differentiation and fundamental algebraic, trigonometric, exponential and logarithmic integrals
+        - Integration by substitution, parts, partial fractions and trigonometric identities
+        - Integrals involving 1/(x^2+a^2), 1/sqrt(x^2±a^2), 1/(a^2-x^2) and 1/sqrt(a^2-x^2)
+        - Integrals involving quadratic denominators or their square roots, including linear numerators
+        - Integrals involving sqrt(a^2±x^2) and sqrt(x^2-a^2)
+        - Definite integrals, the fundamental theorem of calculus and properties of definite integrals

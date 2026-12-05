@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: moving-charges-and-magnetism
 title: Moving Charges and Magnetism
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Biot-Savart Law & Ampere's Law
+    subtopics:
+      - Biot-Savart law and its application to current carrying circular loop, Ampere's
+        law and its applications to infinitely long current carrying straight wire and
+        solenoid
+  - title: Force & Torque
+    subtopics:
+      - Force on a moving charge in uniform magnetic and electric fields, force on a
+        current-carrying conductor in a uniform magnetic field, force between two parallel
+        current-carrying conductors (definition of ampere), torque experienced by a
+        current loop in a uniform magnetic field
+      - Moving coil galvanometer, its sensitivity and conversion to ammeter and voltmeter
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

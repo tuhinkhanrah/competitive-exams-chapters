@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: equilibrium
 title: Equilibrium
-order: 7
 placeholder: true
-topics: []
+topics:
+  - title: Chemical and Ionic Equilibrium
+    subtopics:
+      - Law of mass action
+      - Significance of $\Delta G$ and $\Delta G^\ominus$ in chemical equilibrium
+      - Equilibrium constant ($K_p$ and $K_c$) and reaction quotient, Le Chatelier's
+        principle (effect of concentration, temperature and pressure)
+      - Solubility product and its applications, common ion effect, pH and buffer solutions
+      - "Acids and bases (Br\xF8nsted and Lewis concepts)"
+      - Hydrolysis of salts
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

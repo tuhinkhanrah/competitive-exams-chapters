@@ -2,9 +2,16 @@ schema_version: 1
 document_type: chapter-syllabus
 id: solutions
 title: Solutions
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Solutions
+    subtopics:
+      - Henry's law
+      - Raoult's law
+      - Ideal solutions
+      - 'Colligative properties: lowering of vapour pressure, elevation of boiling point,
+        depression of freezing point, and osmotic pressure'
+      - van 't Hoff factor
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

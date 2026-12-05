@@ -2,9 +2,30 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-bonding-and-molecular-structure
 title: Chemical Bonding and Molecular Structure
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: CHEMICAL BONDING AND MOLECULAR STRUCTURE
+    subtopics:
+      - Kossel-Lewis approach to chemical bond formation, concept of ionic and covalent
+        bonds
+      - Elementary idea of metallic bonding, hydrogen bonding and its applications
+  - title: Ionic Bonding
+    subtopics:
+      - Formation of ionic bonds, factors affecting formation of ionic bonds, calculation
+        of lattice enthalpy
+  - title: Covalent Bonding
+    subtopics:
+      - Electronegativity, Fajan's rule, dipole moment, Valence Shell Electron Pair
+        Repulsion (VSEPR) theory and shapes of simple molecules
+  - title: Quantum Mechanical Approach
+    subtopics:
+      - Valence bond theory and its features, concept of hybridization involving s,
+        p, and d orbitals, resonance
+  - title: Molecular Orbital Theory
+    subtopics:
+      - LCAO approach, types of molecular orbitals ($\sigma, \pi$), bonding and antibonding
+        orbitals, molecular orbital electronic configurations of homonuclear diatomic
+        molecules, concept of bond order, bond length, and bond energy
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

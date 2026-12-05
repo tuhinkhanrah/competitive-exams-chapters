@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: sets
 title: Sets
-order: 1
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Sets
+      subtopics:
+        - Representation of sets and set membership
+        - Subsets and power sets
+        - Union, intersection and complement of sets
+        - Algebraic properties of set operations

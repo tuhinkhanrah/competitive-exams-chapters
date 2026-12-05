@@ -2,9 +2,8 @@ schema_version: 1
 document_type: chapter-syllabus
 id: inverse-trigonometric-functions
 title: Inverse Trigonometric Functions
-order: 4
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Inverse trigonometric functions
+      subtopics:
+        - Inverse trigonometric functions and their properties

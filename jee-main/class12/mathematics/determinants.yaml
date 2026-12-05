@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: determinants
 title: Determinants
-order: 6
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Determinants and systems of linear equations
+      subtopics:
+        - Determinants and matrices of order two and three; evaluation and properties
+        - Area of a triangle using determinants
+        - Adjoint and inverse of a square matrix
+        - Consistency and solution of simultaneous linear equations in two or three variables

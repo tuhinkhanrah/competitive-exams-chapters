@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: thermodynamics
 title: Thermodynamics
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: Thermal Physics
+    subtopics:
+      - Equivalence of heat and work
+      - Second law of thermodynamics, reversible and irreversible processes, Carnot
+        engine and its efficiency
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

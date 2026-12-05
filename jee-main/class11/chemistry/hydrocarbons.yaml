@@ -2,9 +2,28 @@ schema_version: 1
 document_type: chapter-syllabus
 id: hydrocarbons
 title: Hydrocarbons
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: HYDROCARBONS
+    subtopics:
+      - Classification, isomerism, IUPAC nomenclature, general methods of preparation,
+        properties, and reactions
+  - title: Alkanes
+    subtopics:
+      - Conformations (Sawhorse and Newman projections of ethane), mechanism of halogenation
+  - title: Alkenes
+    subtopics:
+      - Geometrical isomerism, mechanism of electrophilic addition, addition of hydrogen,
+        halogens, water, hydrogen halides (Markovnikov's and peroxide effect), ozonolysis,
+        polymerization
+  - title: Alkynes
+    subtopics:
+      - Acidic character, addition of hydrogen, halogens, water, hydrogen halides, polymerization
+  - title: Aromatic Hydrocarbons
+    subtopics:
+      - Nomenclature, benzene structure and aromaticity, mechanism of electrophilic
+        substitution (halogenation, nitration, Friedel-Crafts alkylation and acylation),
+        directive influence of functional groups in mono-substituted benzene
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

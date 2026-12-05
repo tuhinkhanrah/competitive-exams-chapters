@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: probability
 title: Probability
-order: 34
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Probability
+      subtopics:
+        - Random experiments, sample spaces and impossible, simple and compound events
+        - Addition and multiplication rules; conditional probability and independence
+        - Total probability and Bayes' theorem
+        - Probability calculations using permutations and combinations

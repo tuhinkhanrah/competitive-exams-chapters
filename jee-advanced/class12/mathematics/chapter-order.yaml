@@ -1,0 +1,15 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - relations-and-functions
+  - inverse-trigonometric-functions
+  - matrices
+  - determinants
+  - continuity-and-differentiability
+  - applications-of-derivatives
+  - integrals
+  - applications-of-integrals
+  - differential-equations
+  - vector-algebra
+  - three-dimensional-geometry
+  - probability

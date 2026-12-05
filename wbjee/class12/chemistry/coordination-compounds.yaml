@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: coordination-compounds
 title: Coordination Compounds
-order: 9
 placeholder: true
-topics: []
+topics:
+  - title: Coordination Compounds
+    subtopics:
+      - Introduction, ligands, classification of ligands based on denticity and field
+        strength, coordination number, colour, and magnetic properties. IUPAC nomenclature
+        of mononuclear coordination compounds, EAN rule, Bonding (Werner's theory, VBT
+        and CFT), CFSE, structural-isomerism and stereo-isomerism, importance of coordination
+        compounds (in qualitative analysis, extraction of metals and biological systems)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

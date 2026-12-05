@@ -2,9 +2,19 @@ schema_version: 1
 document_type: chapter-syllabus
 id: haloalkanes-and-haloarenes
 title: Haloalkanes and Haloarenes
-order: 10
 placeholder: true
-topics: []
+topics:
+  - title: Haloalkanes
+    subtopics:
+      - Nomenclature, nature of C-X bond, physical and chemical properties, and mechanism
+        of substitution reactions. Stability of carbocations. $R/S$ and $D/L$ configurations.
+        Uses and environmental effects of dichloromethane, trichloromethane, tetrachloromethane,
+        iodoform, and freons
+  - title: Haloarenes
+    subtopics:
+      - Nature of C-X bond, substitution reaction (directive influence of halogen for
+        monosubstituted compounds only), stability of carbocations. Uses and environmental
+        effects of DDT
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

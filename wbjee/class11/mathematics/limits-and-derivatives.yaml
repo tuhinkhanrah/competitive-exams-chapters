@@ -1,0 +1,13 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: limits-and-derivatives
+title: Limits and Derivatives
+placeholder: false
+topics:
+    - title: Functions and differential calculus
+      subtopics:
+        - Functions, domains, ranges, composition, inverse functions and basic properties
+        - Limits, continuity and differentiability
+        - Derivatives and the chain rule; derivatives of functions in various forms
+        - Differentials and their applications
+        - Second-order derivatives

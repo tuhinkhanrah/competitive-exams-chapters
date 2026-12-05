@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: electromagnetic-waves
 title: Electromagnetic Waves
-order: 8
 placeholder: true
-topics: []
+topics:
+  - title: Electromagnetic Waves
+    subtopics:
+      - Displacement current, electromagnetic waves and their characteristics, transverse
+        nature of electromagnetic waves
+      - Electromagnetic spectrum (radio waves, microwaves, infrared, visible, ultraviolet,
+        X-rays, Gamma rays), applications of electromagnetic waves
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

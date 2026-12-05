@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-p-block-elements-group-13-14
 title: The p-Block Elements (Group 13-14)
-order: 8
 placeholder: true
-topics: []
+topics:
+  - title: p-BLOCK ELEMENTS (Group 13 to Group 18 Elements)
+    subtopics:
+      - 'General Introduction: Electronic configuration, general trends in physical
+        and chemical properties across periods and down groups'
+      - Unique behaviour of the first element in each group
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

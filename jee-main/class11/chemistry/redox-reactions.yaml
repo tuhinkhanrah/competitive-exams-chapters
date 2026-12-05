@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: redox-reactions
 title: Redox Reactions
-order: 7
 placeholder: true
-topics: []
+topics:
+  - title: Redox Reactions
+    subtopics:
+      - Electronic concepts of oxidation and reduction, oxidation number, rules for
+        assigning oxidation number, balancing redox reactions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

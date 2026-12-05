@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: sequences-and-series
+title: Sequences and Series
+placeholder: false
+topics:
+    - title: Progressions and series
+      subtopics:
+        - Arithmetic, geometric and harmonic progressions and their general terms
+        - Arithmetic, geometric and harmonic means and their relations
+        - Sums of the first n terms; sums of n, n^2 and n^3
+        - Infinite geometric series and its sum

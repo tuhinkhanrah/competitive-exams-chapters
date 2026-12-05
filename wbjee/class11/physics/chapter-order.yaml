@@ -1,0 +1,18 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - the-physical-world
+  - units-and-measurements
+  - motion-in-a-straight-line
+  - motion-in-a-plane
+  - laws-of-motion
+  - work-energy-and-power
+  - system-of-particles-and-rotational-motion
+  - gravitation
+  - mechanical-properties-of-solids
+  - mechanical-properties-of-fluids
+  - thermal-properties-of-matter
+  - thermodynamics
+  - kinetic-theory-of-gases
+  - oscillations
+  - waves

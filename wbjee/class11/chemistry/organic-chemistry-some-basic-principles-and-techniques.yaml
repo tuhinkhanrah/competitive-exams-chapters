@@ -2,9 +2,16 @@ schema_version: 1
 document_type: chapter-syllabus
 id: organic-chemistry-some-basic-principles-and-techniques
 title: Organic Chemistry – Some Basic Principles and Techniques
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Some Basic Principles
+    subtopics:
+      - General introduction, classification and IUPAC nomenclature of organic compounds
+      - 'Electronic displacements in a covalent bond: inductive effect, resonance and
+        hyperconjugation. Homolytic and heterolytic fission of covalent bonds: free
+        radicals, carbocations and carbanions, electrophiles and nucleophiles'
+      - 'Types of organic reactions: elementary idea of addition, elimination and substitution
+        reactions'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

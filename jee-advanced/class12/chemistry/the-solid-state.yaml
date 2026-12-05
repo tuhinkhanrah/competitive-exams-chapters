@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-solid-state
 title: The Solid State
-order: 1
 placeholder: true
-topics: []
+topics:
+  - title: Solid State
+    subtopics:
+      - Classification of solids, crystalline state, seven crystal systems (cell parameters
+        $a, b, c, \alpha, \beta, \gamma$), close packed structure of solids (cubic and
+        hexagonal), packing in fcc, bcc and hcp lattices
+      - Nearest neighbours, ionic radii and radius ratio, point defects
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

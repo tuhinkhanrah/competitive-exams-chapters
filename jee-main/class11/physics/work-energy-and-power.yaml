@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: work-energy-and-power
 title: Work, Energy and Power
-order: 5
 placeholder: true
-topics: []
+topics:
+  - title: Work, Energy and Power
+    subtopics:
+      - Work done by a constant force and a variable force, kinetic and potential energies,
+        work-energy theorem, power
+      - Potential energy of a spring, conservation of mechanical energy, conservative
+        and non-conservative forces, motion in a vertical circle
+      - Elastic and inelastic collisions in one and two dimensions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

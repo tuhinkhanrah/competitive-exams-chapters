@@ -2,9 +2,13 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alternating-current
 title: Alternating Current
-order: 7
 placeholder: true
-topics: []
+topics:
+  - title: Alternating Current
+    subtopics:
+      - Peak and RMS value of alternating current/voltage, reactance and impedance,
+        LCR series circuit, resonance, power in AC circuits, wattless current, AC generator
+        and transformer
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

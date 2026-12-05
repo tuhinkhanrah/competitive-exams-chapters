@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: motion-in-a-plane
 title: Motion in a Plane
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Motion in a Plane
+    subtopics:
+      - Scalars and vectors, representation of vectors in 3D, dot and cross product
+        and their application, resolution of vectors, rectangular and non-rectangular
+      - Relative velocity, Motion in a plane, cases of uniform velocity and uniform
+        acceleration, uniformly accelerated motion (using graphical and calculus methods),
+        projectile motion and inclined plane
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: moving-charges-and-magnetism
 title: Moving Charges and Magnetism
-order: 4
 placeholder: true
-topics: []
+topics:
+  - title: Magnetic Effect of Current and Magnetism
+    subtopics:
+      - Concept of magnetic field, Oersted's experiment, Biot-Savart law & its application
+        to current carrying circular loop
+      - Ampere's law & its applications to infinitely long straight wire, straight and
+        toroidal solenoids
+      - force on a moving charge in uniform magnetic & electric fields, cyclotron frequency
+      - force on a current-carrying conductor in a uniform magnetic field, force between
+        two parallel current-carrying conductors - definition of ampere. Torque experienced
+        by a current loop in a uniform magnetic field
+      - moving coil galvanometer current sensitivity & conversion to ammeter & voltmeter,
+        Inter-conversion of voltmeter & ammeter & change of their ranges
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

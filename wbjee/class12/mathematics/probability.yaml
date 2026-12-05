@@ -2,9 +2,9 @@ schema_version: 1
 document_type: chapter-syllabus
 id: probability
 title: Probability
-order: 30
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Probability
+      subtopics:
+        - Conditional probability, multiplication theorem and Bayes' theorem
+        - Independence of events, repeated independent trials and binomial distribution

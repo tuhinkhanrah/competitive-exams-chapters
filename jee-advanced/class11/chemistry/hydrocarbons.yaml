@@ -2,9 +2,35 @@ schema_version: 1
 document_type: chapter-syllabus
 id: hydrocarbons
 title: Hydrocarbons
-order: 13
 placeholder: true
-topics: []
+topics:
+  - title: Alkanes
+    subtopics:
+      - Homologous series
+      - Physical properties (melting points, boiling points and density) and effect
+        of branching on them
+      - Conformations of ethane and butane (Newman projections only)
+      - Preparation from alkyl halides and aliphatic carboxylic acids
+      - 'Reactions: combustion, halogenation (including allylic and benzylic halogenation)
+        and oxidation'
+  - title: Alkenes and Alkynes
+    subtopics:
+      - Physical properties (boiling points, density and dipole moments)
+      - Preparation by elimination reactions
+      - Acid catalysed hydration (excluding the stereochemistry of addition and elimination)
+      - Metal acetylides
+      - Reactions of alkenes with $\text{KMnO}_4$ and ozone
+      - Reduction of alkenes and alkynes
+      - Electrophilic addition reactions of alkenes with $X_2$, $\text{HX}$, $\text{HOX}$
+        ($X = \text{halogen}$)
+      - Effect of peroxide on addition reactions
+      - cyclic polymerization reaction of alkynes
+  - title: Benzene
+    subtopics:
+      - Structure
+      - 'Electrophilic substitution reactions: halogenation, nitration, sulphonation,
+        Friedel-Crafts alkylation and acylation'
+      - Effect of directing groups (monosubstituted benzene) in these reactions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

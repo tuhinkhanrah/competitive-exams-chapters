@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: classification-of-elements-and-periodicity-in-properties
 title: Classification of Elements and Periodicity in Properties
-order: 3
 placeholder: true
-topics: []
+topics:
+  - title: Classification of Elements and Periodicity in Properties
+    subtopics:
+      - Modern periodic law and the present form of the periodic table
+      - periodic trends in the properties of elements - atomic radii, ionic radii, van
+        der Waals' radii, ionization enthalpy, electron gain enthalpy, electronegativity,
+        valency
+      - Nomenclature of elements with atomic number greater than 100
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

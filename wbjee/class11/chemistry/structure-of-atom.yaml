@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: structure-of-atom
 title: Structure of Atom
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Structure of an Atom
+    subtopics:
+      - "Bohr's model and its limitations, concept of shell and sub-shells, dual nature\
+        \ of matter and light, de Broglie's relationship, Heisenberg uncertainty principle,\
+        \ Schr\xF6dinger wave equation (elementary idea only)"
+      - 'Concept of orbitals, quantum numbers, shapes of s, p and d orbitals, rules
+        for filling electrons in orbitals: Aufbau principle, Pauli''s exclusion principle
+        and Hund''s rule, exchange energy, electronic configuration of an atom, stability
+        of half-filled and completely filled orbitals'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

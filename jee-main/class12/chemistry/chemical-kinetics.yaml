@@ -2,9 +2,20 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-kinetics
 title: Chemical Kinetics
-order: 3
 placeholder: true
-topics: []
+topics:
+  - title: CHEMICAL KINETICS
+    subtopics:
+      - Rate of chemical reaction, factors affecting rate (concentration, temperature,
+        pressure, catalyst)
+      - Elementary and complex reactions, order and molecularity of reactions, rate
+        law, rate constant and units
+      - Differential and integral forms of zero and first-order reactions, characteristics,
+        half-lives
+      - 'Effect of temperature on rate: Arrhenius theory, activation energy calculation,
+        collision theory of bimolecular gaseous reactions (no derivation)'
+      - '---'
+      - '# SECTION B: INORGANIC CHEMISTRY'
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

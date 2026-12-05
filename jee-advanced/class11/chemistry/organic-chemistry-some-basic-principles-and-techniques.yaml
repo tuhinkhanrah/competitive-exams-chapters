@@ -2,9 +2,27 @@ schema_version: 1
 document_type: chapter-syllabus
 id: organic-chemistry-some-basic-principles-and-techniques
 title: Organic Chemistry – Some Basic Principles and Techniques
-order: 12
 placeholder: true
-topics: []
+topics:
+  - title: Basic Principles of Organic Chemistry
+    subtopics:
+      - Hybridisation of carbon
+      - $\sigma$ and $\pi$-bonds
+      - Shapes of simple organic molecules
+      - aromaticity
+      - Structural and geometrical isomerism
+      - Stereoisomers and stereochemical relationship (enantiomers, diastereomers, meso)
+        of compounds containing only up to two asymmetric centres ($R,S$ and $E,Z$ configurations
+        excluded)
+      - Determination of empirical and molecular formulae of simple compounds by combustion
+        method only
+      - IUPAC nomenclature of organic molecules (hydrocarbons, including simple cyclic
+        hydrocarbons and their mono-functional and bi-functional derivatives only)
+      - Hydrogen bonding effects
+      - Inductive, Resonance and Hyperconjugative effects
+      - Acidity and basicity of organic compounds
+      - Reactive intermediates produced during homolytic and heterolytic bond cleavage
+      - Formation, structure and stability of carbocations, carbanions and free radicals
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

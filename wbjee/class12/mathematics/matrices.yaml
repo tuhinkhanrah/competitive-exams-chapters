@@ -1,0 +1,11 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: matrices
+title: Matrices
+placeholder: false
+topics:
+    - title: Matrices
+      subtopics:
+        - Real matrices up to order 3 by 3
+        - Addition, scalar multiplication, multiplication and transpose
+        - Determinants, adjoint and inverse

@@ -1,0 +1,14 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: straight-lines-and-pair-of-straight-lines
+title: Straight Lines and Pair of Straight Lines
+placeholder: false
+topics:
+    - title: Coordinate geometry and straight lines
+      subtopics:
+        - Cartesian rectangular coordinates, distance formula and section formula
+        - Locus and its equation
+        - Slope, intercepts and equations of a straight line in different forms
+        - Parallel and perpendicular lines; angles between lines
+        - Intersection of lines, concurrence of three lines and distance from a point to a line
+        - Coordinates of the centroid, orthocentre and circumcentre of a triangle

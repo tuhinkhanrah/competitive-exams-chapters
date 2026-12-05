@@ -2,9 +2,25 @@ schema_version: 1
 document_type: chapter-syllabus
 id: biomolecules
 title: Biomolecules
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Carbohydrates
+    subtopics:
+      - Classification
+      - Mono- and di-saccharides (glucose and sucrose)
+      - Oxidation
+      - Reduction
+      - Glycoside formation and hydrolysis of disaccharides (sucrose, maltose, lactose)
+      - Anomers
+  - title: Proteins
+    subtopics:
+      - Amino acids
+      - Peptide linkage
+      - Structure of peptides (primary and secondary)
+      - Types of proteins (fibrous and globular)
+  - title: Nucleic Acids
+    subtopics:
+      - Chemical composition and structure of DNA and RNA
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

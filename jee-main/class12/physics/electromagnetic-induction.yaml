@@ -2,9 +2,12 @@ schema_version: 1
 document_type: chapter-syllabus
 id: electromagnetic-induction
 title: Electromagnetic Induction
-order: 6
 placeholder: true
-topics: []
+topics:
+  - title: Electromagnetic Induction
+    subtopics:
+      - Faraday's law, induced emf and current, Lenz's law, eddy currents, self and
+        mutual inductance
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

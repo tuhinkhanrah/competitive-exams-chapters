@@ -2,9 +2,25 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-p-block-elements-group-13-14
 title: The p-Block Elements (Group 13-14)
-order: 11
 placeholder: true
-topics: []
+topics:
+  - title: p-Block Elements
+    subtopics:
+      - Oxidation state and trends in chemical reactivity of elements of groups 13-17
+      - anomalous properties of boron, carbon, nitrogen, oxygen, and fluorine with respect
+        to other elements in their respective groups
+  - title: Group 13
+    subtopics:
+      - Reactivity towards acids, alkalis, and halogens
+      - preparation, properties, and uses of borax, orthoboric acid, diborane, boron
+        trifluoride, aluminium chloride, and alums
+      - uses of boron and aluminium
+  - title: Group 14
+    subtopics:
+      - Reactivity towards water and halogen
+      - allotropes of carbon and uses of carbon
+      - preparation, properties, and uses of carbon monoxide, carbon dioxide, silicon
+        dioxide, silicones, silicates, zeolites
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

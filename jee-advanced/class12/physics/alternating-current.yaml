@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: alternating-current
 title: Alternating Current
-order: 7
 placeholder: true
-topics: []
+topics:
+  - title: Electromagnetic Induction & AC
+    subtopics:
+      - RC, LR, LC and LCR (in series) circuits with d.c. and a.c. sources
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

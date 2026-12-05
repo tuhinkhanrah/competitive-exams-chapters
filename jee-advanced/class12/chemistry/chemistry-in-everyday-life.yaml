@@ -2,9 +2,15 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemistry-in-everyday-life
 title: Chemistry in Everyday Life
-order: 16
 placeholder: true
-topics: []
+topics:
+  - title: Chemistry in Everyday Life
+    subtopics:
+      - Drug-target interaction
+      - Therapeutic action, and examples (excluding structures), of antacids, antihistamines,
+        tranquilizers, analgesics, antimicrobials, and antifertility drugs
+      - Artificial sweeteners (names only)
+      - Soaps, detergents, and cleansing action
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -2,9 +2,11 @@ schema_version: 1
 document_type: chapter-syllabus
 id: complex-numbers
 title: Complex Numbers
-order: 13
-placeholder: true
-topics: []
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+placeholder: false
+topics:
+    - title: Complex numbers
+      subtopics:
+        - Addition, multiplication, conjugation and polar representation
+        - Modulus and principal argument and their properties
+        - Triangle inequality and geometric interpretation of complex operations
+        - Cube roots of unity

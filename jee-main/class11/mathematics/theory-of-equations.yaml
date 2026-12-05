@@ -1,0 +1,12 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: theory-of-equations
+title: Theory of Equations
+placeholder: false
+topics:
+    - title: Quadratic equations
+      subtopics:
+        - Quadratic equations in real and complex number systems and their solutions
+        - Relations between roots and coefficients
+        - Nature of roots
+        - Formation of a quadratic equation from given roots

@@ -2,9 +2,14 @@ schema_version: 1
 document_type: chapter-syllabus
 id: polymers
 title: Polymers
-order: 15
 placeholder: true
-topics: []
+topics:
+  - title: Polymers
+    subtopics:
+      - Classification (natural and synthetic), methods of polymerisation (addition
+        and condensation), and copolymerization
+      - 'Important polymers: polythene, nylon, polyesters, Bakelite, and rubber'
+      - Biodegradable and non-biodegradable polymers
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

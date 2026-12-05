@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: solutions
 title: Solutions
-order: 1
 placeholder: true
-topics: []
+topics:
+  - title: SOLUTIONS
+    subtopics:
+      - 'Concentration expressions: molality, molarity, mole fraction, percentage (by
+        volume and mass)'
+      - Vapour pressure of solutions and Raoult's Law - Ideal and non-ideal solutions,
+        vapour pressure-composition plots for ideal and non-ideal solutions
+      - 'Colligative properties of dilute solutions: relative lowering of vapour pressure,
+        depression of freezing point, elevation of boiling point, osmotic pressure'
+      - Determination of molecular mass using colligative properties, abnormal molar
+        mass, van 't Hoff factor and its significance
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -1,0 +1,20 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - the-solid-state
+  - solutions
+  - electrochemistry
+  - chemical-kinetics
+  - surface-chemistry
+  - general-principles-and-processes-of-isolation-of-elements
+  - the-p-block-elements-group-15-18
+  - the-d-and-f-block-elements
+  - coordination-compounds
+  - haloalkanes-and-haloarenes
+  - alcohols-phenols-and-ethers
+  - aldehydes-ketones-and-carboxylic-acids
+  - amines
+  - biomolecules
+  - polymers
+  - chemistry-in-everyday-life
+  - practical-organic-chemistry

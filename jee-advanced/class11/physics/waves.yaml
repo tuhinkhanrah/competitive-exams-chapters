@@ -2,9 +2,18 @@ schema_version: 1
 document_type: chapter-syllabus
 id: waves
 title: Waves
-order: 14
 placeholder: true
-topics: []
+topics:
+  - title: Waves
+    subtopics:
+      - Wave motion (plane waves only), longitudinal and transverse waves, superposition
+        of waves
+      - Progressive and stationary waves
+      - Vibration of strings and air columns
+      - Resonance
+      - Beats
+      - Speed of sound in gases
+      - Doppler effect (in sound)
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

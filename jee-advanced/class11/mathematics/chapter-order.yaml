@@ -1,0 +1,16 @@
+schema_version: 1
+document_type: chapter-order
+chapters:
+  - sets
+  - relations-and-functions
+  - trigonometric-functions
+  - complex-numbers
+  - theory-of-equations
+  - permutations-and-combinations
+  - binomial-theorem
+  - sequences-and-series
+  - straight-lines-and-pair-of-straight-lines
+  - conic-sections
+  - limits-and-derivatives
+  - statistics
+  - probability

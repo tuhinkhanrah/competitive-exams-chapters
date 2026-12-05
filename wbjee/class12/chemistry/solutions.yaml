@@ -2,9 +2,17 @@ schema_version: 1
 document_type: chapter-syllabus
 id: solutions
 title: Solutions
-order: 2
 placeholder: true
-topics: []
+topics:
+  - title: Solutions
+    subtopics:
+      - Introduction, solubility of gases in liquids, solid solutions, vapour pressure
+        and Raoult's law
+      - 'Colligative properties: relative lowering of vapour pressure, elevation of
+        boiling point, depression of freezing point, and osmotic pressure. Determination
+        of molecular mass using colligative properties. Abnormal molecular mass, van
+        ''t Hoff factor and calculations involving it'
+      - Colloidal solution, true solutions, colloids and suspensions
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

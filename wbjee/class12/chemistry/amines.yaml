@@ -2,9 +2,23 @@ schema_version: 1
 document_type: chapter-syllabus
 id: amines
 title: Amines
-order: 13
 placeholder: true
-topics: []
+topics:
+  - title: Nitro Compounds
+    subtopics:
+      - General methods of preparation and reduction reactions
+  - title: Amines
+    subtopics:
+      - Nomenclature, classification, structure, methods of preparation, physical and
+        chemical properties, uses, identification of primary, secondary and tertiary
+        amines
+  - title: Cyanides and Isocyanides
+    subtopics:
+      - Nomenclature, structure, methods of preparation, and chemical reactions (hydrolysis
+        and reduction reactions only)
+  - title: Diazonium Salts
+    subtopics:
+      - Preparations, chemical reactions and importance in synthetic organic chemistry
 exclusions:
 - Production course chapter title only; topics and official syllabus coverage require
   review.

@@ -1,0 +1,10 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: applications-of-integrals
+title: Applications of Integrals
+placeholder: false
+topics:
+    - title: Applications of integral calculus
+      subtopics:
+        - Areas bounded by elementary curves and straight lines
+        - Area of the region between two elementary curves

@@ -1,0 +1,11 @@
+schema_version: 1
+document_type: chapter-syllabus
+id: vector-algebra
+title: Vector Algebra
+placeholder: false
+topics:
+    - title: Vectors
+      subtopics:
+        - Vector addition and scalar multiplication
+        - Dot and cross products and their geometrical interpretations
+        - Scalar and vector triple products and their geometrical interpretations
