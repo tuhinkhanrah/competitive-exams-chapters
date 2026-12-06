@@ -4,11 +4,9 @@ id: work-energy-and-power
 title: Work, Energy and Power
 placeholder: true
 topics:
-  - title: Laws of Motion & Work
-    subtopics:
-      - Kinetic and potential energy
-      - Work and power
-      - Conservation of linear momentum and mechanical energy
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Laws of Motion & Work
+  subtopics:
+  - Kinetic and potential energy
+  - Work and power
+  - Conservation of linear momentum and mechanical energy
+exclusions: []

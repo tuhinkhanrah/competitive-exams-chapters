@@ -4,8 +4,9 @@ id: binomial-theorem
 title: Binomial Theorem
 placeholder: false
 topics:
-    - title: Binomial theorem
-      subtopics:
-        - Positive integral index; general term and middle term
-        - Equidistant terms and properties of binomial coefficients
-        - Applications of the binomial theorem
+- title: Binomial theorem
+  subtopics:
+  - Positive integral index; general term and middle term
+  - Equidistant terms and properties of binomial coefficients
+  - Applications of the binomial theorem
+exclusions: []

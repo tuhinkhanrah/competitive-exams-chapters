@@ -4,8 +4,9 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability and random variables
-      subtopics:
-        - Conditional probability, independence and addition and multiplication rules
-        - Total probability and Bayes' theorem
-        - Random variables; mean and variance
+- title: Probability and random variables
+  subtopics:
+  - Conditional probability, independence and addition and multiplication rules
+  - Total probability and Bayes' theorem
+  - Random variables; mean and variance
+exclusions: []

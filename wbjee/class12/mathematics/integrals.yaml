@@ -4,9 +4,10 @@ id: integrals
 title: Integrals
 placeholder: false
 topics:
-    - title: Integral calculus
-      subtopics:
-        - Integration as the reverse process of differentiation
-        - Indefinite integrals of standard functions; substitution, parts and partial fractions
-        - Definite integrals as limits of sums with equal subdivisions
-        - Fundamental theorem and properties of definite integrals
+- title: Integral calculus
+  subtopics:
+  - Integration as the reverse process of differentiation
+  - Indefinite integrals of standard functions; substitution, parts and partial fractions
+  - Definite integrals as limits of sums with equal subdivisions
+  - Fundamental theorem and properties of definite integrals
+exclusions: []

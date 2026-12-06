@@ -4,11 +4,7 @@ id: electromagnetic-waves
 title: Electromagnetic Waves
 placeholder: true
 topics:
-  - title: Electromagnetic Waves
-    subtopics:
-      - Electromagnetic waves and their characteristics. Electromagnetic spectrum (radio
-        waves, microwaves, infrared, visible, ultraviolet, x-rays, gamma rays) including
-        elementary facts about their uses
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Waves
+  subtopics:
+  - Electromagnetic waves and their characteristics. Electromagnetic spectrum (radio waves, microwaves, infrared, visible, ultraviolet, x-rays, gamma rays) including elementary facts about their uses
+exclusions: []

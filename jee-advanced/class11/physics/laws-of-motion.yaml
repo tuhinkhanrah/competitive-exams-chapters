@@ -4,12 +4,10 @@ id: laws-of-motion
 title: Laws of Motion
 placeholder: true
 topics:
-  - title: Laws of Motion & Work
-    subtopics:
-      - Newton's laws of motion
-      - Inertial and uniformly accelerated frames of reference
-      - Static and dynamic friction
-      - Conservation of linear momentum and mechanical energy
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Laws of Motion & Work
+  subtopics:
+  - Newton's laws of motion
+  - Inertial and uniformly accelerated frames of reference
+  - Static and dynamic friction
+  - Conservation of linear momentum and mechanical energy
+exclusions: []

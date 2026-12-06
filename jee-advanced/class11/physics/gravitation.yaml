@@ -4,14 +4,11 @@ id: gravitation
 title: Gravitation
 placeholder: true
 topics:
-  - title: Gravitation
-    subtopics:
-      - Law of gravitation
-      - Gravitational potential and field
-      - Acceleration due to gravity
-      - Kepler's law, Geostationary orbits, Motion of planets and satellites in circular
-        orbits
-      - Escape velocity
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Gravitation
+  subtopics:
+  - Law of gravitation
+  - Gravitational potential and field
+  - Acceleration due to gravity
+  - Kepler's law, Geostationary orbits, Motion of planets and satellites in circular orbits
+  - Escape velocity
+exclusions: []

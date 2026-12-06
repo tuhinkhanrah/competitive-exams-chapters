@@ -4,16 +4,13 @@ id: haloalkanes-and-haloarenes
 title: Haloalkanes and Haloarenes
 placeholder: true
 topics:
-  - title: Alkyl Halides
-    subtopics:
-      - Rearrangement reactions of alkyl carbocation
-      - Grignard reactions
-      - Nucleophilic substitution reactions and their stereochemical aspects
-  - title: Haloarenes
-    subtopics:
-      - 'Reactions: Fittig, Wurtz-Fittig'
-      - Nucleophilic aromatic substitution in haloarenes and substituted haloarenes
-        (excluding benzyne mechanism and cine substitution)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Alkyl Halides
+  subtopics:
+  - Rearrangement reactions of alkyl carbocation
+  - Grignard reactions
+  - Nucleophilic substitution reactions and their stereochemical aspects
+- title: Haloarenes
+  subtopics:
+  - 'Reactions: Fittig, Wurtz-Fittig'
+  - Nucleophilic aromatic substitution in haloarenes and substituted haloarenes (excluding benzyne mechanism and cine substitution)
+exclusions: []

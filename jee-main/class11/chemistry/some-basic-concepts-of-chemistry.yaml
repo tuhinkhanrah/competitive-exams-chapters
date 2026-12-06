@@ -4,13 +4,9 @@ id: some-basic-concepts-of-chemistry
 title: Some Basic Concepts of Chemistry
 placeholder: true
 topics:
-  - title: SOME BASIC CONCEPTS IN CHEMISTRY
-    subtopics:
-      - Matter and its nature, Dalton's atomic theory, Concept of atom, molecule, element,
-        and compound
-      - Laws of chemical combination, Atomic and molecular masses, mole concept, molar
-        mass, percentage composition, empirical and molecular formulae
-      - Chemical equations and stoichiometry
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: SOME BASIC CONCEPTS IN CHEMISTRY
+  subtopics:
+  - Matter and its nature, Dalton's atomic theory, Concept of atom, molecule, element, and compound
+  - Laws of chemical combination, Atomic and molecular masses, mole concept, molar mass, percentage composition, empirical and molecular formulae
+  - Chemical equations and stoichiometry
+exclusions: []

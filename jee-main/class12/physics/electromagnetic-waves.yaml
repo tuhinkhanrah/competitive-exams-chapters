@@ -4,12 +4,8 @@ id: electromagnetic-waves
 title: Electromagnetic Waves
 placeholder: true
 topics:
-  - title: Electromagnetic Waves
-    subtopics:
-      - Displacement current, electromagnetic waves and their characteristics, transverse
-        nature of electromagnetic waves
-      - Electromagnetic spectrum (radio waves, microwaves, infrared, visible, ultraviolet,
-        X-rays, Gamma rays), applications of electromagnetic waves
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Waves
+  subtopics:
+  - Displacement current, electromagnetic waves and their characteristics, transverse nature of electromagnetic waves
+  - Electromagnetic spectrum (radio waves, microwaves, infrared, visible, ultraviolet, X-rays, Gamma rays), applications of electromagnetic waves
+exclusions: []

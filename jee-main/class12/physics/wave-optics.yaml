@@ -4,13 +4,7 @@ id: wave-optics
 title: Wave Optics
 placeholder: true
 topics:
-  - title: Wave Optics
-    subtopics:
-      - 'Wavefront and Huygens'' Principle, laws of reflection and refraction using
-        Huygens principle. Interference: Young''s double-slit experiment and expression
-        for fringe width, coherent sources and sustained interference of light. Diffraction
-        due to a single slit, width of central maximum. Polarization: plane-polarized
-        light, Brewster''s law, uses of plane-polarized light and Polaroid'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Wave Optics
+  subtopics:
+  - 'Wavefront and Huygens'' Principle, laws of reflection and refraction using Huygens principle. Interference: Young''s double-slit experiment and expression for fringe width, coherent sources and sustained interference of light. Diffraction due to a single slit, width of central maximum. Polarization: plane-polarized light, Brewster''s law, uses of plane-polarized light and Polaroid'
+exclusions: []

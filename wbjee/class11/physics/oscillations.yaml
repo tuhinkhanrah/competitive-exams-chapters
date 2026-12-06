@@ -4,15 +4,9 @@ id: oscillations
 title: Oscillations
 placeholder: true
 topics:
-  - title: Oscillations
-    subtopics:
-      - Periodic motion - time period, frequency, time-displacement equation, Simple
-        harmonic motion (S.H.M) & its equation
-      - phase
-      - SHM in different systems, restoring force & force constant, energy in S.H.M.-KE
-        & PE, determination of time period of simple pendulum, loaded spring, liquid-filled
-        U-tubes, floating body in liquid, vertical SHM. Free, forced & damped oscillations
-        (introductory ideas), resonance
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Oscillations
+  subtopics:
+  - Periodic motion - time period, frequency, time-displacement equation, Simple harmonic motion (S.H.M) & its equation
+  - phase
+  - SHM in different systems, restoring force & force constant, energy in S.H.M.-KE & PE, determination of time period of simple pendulum, loaded spring, liquid-filled U-tubes, floating body in liquid, vertical SHM. Free, forced & damped oscillations (introductory ideas), resonance
+exclusions: []

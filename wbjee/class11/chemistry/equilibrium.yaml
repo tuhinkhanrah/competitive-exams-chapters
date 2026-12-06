@@ -4,17 +4,10 @@ id: equilibrium
 title: Equilibrium
 placeholder: true
 topics:
-  - title: Physical & Chemical Equilibrium
-    subtopics:
-      - Equilibrium in physical and chemical processes, dynamic nature of equilibrium,
-        law of mass action, equilibrium constant, factors affecting equilibrium - Le
-        Chatelier's principle
-  - title: Ionic Equilibrium
-    subtopics:
-      - Ionisation of acids and bases, strong and weak electrolytes, degree of ionisation
-        of polybasic acids, acid strength, concept of pH, Henderson Equation. Hydrolysis
-        of salts (elementary idea). Buffer solutions, buffer action, solubility product,
-        common ion effect (with illustrative examples)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Physical & Chemical Equilibrium
+  subtopics:
+  - Equilibrium in physical and chemical processes, dynamic nature of equilibrium, law of mass action, equilibrium constant, factors affecting equilibrium - Le Chatelier's principle
+- title: Ionic Equilibrium
+  subtopics:
+  - Ionisation of acids and bases, strong and weak electrolytes, degree of ionisation of polybasic acids, acid strength, concept of pH, Henderson Equation. Hydrolysis of salts (elementary idea). Buffer solutions, buffer action, solubility product, common ion effect (with illustrative examples)
+exclusions: []

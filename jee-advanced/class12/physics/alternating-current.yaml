@@ -4,9 +4,7 @@ id: alternating-current
 title: Alternating Current
 placeholder: true
 topics:
-  - title: Electromagnetic Induction & AC
-    subtopics:
-      - RC, LR, LC and LCR (in series) circuits with d.c. and a.c. sources
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Induction & AC
+  subtopics:
+  - RC, LR, LC and LCR (in series) circuits with d.c. and a.c. sources
+exclusions: []

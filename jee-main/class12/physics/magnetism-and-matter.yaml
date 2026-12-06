@@ -4,16 +4,10 @@ id: magnetism-and-matter
 title: Magnetism and Matter
 placeholder: true
 topics:
-  - title: Magnetism
-    subtopics:
-      - Current loop as a magnetic dipole and its magnetic dipole moment, bar magnet
-        as an equivalent solenoid, magnetic field lines, magnetic field due to a magnetic
-        dipole (bar magnet) along its axis and perpendicular to its axis, torque on
-        a magnetic dipole in a uniform magnetic field
-  - title: Magnetic Properties
-    subtopics:
-      - Para-, dia-, and ferromagnetic substances with examples, effect of temperature
-        on magnetic properties
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Magnetism
+  subtopics:
+  - Current loop as a magnetic dipole and its magnetic dipole moment, bar magnet as an equivalent solenoid, magnetic field lines, magnetic field due to a magnetic dipole (bar magnet) along its axis and perpendicular to its axis, torque on a magnetic dipole in a uniform magnetic field
+- title: Magnetic Properties
+  subtopics:
+  - Para-, dia-, and ferromagnetic substances with examples, effect of temperature on magnetic properties
+exclusions: []

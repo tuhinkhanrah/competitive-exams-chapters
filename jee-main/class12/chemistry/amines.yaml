@@ -4,13 +4,10 @@ id: amines
 title: Amines
 placeholder: true
 topics:
-  - title: Amines
-    subtopics:
-      - Nomenclature, classification, structure, basic character, identification of
-        primary, secondary, tertiary amines
-  - title: Diazonium Salts
-    subtopics:
-      - Importance in synthetic organic chemistry
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Amines
+  subtopics:
+  - Nomenclature, classification, structure, basic character, identification of primary, secondary, tertiary amines
+- title: Diazonium Salts
+  subtopics:
+  - Importance in synthetic organic chemistry
+exclusions: []

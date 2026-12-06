@@ -4,16 +4,14 @@ id: thermal-properties-of-matter
 title: Thermal Properties of Matter
 placeholder: true
 topics:
-  - title: Thermal Physics
-    subtopics:
-      - Thermal expansion of solids, liquids and gases
-      - Calorimetry, latent heat
-      - Heat conduction in one dimension
-      - Elementary concepts of convection and radiation
-      - Newton's law of cooling
-      - 'Blackbody radiation: absorptive and emissive powers'
-      - Kirchhoff's law
-      - Wien's displacement law, Stefan's law
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Thermal Physics
+  subtopics:
+  - Thermal expansion of solids, liquids and gases
+  - Calorimetry, latent heat
+  - Heat conduction in one dimension
+  - Elementary concepts of convection and radiation
+  - Newton's law of cooling
+  - 'Blackbody radiation: absorptive and emissive powers'
+  - Kirchhoff's law
+  - Wien's displacement law, Stefan's law
+exclusions: []

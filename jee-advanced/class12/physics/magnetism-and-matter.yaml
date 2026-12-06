@@ -4,10 +4,8 @@ id: magnetism-and-matter
 title: Magnetism and Matter
 placeholder: true
 topics:
-  - title: Magnetic Dipole & Instruments
-    subtopics:
-      - Magnetic moment of a current loop
-      - Effect of a uniform magnetic field on a current loop
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Magnetic Dipole & Instruments
+  subtopics:
+  - Magnetic moment of a current loop
+  - Effect of a uniform magnetic field on a current loop
+exclusions: []

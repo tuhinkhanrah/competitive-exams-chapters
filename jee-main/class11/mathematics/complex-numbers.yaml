@@ -4,9 +4,10 @@ id: complex-numbers
 title: Complex Numbers
 placeholder: false
 topics:
-    - title: Complex numbers
-      subtopics:
-        - Complex numbers as ordered pairs of real numbers and in the form a + ib
-        - Representation in the complex plane and the Argand diagram
-        - Algebraic operations on complex numbers
-        - Modulus and argument (amplitude) of a complex number
+- title: Complex numbers
+  subtopics:
+  - Complex numbers as ordered pairs of real numbers and in the form a + ib
+  - Representation in the complex plane and the Argand diagram
+  - Algebraic operations on complex numbers
+  - Modulus and argument (amplitude) of a complex number
+exclusions: []

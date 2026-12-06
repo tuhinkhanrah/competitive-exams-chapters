@@ -4,16 +4,14 @@ id: nuclei
 title: Nuclei
 placeholder: true
 topics:
-  - title: Modern Physics
-    subtopics:
-      - Atomic nucleus
-      - $\alpha, \beta$ and $\gamma$ radiations
-      - Law of radioactive decay
-      - Decay constant
-      - Half-life and mean life
-      - Binding energy and its calculation
-      - Fission and fusion processes
-      - Energy calculation in these processes
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Modern Physics
+  subtopics:
+  - Atomic nucleus
+  - $\alpha, \beta$ and $\gamma$ radiations
+  - Law of radioactive decay
+  - Decay constant
+  - Half-life and mean life
+  - Binding energy and its calculation
+  - Fission and fusion processes
+  - Energy calculation in these processes
+exclusions: []

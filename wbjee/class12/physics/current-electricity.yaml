@@ -4,21 +4,10 @@ id: current-electricity
 title: Current Electricity
 placeholder: true
 topics:
-  - title: Current Electricity
-    subtopics:
-      - Electric current, flow of electric charge in a metallic conductor. Drift velocity,
-        mobility and their relation with electric current. Ohm's law, electrical resistance,
-        resistivity and conductivity. V-I characteristics for ohmic resistance, temperature
-        dependence of resistance
-      - Series, parallel and mixed grouping of resistances. Internal resistance of a
-        cell, potential difference and emf of a cell, combination of cells in series
-        and in parallel and in mixed grouping. Parallel combination of two cells of
-        unequal emfs, series combination of $n$ cells of unequal emfs
-      - Kirchhoff's law and simple applications
-      - 'Wheatstone bridge principle, Meter Bridge principle (end error correction not
-        required). Potentiometer: principle and its applications to measure potential
-        difference, comparing emfs of two cells, and measurement of internal resistance
-        of a cell'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Current Electricity
+  subtopics:
+  - Electric current, flow of electric charge in a metallic conductor. Drift velocity, mobility and their relation with electric current. Ohm's law, electrical resistance, resistivity and conductivity. V-I characteristics for ohmic resistance, temperature dependence of resistance
+  - Series, parallel and mixed grouping of resistances. Internal resistance of a cell, potential difference and emf of a cell, combination of cells in series and in parallel and in mixed grouping. Parallel combination of two cells of unequal emfs, series combination of $n$ cells of unequal emfs
+  - Kirchhoff's law and simple applications
+  - 'Wheatstone bridge principle, Meter Bridge principle (end error correction not required). Potentiometer: principle and its applications to measure potential difference, comparing emfs of two cells, and measurement of internal resistance of a cell'
+exclusions: []

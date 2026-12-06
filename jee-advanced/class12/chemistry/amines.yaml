@@ -4,14 +4,11 @@ id: amines
 title: Amines
 placeholder: true
 topics:
-  - title: Amines
-    subtopics:
-      - Preparation from nitro compounds, nitriles and amides
-      - 'Reactions: Hoffmann bromamide degradation, Gabriel phthalimide synthesis'
-      - Reaction with nitrous acid, Azo coupling reaction of diazonium salts of aromatic
-        amines
-      - Sandmeyer and related reactions of diazonium salts
-      - Carbylamine reaction, Hinsberg test, Alkylation and acylation reactions
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Amines
+  subtopics:
+  - Preparation from nitro compounds, nitriles and amides
+  - 'Reactions: Hoffmann bromamide degradation, Gabriel phthalimide synthesis'
+  - Reaction with nitrous acid, Azo coupling reaction of diazonium salts of aromatic amines
+  - Sandmeyer and related reactions of diazonium salts
+  - Carbylamine reaction, Hinsberg test, Alkylation and acylation reactions
+exclusions: []

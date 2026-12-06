@@ -4,24 +4,18 @@ id: semiconductor-electronics-materials-devices-and-simple-circuits
 title: 'Semiconductor Electronics: Materials, Devices And Simple Circuits'
 placeholder: true
 topics:
-  - title: Solid State Electronics
-    subtopics:
-      - Band theory of solids (qualitative ideas only), classification of conductors,
-        insulators & semiconductors in terms of band theory
-      - Intrinsic and extrinsic semiconductors, Band Diagram
-  - title: Semiconductor Diode
-    subtopics:
-      - P-N junction diode, I-V characteristics in forward & reverse bias, diode as
-        a rectifier
-      - 'basic construction and I-V characteristics of LED, photodiode, solar cell.
-        Zener diode: I-V characteristics, Zener diode as a voltage regulator'
-  - title: Transistor
-    subtopics:
-      - Bipolar junction transistor (BJT), transistor action, characteristics of a BJT,
-        BJT as an amplifier (CE configuration) & oscillator
-  - title: Logic Gates
-    subtopics:
-      - OR, AND, NOT, NAND & NOR and their simple combinations
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Solid State Electronics
+  subtopics:
+  - Band theory of solids (qualitative ideas only), classification of conductors, insulators & semiconductors in terms of band theory
+  - Intrinsic and extrinsic semiconductors, Band Diagram
+- title: Semiconductor Diode
+  subtopics:
+  - P-N junction diode, I-V characteristics in forward & reverse bias, diode as a rectifier
+  - 'basic construction and I-V characteristics of LED, photodiode, solar cell. Zener diode: I-V characteristics, Zener diode as a voltage regulator'
+- title: Transistor
+  subtopics:
+  - Bipolar junction transistor (BJT), transistor action, characteristics of a BJT, BJT as an amplifier (CE configuration) & oscillator
+- title: Logic Gates
+  subtopics:
+  - OR, AND, NOT, NAND & NOR and their simple combinations
+exclusions: []

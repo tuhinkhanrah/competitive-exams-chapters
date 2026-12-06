@@ -4,8 +4,9 @@ id: applications-of-derivatives
 title: Applications of Derivatives
 placeholder: false
 topics:
-    - title: Applications of derivatives
-      subtopics:
-        - Rate of change of quantities
-        - Monotonic increasing and decreasing functions
-        - Maxima and minima of a function of one variable
+- title: Applications of derivatives
+  subtopics:
+  - Rate of change of quantities
+  - Monotonic increasing and decreasing functions
+  - Maxima and minima of a function of one variable
+exclusions: []

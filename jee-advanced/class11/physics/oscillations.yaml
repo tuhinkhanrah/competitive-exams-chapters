@@ -4,10 +4,7 @@ id: oscillations
 title: Oscillations
 placeholder: true
 topics:
-  - title: Oscillations
-    subtopics:
-      - Forced and damped oscillation (in one dimension), resonance. Linear and angular
-        simple harmonic motions
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Oscillations
+  subtopics:
+  - Forced and damped oscillation (in one dimension), resonance. Linear and angular simple harmonic motions
+exclusions: []

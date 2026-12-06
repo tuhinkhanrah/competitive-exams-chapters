@@ -4,16 +4,10 @@ id: mechanical-properties-of-fluids
 title: Mechanical Properties of Fluids
 placeholder: true
 topics:
-  - title: Hydrostatics & Hydrodynamics
-    subtopics:
-      - Pressure due to a fluid column, Pascal's law and its applications, effect of
-        gravity on fluid pressure, viscosity, Stoke's law, terminal velocity, streamline
-        and turbulent flow, critical velocity, Bernoulli's principle and its applications
-  - title: Surface Tension
-    subtopics:
-      - Surface energy and surface tension, angle of contact, excess of pressure across
-        a curved surface, applications of surface tension (drops, bubbles, capillary
-        rise)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Hydrostatics & Hydrodynamics
+  subtopics:
+  - Pressure due to a fluid column, Pascal's law and its applications, effect of gravity on fluid pressure, viscosity, Stoke's law, terminal velocity, streamline and turbulent flow, critical velocity, Bernoulli's principle and its applications
+- title: Surface Tension
+  subtopics:
+  - Surface energy and surface tension, angle of contact, excess of pressure across a curved surface, applications of surface tension (drops, bubbles, capillary rise)
+exclusions: []

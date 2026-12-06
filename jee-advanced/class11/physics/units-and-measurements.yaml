@@ -4,22 +4,18 @@ id: units-and-measurements
 title: Units and Measurements
 placeholder: true
 topics:
-  - title: General
-    subtopics:
-      - Units and dimensions, dimensional analysis
-      - least count, significant figures
-      - 'Methods of measurement and error analysis for physical quantities pertaining
-        to the following experiments:'
-      - Experiments based on using Vernier callipers and screw gauge (micrometre)
-      - Determination of $g$ using simple pendulum
-      - Young's modulus - elasticity of the material
-      - Surface tension of water by capillary rise and effect of detergents
-      - Specific heat of a liquid using calorimeter
-      - Focal length of a concave mirror and a convex lens using $u-v$ method
-      - Speed of sound using resonance column
-      - Verification of Ohm's law using voltmeter and ammeter
-      - Specific resistance of the material of a wire using meter bridge and post office
-        box
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: General
+  subtopics:
+  - Units and dimensions, dimensional analysis
+  - least count, significant figures
+  - 'Methods of measurement and error analysis for physical quantities pertaining to the following experiments:'
+  - Experiments based on using Vernier callipers and screw gauge (micrometre)
+  - Determination of $g$ using simple pendulum
+  - Young's modulus - elasticity of the material
+  - Surface tension of water by capillary rise and effect of detergents
+  - Specific heat of a liquid using calorimeter
+  - Focal length of a concave mirror and a convex lens using $u-v$ method
+  - Speed of sound using resonance column
+  - Verification of Ohm's law using voltmeter and ammeter
+  - Specific resistance of the material of a wire using meter bridge and post office box
+exclusions: []

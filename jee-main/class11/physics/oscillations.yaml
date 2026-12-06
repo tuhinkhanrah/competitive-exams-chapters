@@ -4,13 +4,7 @@ id: oscillations
 title: Oscillations
 placeholder: true
 topics:
-  - title: Oscillations
-    subtopics:
-      - 'Periodic motion: time period, frequency, displacement as a function of time,
-        periodic functions. Simple harmonic motion (S.H.M.) and its equation, phase,
-        oscillations of a spring (restoring force and force constant), energy in S.H.M.
-        (kinetic and potential energies), simple pendulum (derivation of expression
-        for its time period)'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Oscillations
+  subtopics:
+  - 'Periodic motion: time period, frequency, displacement as a function of time, periodic functions. Simple harmonic motion (S.H.M.) and its equation, phase, oscillations of a spring (restoring force and force constant), energy in S.H.M. (kinetic and potential energies), simple pendulum (derivation of expression for its time period)'
+exclusions: []

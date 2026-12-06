@@ -4,17 +4,10 @@ id: electrochemistry
 title: Electrochemistry
 placeholder: true
 topics:
-  - title: Electrochemistry
-    subtopics:
-      - Electrolytic and metallic conduction, conductance in electrolytic solutions,
-        molar conductivities and variation with concentration, Kohlrausch's law and
-        applications
-  - title: REDOX REACTIONS AND ELECTROCHEMISTRY
-    subtopics:
-      - 'Electrochemical cells: Electrolytic and Galvanic cells, electrode potentials,
-        standard electrode potential, half-cell and cell reactions, emf of Galvanic
-        cell, Nernst equation and applications, relationship between cell potential
-        and Gibbs energy change. Dry cell, lead accumulator, fuel cells'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electrochemistry
+  subtopics:
+  - Electrolytic and metallic conduction, conductance in electrolytic solutions, molar conductivities and variation with concentration, Kohlrausch's law and applications
+- title: REDOX REACTIONS AND ELECTROCHEMISTRY
+  subtopics:
+  - 'Electrochemical cells: Electrolytic and Galvanic cells, electrode potentials, standard electrode potential, half-cell and cell reactions, emf of Galvanic cell, Nernst equation and applications, relationship between cell potential and Gibbs energy change. Dry cell, lead accumulator, fuel cells'
+exclusions: []

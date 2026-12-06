@@ -4,6 +4,7 @@ id: inverse-trigonometric-functions
 title: Inverse Trigonometric Functions
 placeholder: false
 topics:
-    - title: Inverse trigonometric functions
-      subtopics:
-        - Inverse trigonometric functions and their properties
+- title: Inverse trigonometric functions
+  subtopics:
+  - Inverse trigonometric functions and their properties
+exclusions: []

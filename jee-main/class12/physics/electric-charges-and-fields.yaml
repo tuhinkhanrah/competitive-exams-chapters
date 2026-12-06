@@ -4,18 +4,10 @@ id: electric-charges-and-fields
 title: Electric Charges and Fields
 placeholder: true
 topics:
-  - title: Electric Charges & Fields
-    subtopics:
-      - Electric charges, conservation of charge, Coulomb's law, forces between two
-        point charges, forces between multiple charges, superposition principle, continuous
-        charge distribution. Electric field due to a point charge, electric field lines,
-        electric dipole, electric field due to a dipole, torque on a dipole in a uniform
-        electric field
-  - title: Gauss's Law
-    subtopics:
-      - Electric flux, Gauss's law and its applications to find field due to infinitely
-        long uniformly charged straight wire, uniformly charged infinite plane sheet,
-        and uniformly charged thin spherical shell
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electric Charges & Fields
+  subtopics:
+  - Electric charges, conservation of charge, Coulomb's law, forces between two point charges, forces between multiple charges, superposition principle, continuous charge distribution. Electric field due to a point charge, electric field lines, electric dipole, electric field due to a dipole, torque on a dipole in a uniform electric field
+- title: Gauss's Law
+  subtopics:
+  - Electric flux, Gauss's law and its applications to find field due to infinitely long uniformly charged straight wire, uniformly charged infinite plane sheet, and uniformly charged thin spherical shell
+exclusions: []

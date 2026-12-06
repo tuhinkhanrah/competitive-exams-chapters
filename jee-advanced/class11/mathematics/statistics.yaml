@@ -4,8 +4,9 @@ id: statistics
 title: Statistics
 placeholder: false
 topics:
-    - title: Statistics
-      subtopics:
-        - Mean, median and mode for grouped and ungrouped frequency data
-        - Mean deviation, standard deviation and variance
-        - Comparison of frequency distributions with the same mean and different variances
+- title: Statistics
+  subtopics:
+  - Mean, median and mode for grouped and ungrouped frequency data
+  - Mean deviation, standard deviation and variance
+  - Comparison of frequency distributions with the same mean and different variances
+exclusions: []

@@ -4,14 +4,7 @@ id: electrochemistry
 title: Electrochemistry
 placeholder: true
 topics:
-  - title: Electrochemistry
-    subtopics:
-      - Conductance in electrolytic solutions, specific and molar conductivity, variation
-        of conductivity with concentration, Kohlrausch's law, electrolysis and laws
-        of electrolysis (elementary idea), dry cell - electrolytic cells and Galvanic
-        cells, emf of a cell, standard electrode potential, Nernst equation and its
-        application to chemical cells, relation between Gibbs free energy change and
-        emf of a cell, fuel cells, Li-ion battery
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electrochemistry
+  subtopics:
+  - Conductance in electrolytic solutions, specific and molar conductivity, variation of conductivity with concentration, Kohlrausch's law, electrolysis and laws of electrolysis (elementary idea), dry cell - electrolytic cells and Galvanic cells, emf of a cell, standard electrode potential, Nernst equation and its application to chemical cells, relation between Gibbs free energy change and emf of a cell, fuel cells, Li-ion battery
+exclusions: []

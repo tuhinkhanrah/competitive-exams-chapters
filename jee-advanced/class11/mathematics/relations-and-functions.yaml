@@ -4,11 +4,12 @@ id: relations-and-functions
 title: Relations and Functions
 placeholder: false
 topics:
-    - title: Relations and functions
-      subtopics:
-        - Cartesian products of finite sets and ordered pairs
-        - Relations, domains, codomains and ranges; equivalence relations
-        - 'Functions as mappings: one-one, into, onto, invertible, even and odd functions'
-        - Polynomial, trigonometric, exponential, logarithmic, power, absolute-value and greatest-integer functions
-        - Sum, difference, product and composition of functions
-        - Logarithms and their properties
+- title: Relations and functions
+  subtopics:
+  - Cartesian products of finite sets and ordered pairs
+  - Relations, domains, codomains and ranges; equivalence relations
+  - 'Functions as mappings: one-one, into, onto, invertible, even and odd functions'
+  - Polynomial, trigonometric, exponential, logarithmic, power, absolute-value and greatest-integer functions
+  - Sum, difference, product and composition of functions
+  - Logarithms and their properties
+exclusions: []

@@ -4,14 +4,9 @@ id: motion-in-a-straight-line
 title: Motion in a Straight Line
 placeholder: true
 topics:
-  - title: Motion in One Dimension and Two Dimensions
-    subtopics:
-      - Inertial frame and non-inertial frame of reference, motion in a straight line,
-        elementary differential and integral calculus for describing motion, position-time,
-        velocity-time and relevant graphs
-      - Uniformly accelerated motion and its associated graphical representations
-      - Instantaneous velocity and relation for uniformly accelerated motion (graphical
-        and calculus treatment)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Motion in One Dimension and Two Dimensions
+  subtopics:
+  - Inertial frame and non-inertial frame of reference, motion in a straight line, elementary differential and integral calculus for describing motion, position-time, velocity-time and relevant graphs
+  - Uniformly accelerated motion and its associated graphical representations
+  - Instantaneous velocity and relation for uniformly accelerated motion (graphical and calculus treatment)
+exclusions: []

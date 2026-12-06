@@ -4,22 +4,12 @@ id: structure-of-atom
 title: Structure of Atom
 placeholder: true
 topics:
-  - title: ATOMIC STRUCTURE
-    subtopics:
-      - Nature of electromagnetic radiation, photoelectric effect, spectrum of the hydrogen
-        atom
-      - 'Bohr model of a hydrogen atom: postulates, derivation of relations for energy
-        of electron and radii of different orbits, limitations of Bohr''s model'
-      - Dual nature of matter, de Broglie's relationship, Heisenberg uncertainty principle
-      - Elementary ideas of quantum mechanics, quantum mechanical model of the atom,
-        concept of atomic orbitals as one-electron wave functions, variation of $\psi$
-        and $\psi^2$ with $r$ for 1s and 2s orbitals
-      - Quantum numbers (principal, angular momentum, and magnetic quantum numbers)
-        and their significance, shapes of s, p, and d orbitals, electron spin and spin
-        quantum number
-      - 'Rules for filling electrons in orbitals: Aufbau principle, Pauli''s exclusion
-        principle, and Hund''s rule. Electronic configuration of elements, extra stability
-        of half-filled and completely filled orbitals'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: ATOMIC STRUCTURE
+  subtopics:
+  - Nature of electromagnetic radiation, photoelectric effect, spectrum of the hydrogen atom
+  - 'Bohr model of a hydrogen atom: postulates, derivation of relations for energy of electron and radii of different orbits, limitations of Bohr''s model'
+  - Dual nature of matter, de Broglie's relationship, Heisenberg uncertainty principle
+  - Elementary ideas of quantum mechanics, quantum mechanical model of the atom, concept of atomic orbitals as one-electron wave functions, variation of $\psi$ and $\psi^2$ with $r$ for 1s and 2s orbitals
+  - Quantum numbers (principal, angular momentum, and magnetic quantum numbers) and their significance, shapes of s, p, and d orbitals, electron spin and spin quantum number
+  - 'Rules for filling electrons in orbitals: Aufbau principle, Pauli''s exclusion principle, and Hund''s rule. Electronic configuration of elements, extra stability of half-filled and completely filled orbitals'
+exclusions: []

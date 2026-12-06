@@ -4,9 +4,10 @@ id: relations-and-functions
 title: Relations and Functions
 placeholder: false
 topics:
-    - title: Relations and functions
-      subtopics:
-        - Relations and types of relations, including equivalence relations
-        - Functions as mappings; domain, codomain and range
-        - One-one, into and onto functions
-        - Composition of functions
+- title: Relations and functions
+  subtopics:
+  - Relations and types of relations, including equivalence relations
+  - Functions as mappings; domain, codomain and range
+  - One-one, into and onto functions
+  - Composition of functions
+exclusions: []

@@ -4,9 +4,10 @@ id: theory-of-equations
 title: Theory of Equations
 placeholder: false
 topics:
-    - title: Quadratic equations and roots
-      subtopics:
-        - Fundamental theorem of algebra (statement)
-        - Quadratic equations with real coefficients
-        - Relations between roots and coefficients; symmetric functions of roots
-        - Formation of a quadratic equation from given roots
+- title: Quadratic equations and roots
+  subtopics:
+  - Fundamental theorem of algebra (statement)
+  - Quadratic equations with real coefficients
+  - Relations between roots and coefficients; symmetric functions of roots
+  - Formation of a quadratic equation from given roots
+exclusions: []

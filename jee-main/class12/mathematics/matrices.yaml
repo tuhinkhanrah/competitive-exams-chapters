@@ -4,7 +4,8 @@ id: matrices
 title: Matrices
 placeholder: false
 topics:
-    - title: Matrices
-      subtopics:
-        - Matrices, their orders, types and algebra
-        - Addition, scalar multiplication and multiplication of matrices
+- title: Matrices
+  subtopics:
+  - Matrices, their orders, types and algebra
+  - Addition, scalar multiplication and multiplication of matrices
+exclusions: []

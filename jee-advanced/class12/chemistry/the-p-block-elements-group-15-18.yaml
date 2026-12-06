@@ -4,36 +4,30 @@ id: the-p-block-elements-group-15-18
 title: The p-Block Elements (Group 15-18)
 placeholder: true
 topics:
-  - title: p-Block Elements
-    subtopics:
-      - Oxidation state and trends in chemical reactivity of elements of groups 13-17
-      - anomalous properties of boron, carbon, nitrogen, oxygen, and fluorine with respect
-        to other elements in their respective groups
-  - title: Group 15
-    subtopics:
-      - Reactivity towards hydrogen, oxygen, and halogen
-      - allotropes of phosphorous
-      - preparation, properties, and uses of dinitrogen, ammonia, nitric acid, phosphine,
-        phosphorus trichloride, phosphorus pentachloride
-      - oxides of nitrogen and oxoacids of phosphorus
-  - title: Group 16
-    subtopics:
-      - Reactivity towards hydrogen, oxygen, and halogen
-      - simple oxides
-      - allotropes of sulphur
-      - preparation/manufacture, properties, and uses of dioxygen, ozone, sulphur dioxide,
-        sulfuric acid
-      - oxoacids of sulphur
-  - title: Group 17
-    subtopics:
-      - Reactivity towards hydrogen, oxygen, and metals
-      - preparation/manufacture, properties, and uses of chlorine, hydrogen chloride
-        and interhalogen compounds
-      - oxoacids of halogens, bleaching powder
-  - title: Group 18
-    subtopics:
-      - Chemical properties and uses
-      - compounds of xenon with fluorine and oxygen
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: p-Block Elements
+  subtopics:
+  - Oxidation state and trends in chemical reactivity of elements of groups 13-17
+  - anomalous properties of boron, carbon, nitrogen, oxygen, and fluorine with respect to other elements in their respective groups
+- title: Group 15
+  subtopics:
+  - Reactivity towards hydrogen, oxygen, and halogen
+  - allotropes of phosphorous
+  - preparation, properties, and uses of dinitrogen, ammonia, nitric acid, phosphine, phosphorus trichloride, phosphorus pentachloride
+  - oxides of nitrogen and oxoacids of phosphorus
+- title: Group 16
+  subtopics:
+  - Reactivity towards hydrogen, oxygen, and halogen
+  - simple oxides
+  - allotropes of sulphur
+  - preparation/manufacture, properties, and uses of dioxygen, ozone, sulphur dioxide, sulfuric acid
+  - oxoacids of sulphur
+- title: Group 17
+  subtopics:
+  - Reactivity towards hydrogen, oxygen, and metals
+  - preparation/manufacture, properties, and uses of chlorine, hydrogen chloride and interhalogen compounds
+  - oxoacids of halogens, bleaching powder
+- title: Group 18
+  subtopics:
+  - Chemical properties and uses
+  - compounds of xenon with fluorine and oxygen
+exclusions: []

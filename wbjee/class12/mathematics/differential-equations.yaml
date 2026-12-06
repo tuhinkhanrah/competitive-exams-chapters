@@ -4,8 +4,9 @@ id: differential-equations
 title: Differential Equations
 placeholder: false
 topics:
-    - title: Ordinary differential equations
-      subtopics:
-        - Formation, order and degree
-        - Homogeneous equations and separation of variables
-        - Linear first-order differential equations
+- title: Ordinary differential equations
+  subtopics:
+  - Formation, order and degree
+  - Homogeneous equations and separation of variables
+  - Linear first-order differential equations
+exclusions: []

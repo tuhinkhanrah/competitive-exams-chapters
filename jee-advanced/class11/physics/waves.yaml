@@ -4,16 +4,13 @@ id: waves
 title: Waves
 placeholder: true
 topics:
-  - title: Waves
-    subtopics:
-      - Wave motion (plane waves only), longitudinal and transverse waves, superposition
-        of waves
-      - Progressive and stationary waves
-      - Vibration of strings and air columns
-      - Resonance
-      - Beats
-      - Speed of sound in gases
-      - Doppler effect (in sound)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Waves
+  subtopics:
+  - Wave motion (plane waves only), longitudinal and transverse waves, superposition of waves
+  - Progressive and stationary waves
+  - Vibration of strings and air columns
+  - Resonance
+  - Beats
+  - Speed of sound in gases
+  - Doppler effect (in sound)
+exclusions: []

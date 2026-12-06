@@ -4,7 +4,8 @@ id: limits-and-derivatives
 title: Limits and Derivatives
 placeholder: false
 topics:
-    - title: Limits
-      subtopics:
-        - Limits of functions at real numbers
-        - L'Hospital's rule for evaluating limits
+- title: Limits
+  subtopics:
+  - Limits of functions at real numbers
+  - L'Hospital's rule for evaluating limits
+exclusions: []

@@ -4,14 +4,12 @@ id: nuclei
 title: Nuclei
 placeholder: true
 topics:
-  - title: Nuclear Physics
-    subtopics:
-      - Composition & size of nucleus, atomic masses, isotopes, isobars, isotones
-      - 'radioactivity: alpha, beta & gamma particles/rays & their properties'
-      - radioactive decay law
-      - mass-energy relation, mass defect
-      - binding energy per nucleon & its variation with mass number
-      - chain reaction, nuclear fission & fusion
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Nuclear Physics
+  subtopics:
+  - Composition & size of nucleus, atomic masses, isotopes, isobars, isotones
+  - 'radioactivity: alpha, beta & gamma particles/rays & their properties'
+  - radioactive decay law
+  - mass-energy relation, mass defect
+  - binding energy per nucleon & its variation with mass number
+  - chain reaction, nuclear fission & fusion
+exclusions: []

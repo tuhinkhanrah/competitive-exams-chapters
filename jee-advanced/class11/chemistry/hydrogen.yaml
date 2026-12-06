@@ -4,14 +4,11 @@ id: hydrogen
 title: Hydrogen
 placeholder: true
 topics:
-  - title: Hydrogen
-    subtopics:
-      - Position of hydrogen in periodic table, occurrence, isotopes, preparation, properties
-        and uses of hydrogen
-      - hydrides - ionic, covalent and interstitial
-      - physical and chemical properties of water, heavy water
-      - hydrogen peroxide - preparation, reactions, use and structure
-      - hydrogen as a fuel
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Hydrogen
+  subtopics:
+  - Position of hydrogen in periodic table, occurrence, isotopes, preparation, properties and uses of hydrogen
+  - hydrides - ionic, covalent and interstitial
+  - physical and chemical properties of water, heavy water
+  - hydrogen peroxide - preparation, reactions, use and structure
+  - hydrogen as a fuel
+exclusions: []

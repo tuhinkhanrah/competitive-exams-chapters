@@ -4,9 +4,10 @@ id: applications-of-derivatives
 title: Applications of Derivatives
 placeholder: false
 topics:
-    - title: Applications of differential calculus
-      subtopics:
-        - Geometric interpretation of derivatives
-        - Tangents and normals
-        - Increasing and decreasing functions
-        - Maximum and minimum values
+- title: Applications of differential calculus
+  subtopics:
+  - Geometric interpretation of derivatives
+  - Tangents and normals
+  - Increasing and decreasing functions
+  - Maximum and minimum values
+exclusions: []

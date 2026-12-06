@@ -4,12 +4,9 @@ id: electromagnetic-waves
 title: Electromagnetic Waves
 placeholder: true
 topics:
-  - title: Electromagnetic Waves
-    subtopics:
-      - Basic idea of displacement current
-      - Electromagnetic waves and their characteristics (qualitative ideas only)
-      - Transverse nature of electromagnetic waves, electromagnetic spectrum, applications
-        of waves from different parts of spectrum
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Waves
+  subtopics:
+  - Basic idea of displacement current
+  - Electromagnetic waves and their characteristics (qualitative ideas only)
+  - Transverse nature of electromagnetic waves, electromagnetic spectrum, applications of waves from different parts of spectrum
+exclusions: []

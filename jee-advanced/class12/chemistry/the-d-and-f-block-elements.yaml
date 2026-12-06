@@ -4,20 +4,18 @@ id: the-d-and-f-block-elements
 title: The d-and f-Block Elements
 placeholder: true
 topics:
-  - title: d-Block Elements
-    subtopics:
-      - Oxidation states and their stability
-      - standard electrode potentials
-      - interstitial compounds
-      - alloys
-      - catalytic properties
-      - applications
-      - preparation, structure, and reactions of oxoanions of chromium and manganese
-  - title: f-Block Elements
-    subtopics:
-      - Lanthanoid and actinoid contractions
-      - oxidation states
-      - general characteristics
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: d-Block Elements
+  subtopics:
+  - Oxidation states and their stability
+  - standard electrode potentials
+  - interstitial compounds
+  - alloys
+  - catalytic properties
+  - applications
+  - preparation, structure, and reactions of oxoanions of chromium and manganese
+- title: f-Block Elements
+  subtopics:
+  - Lanthanoid and actinoid contractions
+  - oxidation states
+  - general characteristics
+exclusions: []

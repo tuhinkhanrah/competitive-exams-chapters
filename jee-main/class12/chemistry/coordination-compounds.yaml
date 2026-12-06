@@ -4,16 +4,11 @@ id: coordination-compounds
 title: Coordination Compounds
 placeholder: true
 topics:
-  - title: COORDINATION COMPOUNDS
-    subtopics:
-      - Introduction, Werner's theory, ligands, coordination number, denticity, chelation,
-        IUPAC nomenclature of mononuclear coordination compounds, isomerism
-      - 'Bonding: Valence bond approach, basic ideas of Crystal Field Theory, colour
-        and magnetic properties'
-      - Importance of coordination compounds in qualitative analysis, extraction of
-        metals, and biological systems
-      - '---'
-      - '# SECTION C: ORGANIC CHEMISTRY'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: COORDINATION COMPOUNDS
+  subtopics:
+  - Introduction, Werner's theory, ligands, coordination number, denticity, chelation, IUPAC nomenclature of mononuclear coordination compounds, isomerism
+  - 'Bonding: Valence bond approach, basic ideas of Crystal Field Theory, colour and magnetic properties'
+  - Importance of coordination compounds in qualitative analysis, extraction of metals, and biological systems
+  - '---'
+  - '# SECTION C: ORGANIC CHEMISTRY'
+exclusions: []

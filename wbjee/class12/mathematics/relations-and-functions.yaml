@@ -4,8 +4,9 @@ id: relations-and-functions
 title: Relations and Functions
 placeholder: false
 topics:
-    - title: Relations and mappings
-      subtopics:
-        - Types of relations and equivalence relations
-        - 'Mappings: injective, surjective and bijective functions'
-        - Composition and inverse of a mapping
+- title: Relations and mappings
+  subtopics:
+  - Types of relations and equivalence relations
+  - 'Mappings: injective, surjective and bijective functions'
+  - Composition and inverse of a mapping
+exclusions: []

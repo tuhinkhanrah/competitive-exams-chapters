@@ -4,11 +4,9 @@ id: motion-in-a-straight-line
 title: Motion in a Straight Line
 placeholder: true
 topics:
-  - title: Kinematics
-    subtopics:
-      - Kinematics in one and two dimensions (Cartesian coordinates only), projectiles
-      - Uniform circular motion
-      - Relative velocity
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Kinematics
+  subtopics:
+  - Kinematics in one and two dimensions (Cartesian coordinates only), projectiles
+  - Uniform circular motion
+  - Relative velocity
+exclusions: []

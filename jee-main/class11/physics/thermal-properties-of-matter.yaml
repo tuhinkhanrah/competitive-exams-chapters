@@ -4,10 +4,7 @@ id: thermal-properties-of-matter
 title: Thermal Properties of Matter
 placeholder: true
 topics:
-  - title: Thermal Properties
-    subtopics:
-      - 'Heat, temperature, thermal expansion, specific heat capacity, calorimetry,
-        change of state, latent heat. Heat transfer: conduction, convection, and radiation'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Thermal Properties
+  subtopics:
+  - 'Heat, temperature, thermal expansion, specific heat capacity, calorimetry, change of state, latent heat. Heat transfer: conduction, convection, and radiation'
+exclusions: []

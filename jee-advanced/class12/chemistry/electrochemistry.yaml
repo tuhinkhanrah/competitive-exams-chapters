@@ -4,17 +4,14 @@ id: electrochemistry
 title: Electrochemistry
 placeholder: true
 topics:
-  - title: Electrochemistry
-    subtopics:
-      - Electrochemical cells and cell reactions
-      - Standard electrode potentials
-      - Electrochemical work, Nernst equation
-      - Electrochemical series, emf of galvanic cells
-      - Faraday's laws of electrolysis
-      - Electrolytic conductance, specific, equivalent and molar conductivity, Kohlrausch's
-        law
-      - 'Batteries: Primary and Secondary, fuel cells'
-      - Corrosion
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electrochemistry
+  subtopics:
+  - Electrochemical cells and cell reactions
+  - Standard electrode potentials
+  - Electrochemical work, Nernst equation
+  - Electrochemical series, emf of galvanic cells
+  - Faraday's laws of electrolysis
+  - Electrolytic conductance, specific, equivalent and molar conductivity, Kohlrausch's law
+  - 'Batteries: Primary and Secondary, fuel cells'
+  - Corrosion
+exclusions: []

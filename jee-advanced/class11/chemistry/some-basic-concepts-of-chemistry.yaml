@@ -4,14 +4,12 @@ id: some-basic-concepts-of-chemistry
 title: Some Basic Concepts of Chemistry
 placeholder: true
 topics:
-  - title: General Topics
-    subtopics:
-      - Concept of atoms and molecules
-      - Dalton's atomic theory
-      - Mole concept
-      - Chemical formulae
-      - Balanced chemical equations
-      - Concentration in terms of mole fraction, molarity, molality and normality
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: General Topics
+  subtopics:
+  - Concept of atoms and molecules
+  - Dalton's atomic theory
+  - Mole concept
+  - Chemical formulae
+  - Balanced chemical equations
+  - Concentration in terms of mole fraction, molarity, molality and normality
+exclusions: []

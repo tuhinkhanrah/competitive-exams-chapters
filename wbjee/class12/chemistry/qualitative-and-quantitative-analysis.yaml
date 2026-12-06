@@ -4,21 +4,16 @@ id: qualitative-and-quantitative-analysis
 title: Qualitative and Quantitative Analysis
 placeholder: true
 topics:
-  - title: Qualitative and Quantitative Analysis
-    subtopics:
-      - Detection of special elements (N, S, halogens) in organic compounds by Lassaigne
-        test
-      - 'Identification of functional groups: primary aromatic amine, aldehyde, ketone,
-        carboxylic acid and unsaturation'
-      - Calculations based on acid-base and redox titration (dichromatometry and permanganometry)
-      - 'Detection of water-soluble non-interfering acid and basic radicals by dry and
-        wet tests:'
-  - title: Acid radicals
-    subtopics:
-      - $Cl^-, S^{2-}, SO_4^{2-}, NO_2^-, NO_3^-, CO_3^{2-}$
-  - title: Basic radicals
-    subtopics:
-      - $Cu^{2+}, Al^{3+}, Fe^{2+}, Fe^{3+}, Zn^{2+}, Ca^{2+}, Mg^{2+}, Na^+, NH_4^+$
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Qualitative and Quantitative Analysis
+  subtopics:
+  - Detection of special elements (N, S, halogens) in organic compounds by Lassaigne test
+  - 'Identification of functional groups: primary aromatic amine, aldehyde, ketone, carboxylic acid and unsaturation'
+  - Calculations based on acid-base and redox titration (dichromatometry and permanganometry)
+  - 'Detection of water-soluble non-interfering acid and basic radicals by dry and wet tests:'
+- title: Acid radicals
+  subtopics:
+  - $Cl^-, S^{2-}, SO_4^{2-}, NO_2^-, NO_3^-, CO_3^{2-}$
+- title: Basic radicals
+  subtopics:
+  - $Cu^{2+}, Al^{3+}, Fe^{2+}, Fe^{3+}, Zn^{2+}, Ca^{2+}, Mg^{2+}, Na^+, NH_4^+$
+exclusions: []

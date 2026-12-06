@@ -4,8 +4,9 @@ id: permutations-and-combinations
 title: Permutations and Combinations
 placeholder: false
 topics:
-    - title: Permutations and combinations
-      subtopics:
-        - Fundamental principle of counting
-        - Permutations and combinations; meanings of P(n,r) and C(n,r)
-        - Simple applications of permutations and combinations
+- title: Permutations and combinations
+  subtopics:
+  - Fundamental principle of counting
+  - Permutations and combinations; meanings of P(n,r) and C(n,r)
+  - Simple applications of permutations and combinations
+exclusions: []

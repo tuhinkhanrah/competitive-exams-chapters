@@ -4,12 +4,8 @@ id: units-and-measurements
 title: Units and Measurements
 placeholder: true
 topics:
-  - title: Physical World, Measurements, Units & Dimensions
-    subtopics:
-      - Units & Dimensions of physical quantities, dimensional analysis & its applications
-      - Need for measurement, units of measurement, accuracy and precision of measurements,
-        error in measurement, rounding off and order of magnitude, significant figures
-        and their application
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Physical World, Measurements, Units & Dimensions
+  subtopics:
+  - Units & Dimensions of physical quantities, dimensional analysis & its applications
+  - Need for measurement, units of measurement, accuracy and precision of measurements, error in measurement, rounding off and order of magnitude, significant figures and their application
+exclusions: []

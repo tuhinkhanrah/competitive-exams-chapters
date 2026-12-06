@@ -4,16 +4,12 @@ id: structure-of-atom
 title: Structure of Atom
 placeholder: true
 topics:
-  - title: Atomic Structure
-    subtopics:
-      - Bohr model, spectrum of hydrogen atom
-      - Wave-particle duality, de Broglie hypothesis
-      - Uncertainty principle
-      - 'Qualitative quantum mechanical picture of hydrogen atom: Energies, quantum
-        numbers, wave function and probability density (plots only), shapes of $s, p$
-        and $d$ orbitals'
-      - Aufbau principle
-      - Pauli's exclusion principle and Hund's rule
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Atomic Structure
+  subtopics:
+  - Bohr model, spectrum of hydrogen atom
+  - Wave-particle duality, de Broglie hypothesis
+  - Uncertainty principle
+  - 'Qualitative quantum mechanical picture of hydrogen atom: Energies, quantum numbers, wave function and probability density (plots only), shapes of $s, p$ and $d$ orbitals'
+  - Aufbau principle
+  - Pauli's exclusion principle and Hund's rule
+exclusions: []

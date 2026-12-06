@@ -4,8 +4,9 @@ id: trigonometric-functions
 title: Trigonometric Functions
 placeholder: false
 topics:
-    - title: Trigonometric functions
-      subtopics:
-        - Periodicity and graphs of trigonometric functions
-        - Addition and subtraction formulae; multiple- and submultiple-angle formulae
-        - General solutions of trigonometric equations
+- title: Trigonometric functions
+  subtopics:
+  - Periodicity and graphs of trigonometric functions
+  - Addition and subtraction formulae; multiple- and submultiple-angle formulae
+  - General solutions of trigonometric equations
+exclusions: []

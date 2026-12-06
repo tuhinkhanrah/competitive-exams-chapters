@@ -4,24 +4,16 @@ id: equilibrium
 title: Equilibrium
 placeholder: true
 topics:
-  - title: EQUILIBRIUM
-    subtopics:
-      - Dynamic equilibrium concept
-  - title: Physical Equilibria
-    subtopics:
-      - Solid-liquid, liquid-gas, gas-gas, and solid-gas equilibria, Henry's law, general
-        characteristics of physical equilibria
-  - title: Chemical Equilibria
-    subtopics:
-      - Law of chemical equilibrium, equilibrium constants ($K_p$ and $K_c$), significance
-        of $\Delta G$ and $\Delta G^\circ$, factors affecting equilibrium (concentration,
-        pressure, temperature, catalyst), Le Chatelier's principle
-  - title: Ionic Equilibria
-    subtopics:
-      - "Weak and strong electrolytes, ionization of electrolytes, acid-base concepts\
-        \ (Arrhenius, Br\xF8nsted-Lowry, Lewis) and ionization constants, ionization\
-        \ of water, pH scale, common ion effect, hydrolysis of salts and pH of solutions,\
-        \ solubility of sparingly soluble salts, solubility products, buffer solutions"
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: EQUILIBRIUM
+  subtopics:
+  - Dynamic equilibrium concept
+- title: Physical Equilibria
+  subtopics:
+  - Solid-liquid, liquid-gas, gas-gas, and solid-gas equilibria, Henry's law, general characteristics of physical equilibria
+- title: Chemical Equilibria
+  subtopics:
+  - Law of chemical equilibrium, equilibrium constants ($K_p$ and $K_c$), significance of $\Delta G$ and $\Delta G^\circ$, factors affecting equilibrium (concentration, pressure, temperature, catalyst), Le Chatelier's principle
+- title: Ionic Equilibria
+  subtopics:
+  - Weak and strong electrolytes, ionization of electrolytes, acid-base concepts (Arrhenius, Brønsted-Lowry, Lewis) and ionization constants, ionization of water, pH scale, common ion effect, hydrolysis of salts and pH of solutions, solubility of sparingly soluble salts, solubility products, buffer solutions
+exclusions: []

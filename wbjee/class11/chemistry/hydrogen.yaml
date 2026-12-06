@@ -4,15 +4,13 @@ id: hydrogen
 title: Hydrogen
 placeholder: true
 topics:
-  - title: Hydrides
-    subtopics:
-      - hydrides (ionic, covalent and interstitial)
-  - title: Hydrogen Peroxide
-    subtopics:
-      - hydrogen peroxide (preparation, properties, structure & use)
-  - title: Hydrogen as a Fuel
-    subtopics:
-      - hydrogen as a fuel
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Hydrides
+  subtopics:
+  - hydrides (ionic, covalent and interstitial)
+- title: Hydrogen Peroxide
+  subtopics:
+  - hydrogen peroxide (preparation, properties, structure & use)
+- title: Hydrogen as a Fuel
+  subtopics:
+  - hydrogen as a fuel
+exclusions: []

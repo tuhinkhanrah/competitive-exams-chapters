@@ -4,7 +4,8 @@ id: permutations-and-combinations
 title: Permutations and Combinations
 placeholder: false
 topics:
-    - title: Permutations and combinations
-      subtopics:
-        - Permutations and combinations
-        - Counting applications using permutations and combinations
+- title: Permutations and combinations
+  subtopics:
+  - Permutations and combinations
+  - Counting applications using permutations and combinations
+exclusions: []

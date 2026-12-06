@@ -4,10 +4,7 @@ id: electromagnetic-induction
 title: Electromagnetic Induction
 placeholder: true
 topics:
-  - title: Electromagnetic Induction
-    subtopics:
-      - Faraday's law, induced emf and current, Lenz's law, eddy currents, self and
-        mutual inductance
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Induction
+  subtopics:
+  - Faraday's law, induced emf and current, Lenz's law, eddy currents, self and mutual inductance
+exclusions: []

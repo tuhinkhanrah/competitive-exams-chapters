@@ -4,20 +4,14 @@ id: practical-organic-chemistry
 title: Practical Organic Chemistry
 placeholder: true
 topics:
-  - title: Groups I to V
-    subtopics:
-      - Only $\text{Ag}^+$, $\text{Hg}^{2+}$, $\text{Cu}^{2+}$, $\text{Pb}^{2+}$, $\text{Fe}^{3+}$,
-        $\text{Cr}^{3+}$, $\text{Al}^{3+}$, $\text{Ca}^{2+}$, $\text{Ba}^{2+}$, $\text{Zn}^{2+}$,
-        $\text{Mn}^{2+}$ and $\text{Mg}^{2+}$
-  - title: Anions
-    subtopics:
-      - Nitrate, halides (excluding fluoride), carbonate and bicarbonate, sulphate and
-        sulphide
-  - title: Practical Organic Chemistry
-    subtopics:
-      - Detection of elements (N, S, halogens)
-      - 'Detection and identification of the following functional groups: hydroxyl (alcoholic
-        and phenolic), carbonyl (aldehyde and ketone), carboxyl, amino and nitro'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Groups I to V
+  subtopics:
+  - Only $\text{Ag}^+$, $\text{Hg}^{2+}$, $\text{Cu}^{2+}$, $\text{Pb}^{2+}$, $\text{Fe}^{3+}$, $\text{Cr}^{3+}$, $\text{Al}^{3+}$, $\text{Ca}^{2+}$, $\text{Ba}^{2+}$, $\text{Zn}^{2+}$, $\text{Mn}^{2+}$ and $\text{Mg}^{2+}$
+- title: Anions
+  subtopics:
+  - Nitrate, halides (excluding fluoride), carbonate and bicarbonate, sulphate and sulphide
+- title: Practical Organic Chemistry
+  subtopics:
+  - Detection of elements (N, S, halogens)
+  - 'Detection and identification of the following functional groups: hydroxyl (alcoholic and phenolic), carbonyl (aldehyde and ketone), carboxyl, amino and nitro'
+exclusions: []

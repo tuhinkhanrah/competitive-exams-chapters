@@ -4,33 +4,26 @@ id: organic-chemistry-some-basic-principles-and-techniques
 title: Organic Chemistry – Some Basic Principles and Techniques
 placeholder: true
 topics:
-  - title: Purification Methods
-    subtopics:
-      - Crystallization, sublimation, distillation, differential extraction, chromatography
-        (principles and applications)
-  - title: Qualitative Analysis
-    subtopics:
-      - Detection of nitrogen, sulphur, phosphorus, and halogens
-  - title: Quantitative Analysis
-    subtopics:
-      - Basic principles for estimation of carbon, hydrogen, nitrogen, halogens, sulphur,
-        and phosphorus
-  - title: PURIFICATION AND CHARACTERISATION OF ORGANIC COMPOUNDS
-    subtopics:
-      - Calculations of empirical and molecular formulae
-      - numerical problems
-  - title: SOME BASIC PRINCIPLES OF ORGANIC CHEMISTRY
-    subtopics:
-      - Tetravalency of carbon, shapes of simple molecules, hybridization (s and p)
-      - Classification of organic compounds based on functional groups (halogens, oxygen,
-        nitrogen, sulphur), homologous series
-      - 'Isomerism: Structural and stereoisomerism'
-      - 'Nomenclature: Trivial and IUPAC'
-      - 'Covalent bond fission: Homolytic and heterolytic fission, free radicals, carbocations,
-        carbanions, stability of carbocations and free radicals, electrophiles and nucleophiles'
-      - 'Electronic displacement effects: Inductive effect, electromeric effect, resonance,
-        hyperconjugation'
-      - 'Common organic reaction types: Substitution, addition, elimination, rearrangement'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Purification Methods
+  subtopics:
+  - Crystallization, sublimation, distillation, differential extraction, chromatography (principles and applications)
+- title: Qualitative Analysis
+  subtopics:
+  - Detection of nitrogen, sulphur, phosphorus, and halogens
+- title: Quantitative Analysis
+  subtopics:
+  - Basic principles for estimation of carbon, hydrogen, nitrogen, halogens, sulphur, and phosphorus
+- title: PURIFICATION AND CHARACTERISATION OF ORGANIC COMPOUNDS
+  subtopics:
+  - Calculations of empirical and molecular formulae
+  - numerical problems
+- title: SOME BASIC PRINCIPLES OF ORGANIC CHEMISTRY
+  subtopics:
+  - Tetravalency of carbon, shapes of simple molecules, hybridization (s and p)
+  - Classification of organic compounds based on functional groups (halogens, oxygen, nitrogen, sulphur), homologous series
+  - 'Isomerism: Structural and stereoisomerism'
+  - 'Nomenclature: Trivial and IUPAC'
+  - 'Covalent bond fission: Homolytic and heterolytic fission, free radicals, carbocations, carbanions, stability of carbocations and free radicals, electrophiles and nucleophiles'
+  - 'Electronic displacement effects: Inductive effect, electromeric effect, resonance, hyperconjugation'
+  - 'Common organic reaction types: Substitution, addition, elimination, rearrangement'
+exclusions: []

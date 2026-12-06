@@ -4,8 +4,9 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability
-      subtopics:
-        - Probability of an event; mutually exclusive and exhaustive events
-        - Equally likely events, unions and intersections
-        - Use of set operations and Venn diagrams in probability
+- title: Probability
+  subtopics:
+  - Probability of an event; mutually exclusive and exhaustive events
+  - Equally likely events, unions and intersections
+  - Use of set operations and Venn diagrams in probability
+exclusions: []

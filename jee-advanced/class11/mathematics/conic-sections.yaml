@@ -4,13 +4,14 @@ id: conic-sections
 title: Conic Sections
 placeholder: false
 topics:
-    - title: Circles
-      subtopics:
-        - Circle equations, tangents, normals and chords
-        - Parametric equations of a circle
-        - Intersections of a circle with a line or another circle
-        - Circle through the intersections of two circles or of a circle and a line
-    - title: Parabola, ellipse and hyperbola
-      subtopics:
-        - Standard equations, foci, directrices and eccentricities
-        - Parametric equations, tangents and normals
+- title: Circles
+  subtopics:
+  - Circle equations, tangents, normals and chords
+  - Parametric equations of a circle
+  - Intersections of a circle with a line or another circle
+  - Circle through the intersections of two circles or of a circle and a line
+- title: Parabola, ellipse and hyperbola
+  subtopics:
+  - Standard equations, foci, directrices and eccentricities
+  - Parametric equations, tangents and normals
+exclusions: []

@@ -4,6 +4,7 @@ id: applications-of-integrals
 title: Applications of Integrals
 placeholder: false
 topics:
-    - title: Applications of integrals
-      subtopics:
-        - Areas of regions bounded by simple curves in standard forms
+- title: Applications of integrals
+  subtopics:
+  - Areas of regions bounded by simple curves in standard forms
+exclusions: []

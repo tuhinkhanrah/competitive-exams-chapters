@@ -4,11 +4,8 @@ id: wave-optics
 title: Wave Optics
 placeholder: true
 topics:
-  - title: Wave Optics
-    subtopics:
-      - Huygens' principle, interference limited to Young's double slit experiment.
-        Diffraction due to a single slit. Polarization of light, plane polarized light
-      - Brewster's law, Polaroids
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Wave Optics
+  subtopics:
+  - Huygens' principle, interference limited to Young's double slit experiment. Diffraction due to a single slit. Polarization of light, plane polarized light
+  - Brewster's law, Polaroids
+exclusions: []

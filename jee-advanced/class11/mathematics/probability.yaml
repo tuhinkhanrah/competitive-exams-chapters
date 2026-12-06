@@ -4,9 +4,10 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability
-      subtopics:
-        - Random experiments, sample spaces and impossible, simple and compound events
-        - Addition and multiplication rules; conditional probability and independence
-        - Total probability and Bayes' theorem
-        - Probability calculations using permutations and combinations
+- title: Probability
+  subtopics:
+  - Random experiments, sample spaces and impossible, simple and compound events
+  - Addition and multiplication rules; conditional probability and independence
+  - Total probability and Bayes' theorem
+  - Probability calculations using permutations and combinations
+exclusions: []

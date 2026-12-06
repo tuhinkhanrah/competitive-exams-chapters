@@ -4,8 +4,9 @@ id: statistics
 title: Statistics
 placeholder: false
 topics:
-    - title: Statistics
-      subtopics:
-        - Mean, median and mode for grouped and ungrouped data
-        - Standard deviation, variance and mean deviation for grouped and ungrouped data
-        - Measures of dispersion
+- title: Statistics
+  subtopics:
+  - Mean, median and mode for grouped and ungrouped data
+  - Standard deviation, variance and mean deviation for grouped and ungrouped data
+  - Measures of dispersion
+exclusions: []

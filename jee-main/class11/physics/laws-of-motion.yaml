@@ -4,15 +4,10 @@ id: laws-of-motion
 title: Laws of Motion
 placeholder: true
 topics:
-  - title: Laws of Motion
-    subtopics:
-      - Force and inertia, Newton's First Law of motion, momentum, Newton's Second Law
-        of motion, impulse, Newton's Third Law of motion
-      - Law of conservation of linear momentum and its applications, equilibrium of
-        concurrent forces
-      - Static and kinetic friction, laws of friction, rolling friction
-      - Dynamics of uniform circular motion, centripetal force and its applications
-        (vehicle on a level circular road, vehicle on a banked road)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Laws of Motion
+  subtopics:
+  - Force and inertia, Newton's First Law of motion, momentum, Newton's Second Law of motion, impulse, Newton's Third Law of motion
+  - Law of conservation of linear momentum and its applications, equilibrium of concurrent forces
+  - Static and kinetic friction, laws of friction, rolling friction
+  - Dynamics of uniform circular motion, centripetal force and its applications (vehicle on a level circular road, vehicle on a banked road)
+exclusions: []

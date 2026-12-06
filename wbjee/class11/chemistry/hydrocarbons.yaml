@@ -4,27 +4,16 @@ id: hydrocarbons
 title: Hydrocarbons
 placeholder: true
 topics:
-  - title: Alkanes
-    subtopics:
-      - Nomenclature, isomerism, conformations (ethane only), physical properties (up
-        to 6 carbons) and chemical reactions including halogenations, free radical mechanism,
-        combustion and pyrolysis
-  - title: Alkenes
-    subtopics:
-      - 'Nomenclature, structure of double bond (ethene), geometrical isomerism, physical
-        properties (up to 3 carbons) and methods of preparation. Chemical reactions:
-        addition of hydrogen, halogen, water, hydrogen halides (Markovnikov''s addition
-        and peroxide effect), ozonolysis and oxidation. Mechanism of electrophilic addition'
-  - title: Alkynes
-    subtopics:
-      - 'Nomenclature, structure of triple bond (ethyne), physical and chemical properties
-        (up to 3 carbons) and preparation. Chemical reactions: addition of hydrogen,
-        halogens, hydrogen halides and water'
-  - title: Aromatic Hydrocarbons
-    subtopics:
-      - "Introduction, IUPAC nomenclature. Benzene: resonance, H\xFCckel's rule and\
-        \ aromaticity, chemical properties, mechanism of electrophilic substitution:\
-        \ nitration, sulphonation, halogenations, Friedel-Crafts alkylation and acylation"
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Alkanes
+  subtopics:
+  - Nomenclature, isomerism, conformations (ethane only), physical properties (up to 6 carbons) and chemical reactions including halogenations, free radical mechanism, combustion and pyrolysis
+- title: Alkenes
+  subtopics:
+  - 'Nomenclature, structure of double bond (ethene), geometrical isomerism, physical properties (up to 3 carbons) and methods of preparation. Chemical reactions: addition of hydrogen, halogen, water, hydrogen halides (Markovnikov''s addition and peroxide effect), ozonolysis and oxidation. Mechanism of electrophilic addition'
+- title: Alkynes
+  subtopics:
+  - 'Nomenclature, structure of triple bond (ethyne), physical and chemical properties (up to 3 carbons) and preparation. Chemical reactions: addition of hydrogen, halogens, hydrogen halides and water'
+- title: Aromatic Hydrocarbons
+  subtopics:
+  - 'Introduction, IUPAC nomenclature. Benzene: resonance, Hückel''s rule and aromaticity, chemical properties, mechanism of electrophilic substitution: nitration, sulphonation, halogenations, Friedel-Crafts alkylation and acylation'
+exclusions: []

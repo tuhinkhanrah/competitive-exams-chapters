@@ -4,8 +4,9 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability
-      subtopics:
-        - Addition and multiplication theorems of probability
-        - Bayes' theorem
-        - Probability distribution of a random variable
+- title: Probability
+  subtopics:
+  - Addition and multiplication theorems of probability
+  - Bayes' theorem
+  - Probability distribution of a random variable
+exclusions: []

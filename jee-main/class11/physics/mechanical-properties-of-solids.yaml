@@ -4,10 +4,7 @@ id: mechanical-properties-of-solids
 title: Mechanical Properties of Solids
 placeholder: true
 topics:
-  - title: Elasticity
-    subtopics:
-      - Elastic behaviour, stress-strain relationship, Hooke's Law, Young's modulus,
-        bulk modulus, modulus of rigidity
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Elasticity
+  subtopics:
+  - Elastic behaviour, stress-strain relationship, Hooke's Law, Young's modulus, bulk modulus, modulus of rigidity
+exclusions: []

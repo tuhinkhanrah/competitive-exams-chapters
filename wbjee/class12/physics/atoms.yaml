@@ -4,11 +4,8 @@ id: atoms
 title: Atoms
 placeholder: true
 topics:
-  - title: Atomic Physics
-    subtopics:
-      - Alpha-particle scattering experiment, Rutherford's nuclear atom model
-      - Bohr model of hydrogen atom, energy levels in a hydrogen atom, hydrogen spectrum,
-        continuous & characteristic X-rays, Moseley's law
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Atomic Physics
+  subtopics:
+  - Alpha-particle scattering experiment, Rutherford's nuclear atom model
+  - Bohr model of hydrogen atom, energy levels in a hydrogen atom, hydrogen spectrum, continuous & characteristic X-rays, Moseley's law
+exclusions: []

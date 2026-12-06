@@ -4,12 +4,7 @@ id: waves
 title: Waves
 placeholder: true
 topics:
-  - title: Waves
-    subtopics:
-      - Wave motion, longitudinal and transverse waves, speed of a travelling wave,
-        displacement relation for a progressive wave, principle of superposition of
-        waves, reflection of waves, standing waves in strings and organ pipes, fundamental
-        mode and harmonics, beats
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Waves
+  subtopics:
+  - Wave motion, longitudinal and transverse waves, speed of a travelling wave, displacement relation for a progressive wave, principle of superposition of waves, reflection of waves, standing waves in strings and organ pipes, fundamental mode and harmonics, beats
+exclusions: []

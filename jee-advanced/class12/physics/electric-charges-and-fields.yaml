@@ -4,14 +4,10 @@ id: electric-charges-and-fields
 title: Electric Charges and Fields
 placeholder: true
 topics:
-  - title: Electrostatics
-    subtopics:
-      - Coulomb's law
-      - Electric field lines
-      - Flux of electric field
-      - Gauss's law and its application in simple cases, such as, to find field due
-        to infinitely long straight wire, uniformly charged infinite plane sheet and
-        uniformly charged thin spherical shell
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electrostatics
+  subtopics:
+  - Coulomb's law
+  - Electric field lines
+  - Flux of electric field
+  - Gauss's law and its application in simple cases, such as, to find field due to infinitely long straight wire, uniformly charged infinite plane sheet and uniformly charged thin spherical shell
+exclusions: []

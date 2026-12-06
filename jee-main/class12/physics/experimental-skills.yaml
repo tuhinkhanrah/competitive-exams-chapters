@@ -4,32 +4,25 @@ id: experimental-skills
 title: Experimental Skills
 placeholder: true
 topics:
-  - title: Experimental Skills
-    subtopics:
-      - 'Familiarity with the basic approach and observations of the experiments and
-        activities:'
-      - Vernier calipers - its use to measure internal/external diameter and depth of
-        a vessel
-      - Screw gauge - its use to determine thickness/diameter of thin sheet/wire
-      - Simple pendulum - dissipation of energy by plotting a graph between square of
-        amplitude and time
-      - Metre scale - mass of a given object by principle of moments
-      - Young's modulus of elasticity of the material of a metallic wire
-      - Surface tension of water by capillary rise and effect of detergents
-      - Co-efficient of viscosity of a given viscous liquid by measuring terminal velocity
-        of a spherical body
-      - Speed of sound in air at room temperature using a resonance tube
-      - Specific heat capacity of a given (i) solid and (ii) liquid by method of mixtures
-      - Resistivity of the material of a given wire using a metre bridge
-      - Resistance of a given wire using Ohm's law
-      - Resistance and figure of merit of a galvanometer by half deflection method
-      - Focal length of (i) Convex mirror, (ii) Concave mirror, and (iii) Convex lens
-        using parallax method
-      - Plot of angle of deviation vs angle of incidence for a triangular prism
-      - Refractive index of a glass slab using a travelling microscope
-      - Characteristic curves of a p-n junction diode in forward and reverse bias
-      - Characteristic curves of a Zener diode and finding reverse breakdown voltage
-      - Identification of diode, LED, resistor, capacitor from a mixed collection
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Experimental Skills
+  subtopics:
+  - 'Familiarity with the basic approach and observations of the experiments and activities:'
+  - Vernier calipers - its use to measure internal/external diameter and depth of a vessel
+  - Screw gauge - its use to determine thickness/diameter of thin sheet/wire
+  - Simple pendulum - dissipation of energy by plotting a graph between square of amplitude and time
+  - Metre scale - mass of a given object by principle of moments
+  - Young's modulus of elasticity of the material of a metallic wire
+  - Surface tension of water by capillary rise and effect of detergents
+  - Co-efficient of viscosity of a given viscous liquid by measuring terminal velocity of a spherical body
+  - Speed of sound in air at room temperature using a resonance tube
+  - Specific heat capacity of a given (i) solid and (ii) liquid by method of mixtures
+  - Resistivity of the material of a given wire using a metre bridge
+  - Resistance of a given wire using Ohm's law
+  - Resistance and figure of merit of a galvanometer by half deflection method
+  - Focal length of (i) Convex mirror, (ii) Concave mirror, and (iii) Convex lens using parallax method
+  - Plot of angle of deviation vs angle of incidence for a triangular prism
+  - Refractive index of a glass slab using a travelling microscope
+  - Characteristic curves of a p-n junction diode in forward and reverse bias
+  - Characteristic curves of a Zener diode and finding reverse breakdown voltage
+  - Identification of diode, LED, resistor, capacitor from a mixed collection
+exclusions: []

@@ -4,10 +4,7 @@ id: atoms
 title: Atoms
 placeholder: true
 topics:
-  - title: Atoms
-    subtopics:
-      - Alpha-particle scattering experiment, Rutherford's model of atom, Bohr model,
-        energy levels, hydrogen spectrum
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Atoms
+  subtopics:
+  - Alpha-particle scattering experiment, Rutherford's model of atom, Bohr model, energy levels, hydrogen spectrum
+exclusions: []

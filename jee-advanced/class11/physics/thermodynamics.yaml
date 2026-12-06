@@ -4,11 +4,8 @@ id: thermodynamics
 title: Thermodynamics
 placeholder: true
 topics:
-  - title: Thermal Physics
-    subtopics:
-      - Equivalence of heat and work
-      - Second law of thermodynamics, reversible and irreversible processes, Carnot
-        engine and its efficiency
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Thermal Physics
+  subtopics:
+  - Equivalence of heat and work
+  - Second law of thermodynamics, reversible and irreversible processes, Carnot engine and its efficiency
+exclusions: []

@@ -4,18 +4,13 @@ id: aldehydes-ketones-and-carboxylic-acids
 title: Aldehydes, Ketones and Carboxylic Acids
 placeholder: true
 topics:
-  - title: ORGANIC COMPOUNDS CONTAINING OXYGEN
-    subtopics:
-      - 'General methods of preparation, properties, reactions, and uses of:'
-  - title: Aldehydes and Ketones
-    subtopics:
-      - Nature of carbonyl group, nucleophilic addition reactions (HCN, $NH_3$ and derivatives,
-        Grignard reagent), oxidation, reduction (Wolff-Kishner and Clemmensen), acidity
-        of $\alpha$-hydrogen, Aldol condensation, Cannizzaro reaction, Haloform reaction,
-        distinction tests between aldehydes and ketones
-  - title: Carboxylic Acids
-    subtopics:
-      - Acidic strength and factors affecting it
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: ORGANIC COMPOUNDS CONTAINING OXYGEN
+  subtopics:
+  - 'General methods of preparation, properties, reactions, and uses of:'
+- title: Aldehydes and Ketones
+  subtopics:
+  - Nature of carbonyl group, nucleophilic addition reactions (HCN, $NH_3$ and derivatives, Grignard reagent), oxidation, reduction (Wolff-Kishner and Clemmensen), acidity of $\alpha$-hydrogen, Aldol condensation, Cannizzaro reaction, Haloform reaction, distinction tests between aldehydes and ketones
+- title: Carboxylic Acids
+  subtopics:
+  - Acidic strength and factors affecting it
+exclusions: []

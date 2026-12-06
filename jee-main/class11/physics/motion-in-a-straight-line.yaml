@@ -4,12 +4,7 @@ id: motion-in-a-straight-line
 title: Motion in a Straight Line
 placeholder: true
 topics:
-  - title: Motion in a Straight Line
-    subtopics:
-      - Frame of reference, speed and velocity, uniform and non-uniform motion, average
-        speed and instantaneous velocity, uniformly accelerated motion, velocity-time
-        graph, position-time graph, relations for uniformly accelerated motion, relative
-        velocity
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Motion in a Straight Line
+  subtopics:
+  - Frame of reference, speed and velocity, uniform and non-uniform motion, average speed and instantaneous velocity, uniformly accelerated motion, velocity-time graph, position-time graph, relations for uniformly accelerated motion, relative velocity
+exclusions: []

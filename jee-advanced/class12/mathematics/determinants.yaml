@@ -4,7 +4,8 @@ id: determinants
 title: Determinants
 placeholder: false
 topics:
-    - title: Matrices and determinants
-      subtopics:
-        - Determinants of order up to three; adjoint and inverse
-        - Solutions of simultaneous linear equations in two or three variables
+- title: Matrices and determinants
+  subtopics:
+  - Determinants of order up to three; adjoint and inverse
+  - Solutions of simultaneous linear equations in two or three variables
+exclusions: []

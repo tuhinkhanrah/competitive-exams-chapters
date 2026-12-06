@@ -4,8 +4,9 @@ id: binomial-theorem
 title: Binomial Theorem
 placeholder: false
 topics:
-    - title: Binomial theorem
-      subtopics:
-        - Expansion for a positive integral index
-        - General term and middle term
-        - Simple applications
+- title: Binomial theorem
+  subtopics:
+  - Expansion for a positive integral index
+  - General term and middle term
+  - Simple applications
+exclusions: []

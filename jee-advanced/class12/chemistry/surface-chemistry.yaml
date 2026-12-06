@@ -4,13 +4,9 @@ id: surface-chemistry
 title: Surface Chemistry
 placeholder: true
 topics:
-  - title: Surface Chemistry
-    subtopics:
-      - 'Elementary concepts of adsorption: Physisorption and Chemisorption, Freundlich
-        adsorption isotherm'
-      - 'Colloids: types, methods of preparation and general properties'
-      - Elementary ideas of emulsions, surfactants and micelles (only definitions and
-        examples)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Surface Chemistry
+  subtopics:
+  - 'Elementary concepts of adsorption: Physisorption and Chemisorption, Freundlich adsorption isotherm'
+  - 'Colloids: types, methods of preparation and general properties'
+  - Elementary ideas of emulsions, surfactants and micelles (only definitions and examples)
+exclusions: []

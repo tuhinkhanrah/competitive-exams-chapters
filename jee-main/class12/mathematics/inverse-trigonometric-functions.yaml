@@ -4,7 +4,8 @@ id: inverse-trigonometric-functions
 title: Inverse Trigonometric Functions
 placeholder: false
 topics:
-    - title: Inverse trigonometric functions
-      subtopics:
-        - Domains, ranges and principal values
-        - Elementary properties of inverse trigonometric functions
+- title: Inverse trigonometric functions
+  subtopics:
+  - Domains, ranges and principal values
+  - Elementary properties of inverse trigonometric functions
+exclusions: []

@@ -4,8 +4,9 @@ id: mathematical-induction
 title: Mathematical Induction
 placeholder: false
 topics:
-    - title: Mathematical induction
-      subtopics:
-        - Principle of mathematical induction
-        - Induction proofs for sums of squares and cubes
-        - Induction proofs of divisibility properties
+- title: Mathematical induction
+  subtopics:
+  - Principle of mathematical induction
+  - Induction proofs for sums of squares and cubes
+  - Induction proofs of divisibility properties
+exclusions: []

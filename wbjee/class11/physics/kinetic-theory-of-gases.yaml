@@ -4,14 +4,10 @@ id: kinetic-theory-of-gases
 title: Kinetic Theory of Gases
 placeholder: true
 topics:
-  - title: Kinetic Theory of Gases
-    subtopics:
-      - Equation of state of a perfect gas, kinetic theory of gases, assumptions in
-        Kinetic theory of gases, concept of pressure & temperature
-      - RMS speed of gas molecules
-      - degrees of freedom, law of equipartition of energy (introductory ideas) & application
-        to specific heats of gases
-      - mean free path, Avogadro's number
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Kinetic Theory of Gases
+  subtopics:
+  - Equation of state of a perfect gas, kinetic theory of gases, assumptions in Kinetic theory of gases, concept of pressure & temperature
+  - RMS speed of gas molecules
+  - degrees of freedom, law of equipartition of energy (introductory ideas) & application to specific heats of gases
+  - mean free path, Avogadro's number
+exclusions: []

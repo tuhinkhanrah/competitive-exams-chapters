@@ -4,18 +4,11 @@ id: electrostatic-potential-and-capacitance
 title: Electrostatic Potential and Capacitance
 placeholder: true
 topics:
-  - title: Electric Potential
-    subtopics:
-      - Electric potential and its calculation for a point charge, electric dipole and
-        system of charges
-      - potential difference, equipotential surfaces, electrical potential energy of
-        a system of two point charges and of electric dipole in an electrostatic field
-  - title: Capacitors
-    subtopics:
-      - Conductors and insulators, dielectrics and electric polarization, capacitors
-        and capacitance, combination of capacitors in series and parallel, capacitance
-        of a parallel plate capacitor with and without dielectric medium between the
-        plates, energy stored in a capacitor
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electric Potential
+  subtopics:
+  - Electric potential and its calculation for a point charge, electric dipole and system of charges
+  - potential difference, equipotential surfaces, electrical potential energy of a system of two point charges and of electric dipole in an electrostatic field
+- title: Capacitors
+  subtopics:
+  - Conductors and insulators, dielectrics and electric polarization, capacitors and capacitance, combination of capacitors in series and parallel, capacitance of a parallel plate capacitor with and without dielectric medium between the plates, energy stored in a capacitor
+exclusions: []

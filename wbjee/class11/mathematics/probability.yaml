@@ -4,9 +4,10 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability
-      subtopics:
-        - Notion of probability
-        - Addition and multiplication rules
-        - Conditional probability and Bayes' theorem
-        - Independence of events, repeated independent trials and binomial distribution
+- title: Probability
+  subtopics:
+  - Notion of probability
+  - Addition and multiplication rules
+  - Conditional probability and Bayes' theorem
+  - Independence of events, repeated independent trials and binomial distribution
+exclusions: []

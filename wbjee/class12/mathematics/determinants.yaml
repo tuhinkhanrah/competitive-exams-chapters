@@ -4,8 +4,9 @@ id: determinants
 title: Determinants
 placeholder: false
 topics:
-    - title: Determinants and linear systems
-      subtopics:
-        - Determinants, properties, minors and cofactors
-        - Adjoint, non-singular matrices and inverse
-        - Solutions of systems of linear equations in up to three variables
+- title: Determinants and linear systems
+  subtopics:
+  - Determinants, properties, minors and cofactors
+  - Adjoint, non-singular matrices and inverse
+  - Solutions of systems of linear equations in up to three variables
+exclusions: []

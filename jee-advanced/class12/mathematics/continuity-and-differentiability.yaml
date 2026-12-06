@@ -4,11 +4,12 @@ id: continuity-and-differentiability
 title: Continuity and Differentiability
 placeholder: false
 topics:
-    - title: Differential calculus
-      subtopics:
-        - Limits and continuity; limit and continuity rules for sums, differences, products and quotients
-        - Continuity of composite functions and the intermediate value property
-        - Derivatives and the sum, difference, product, quotient and chain rules
-        - Derivatives of polynomial, rational, trigonometric, inverse trigonometric, exponential and logarithmic functions
-        - Implicit differentiation and derivatives up to order two
-        - Rolle's theorem and Lagrange's mean value theorem, with geometric interpretations
+- title: Differential calculus
+  subtopics:
+  - Limits and continuity; limit and continuity rules for sums, differences, products and quotients
+  - Continuity of composite functions and the intermediate value property
+  - Derivatives and the sum, difference, product, quotient and chain rules
+  - Derivatives of polynomial, rational, trigonometric, inverse trigonometric, exponential and logarithmic functions
+  - Implicit differentiation and derivatives up to order two
+  - Rolle's theorem and Lagrange's mean value theorem, with geometric interpretations
+exclusions: []

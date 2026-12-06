@@ -4,15 +4,12 @@ id: chemical-kinetics
 title: Chemical Kinetics
 placeholder: true
 topics:
-  - title: Chemical Kinetics
-    subtopics:
-      - Rates of chemical reactions
-      - Order and molecularity of reactions
-      - Rate law, rate constant, half-life
-      - Differential and integrated rate expressions for zero and first order reactions
-      - Temperature dependence of rate constant (Arrhenius equation and activation energy)
-      - 'Catalysis: Homogeneous and heterogeneous, activity and selectivity of solid
-        catalysts, enzyme catalysis and its mechanism'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Chemical Kinetics
+  subtopics:
+  - Rates of chemical reactions
+  - Order and molecularity of reactions
+  - Rate law, rate constant, half-life
+  - Differential and integrated rate expressions for zero and first order reactions
+  - Temperature dependence of rate constant (Arrhenius equation and activation energy)
+  - 'Catalysis: Homogeneous and heterogeneous, activity and selectivity of solid catalysts, enzyme catalysis and its mechanism'
+exclusions: []

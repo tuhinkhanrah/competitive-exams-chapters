@@ -4,9 +4,10 @@ id: theory-of-equations
 title: Theory of Equations
 placeholder: false
 topics:
-    - title: Polynomial and quadratic equations
-      subtopics:
-        - Fundamental theorem of algebra
-        - Quadratic equations with real coefficients; roots, nature of roots and relations with coefficients
-        - Formation of quadratic equations from roots
-        - Sign and magnitude of ax^2 + bx + c for rational coefficients
+- title: Polynomial and quadratic equations
+  subtopics:
+  - Fundamental theorem of algebra
+  - Quadratic equations with real coefficients; roots, nature of roots and relations with coefficients
+  - Formation of quadratic equations from roots
+  - Sign and magnitude of ax^2 + bx + c for rational coefficients
+exclusions: []

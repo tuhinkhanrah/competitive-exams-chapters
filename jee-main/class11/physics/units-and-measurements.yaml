@@ -4,11 +4,9 @@ id: units-and-measurements
 title: Units and Measurements
 placeholder: true
 topics:
-  - title: Units and Measurements
-    subtopics:
-      - Units of measurements, System of units, SI Units, fundamental and derived units
-      - Least count, significant figures, Errors in measurements
-      - Dimensions of Physics quantities, dimensional analysis, and its applications
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Units and Measurements
+  subtopics:
+  - Units of measurements, System of units, SI Units, fundamental and derived units
+  - Least count, significant figures, Errors in measurements
+  - Dimensions of Physics quantities, dimensional analysis, and its applications
+exclusions: []

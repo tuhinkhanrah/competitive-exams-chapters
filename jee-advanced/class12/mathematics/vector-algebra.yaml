@@ -4,8 +4,9 @@ id: vector-algebra
 title: Vector Algebra
 placeholder: false
 topics:
-    - title: Vectors
-      subtopics:
-        - Vector addition and scalar multiplication
-        - Dot and cross products and their geometrical interpretations
-        - Scalar and vector triple products and their geometrical interpretations
+- title: Vectors
+  subtopics:
+  - Vector addition and scalar multiplication
+  - Dot and cross products and their geometrical interpretations
+  - Scalar and vector triple products and their geometrical interpretations
+exclusions: []

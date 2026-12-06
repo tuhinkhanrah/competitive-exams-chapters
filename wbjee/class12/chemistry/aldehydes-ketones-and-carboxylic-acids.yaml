@@ -4,15 +4,10 @@ id: aldehydes-ketones-and-carboxylic-acids
 title: Aldehydes, Ketones and Carboxylic Acids
 placeholder: true
 topics:
-  - title: Aldehydes and Ketones
-    subtopics:
-      - Nomenclature, nature of carbonyl group, methods of preparation, physical and
-        chemical properties, mechanism of nucleophilic addition, reactivity of alpha
-        hydrogen in aldehydes, and uses
-  - title: Carboxylic Acids
-    subtopics:
-      - Nomenclature, acidic nature, methods of preparation, physical and chemical properties,
-        and uses
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Aldehydes and Ketones
+  subtopics:
+  - Nomenclature, nature of carbonyl group, methods of preparation, physical and chemical properties, mechanism of nucleophilic addition, reactivity of alpha hydrogen in aldehydes, and uses
+- title: Carboxylic Acids
+  subtopics:
+  - Nomenclature, acidic nature, methods of preparation, physical and chemical properties, and uses
+exclusions: []

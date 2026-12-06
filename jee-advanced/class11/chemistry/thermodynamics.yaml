@@ -4,16 +4,14 @@ id: thermodynamics
 title: Thermodynamics
 placeholder: true
 topics:
-  - title: Chemical Thermodynamics
-    subtopics:
-      - Intensive and extensive properties, state functions, First law of thermodynamics
-      - Internal energy, work (pressure-volume only) and heat
-      - Enthalpy, heat capacity, standard state, Hess's law
-      - Enthalpy of reaction, fusion and vaporization, and lattice enthalpy
-      - Second law of thermodynamics
-      - Entropy
-      - Gibbs energy
-      - Criteria of equilibrium and spontaneity
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Chemical Thermodynamics
+  subtopics:
+  - Intensive and extensive properties, state functions, First law of thermodynamics
+  - Internal energy, work (pressure-volume only) and heat
+  - Enthalpy, heat capacity, standard state, Hess's law
+  - Enthalpy of reaction, fusion and vaporization, and lattice enthalpy
+  - Second law of thermodynamics
+  - Entropy
+  - Gibbs energy
+  - Criteria of equilibrium and spontaneity
+exclusions: []

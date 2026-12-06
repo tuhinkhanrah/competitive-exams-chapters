@@ -4,11 +4,7 @@ id: redox-reactions
 title: Redox Reactions
 placeholder: true
 topics:
-  - title: Redox Reactions
-    subtopics:
-      - Concept of oxidation and reduction, redox reactions, oxidation number, balancing
-        redox reactions in terms of loss and gain of electrons and change in oxidation
-        number, applications of redox reactions in permanganometry and dichromatometry
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Redox Reactions
+  subtopics:
+  - Concept of oxidation and reduction, redox reactions, oxidation number, balancing redox reactions in terms of loss and gain of electrons and change in oxidation number, applications of redox reactions in permanganometry and dichromatometry
+exclusions: []

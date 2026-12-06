@@ -4,8 +4,9 @@ id: logarithms
 title: Logarithms
 placeholder: false
 topics:
-  - title: Logarithms
-    subtopics:
-      - Definition
-      - General properties
-      - Change of base
+- title: Logarithms
+  subtopics:
+  - Definition
+  - General properties
+  - Change of base
+exclusions: []

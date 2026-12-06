@@ -4,9 +4,7 @@ id: the-physical-world
 title: The Physical World
 placeholder: true
 topics:
-  - title: Physical World, Measurements, Units & Dimensions
-    subtopics:
-      - Physical World, fundamental and derived units
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Physical World, Measurements, Units & Dimensions
+  subtopics:
+  - Physical World, fundamental and derived units
+exclusions: []

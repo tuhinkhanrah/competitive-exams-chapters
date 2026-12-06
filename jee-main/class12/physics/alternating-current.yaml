@@ -4,11 +4,7 @@ id: alternating-current
 title: Alternating Current
 placeholder: true
 topics:
-  - title: Alternating Current
-    subtopics:
-      - Peak and RMS value of alternating current/voltage, reactance and impedance,
-        LCR series circuit, resonance, power in AC circuits, wattless current, AC generator
-        and transformer
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Alternating Current
+  subtopics:
+  - Peak and RMS value of alternating current/voltage, reactance and impedance, LCR series circuit, resonance, power in AC circuits, wattless current, AC generator and transformer
+exclusions: []

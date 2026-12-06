@@ -4,7 +4,8 @@ id: probability
 title: Probability
 placeholder: false
 topics:
-    - title: Probability
-      subtopics:
-        - Conditional probability, multiplication theorem and Bayes' theorem
-        - Independence of events, repeated independent trials and binomial distribution
+- title: Probability
+  subtopics:
+  - Conditional probability, multiplication theorem and Bayes' theorem
+  - Independence of events, repeated independent trials and binomial distribution
+exclusions: []

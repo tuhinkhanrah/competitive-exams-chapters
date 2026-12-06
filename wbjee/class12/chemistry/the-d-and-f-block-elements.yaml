@@ -4,19 +4,13 @@ id: the-d-and-f-block-elements
 title: The d-and f-Block Elements
 placeholder: true
 topics:
-  - title: Transition Metals
-    subtopics:
-      - General introduction, electronic configuration, occurrence and characteristics,
-        general trends in properties of first-row transition metals - ionic radii, ionisation
-        enthalpy, oxidation states, colour, catalytic and magnetic properties. Preparation
-        and properties of $K_2Cr_2O_7$ and $KMnO_4$
-  - title: Lanthanoids
-    subtopics:
-      - Electronic configuration, oxidation states, chemical reactivity, lanthanoid
-        contraction and its consequences, uses
-  - title: Actinoids
-    subtopics:
-      - Electronic configuration, oxidation states, comparison with lanthanoids, uses
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Transition Metals
+  subtopics:
+  - General introduction, electronic configuration, occurrence and characteristics, general trends in properties of first-row transition metals - ionic radii, ionisation enthalpy, oxidation states, colour, catalytic and magnetic properties. Preparation and properties of $K_2Cr_2O_7$ and $KMnO_4$
+- title: Lanthanoids
+  subtopics:
+  - Electronic configuration, oxidation states, chemical reactivity, lanthanoid contraction and its consequences, uses
+- title: Actinoids
+  subtopics:
+  - Electronic configuration, oxidation states, comparison with lanthanoids, uses
+exclusions: []

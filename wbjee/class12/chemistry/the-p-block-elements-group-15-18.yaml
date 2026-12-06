@@ -4,31 +4,19 @@ id: the-p-block-elements-group-15-18
 title: The p-Block Elements (Group 15-18)
 placeholder: true
 topics:
-  - title: p-Block Elements
-    subtopics:
-      - General introduction to p-block elements, electronic configuration, occurrence,
-        variation in properties, oxidation states, and trends in chemical reactivity
-  - title: Group 15
-    subtopics:
-      - Electronic configuration, occurrence, oxidation states. Structure and reaction
-        of $NH_3, HNO_3, NC1_3$, oxides of nitrogen (structures only). Phosphorus allotropic
-        forms (white and red), phosphine, phosphorus halides ($PCl_3$ and $PCl_5$) and
-        oxoacids (elementary idea)
-  - title: Group 16
-    subtopics:
-      - Electronic configuration, occurrence, oxidation states. Oxygen - classification
-        of oxides, preparation and properties of ozone. Sulphur - allotropic forms (rhombic
-        and monoclinic), oxides, oxoacids and peracids of Sulphur
-  - title: Group 17
-    subtopics:
-      - Electronic configuration, oxidation states, occurrence, trends in physical and
-        chemical properties. Compounds of halogen - preparation, structure and uses
-        of oxides, oxoacids of halogens, interhalogen compounds. Elementary idea of
-        pseudohalogens and polyhalides
-  - title: Group 18
-    subtopics:
-      - Electronic configuration, occurrence, and uses of noble gases. Preparation,
-        structure and chemical reactions of $XeO_2, XeO_3, XeF_2, XeF_4, XeF_6, XeOF_2$
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: p-Block Elements
+  subtopics:
+  - General introduction to p-block elements, electronic configuration, occurrence, variation in properties, oxidation states, and trends in chemical reactivity
+- title: Group 15
+  subtopics:
+  - Electronic configuration, occurrence, oxidation states. Structure and reaction of $NH_3, HNO_3, NC1_3$, oxides of nitrogen (structures only). Phosphorus allotropic forms (white and red), phosphine, phosphorus halides ($PCl_3$ and $PCl_5$) and oxoacids (elementary idea)
+- title: Group 16
+  subtopics:
+  - Electronic configuration, occurrence, oxidation states. Oxygen - classification of oxides, preparation and properties of ozone. Sulphur - allotropic forms (rhombic and monoclinic), oxides, oxoacids and peracids of Sulphur
+- title: Group 17
+  subtopics:
+  - Electronic configuration, oxidation states, occurrence, trends in physical and chemical properties. Compounds of halogen - preparation, structure and uses of oxides, oxoacids of halogens, interhalogen compounds. Elementary idea of pseudohalogens and polyhalides
+- title: Group 18
+  subtopics:
+  - Electronic configuration, occurrence, and uses of noble gases. Preparation, structure and chemical reactions of $XeO_2, XeO_3, XeF_2, XeF_4, XeF_6, XeOF_2$
+exclusions: []

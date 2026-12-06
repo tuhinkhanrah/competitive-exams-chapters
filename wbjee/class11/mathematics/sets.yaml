@@ -4,10 +4,11 @@ id: sets
 title: Sets
 placeholder: false
 topics:
-    - title: Sets
-      subtopics:
-        - Set concepts, types, subsets and power sets
-        - Complement, union, intersection, difference and symmetric difference
-        - Venn diagrams and De Morgan's laws
-        - Inclusion-exclusion formula for up to three sets
-        - Cartesian products of sets
+- title: Sets
+  subtopics:
+  - Set concepts, types, subsets and power sets
+  - Complement, union, intersection, difference and symmetric difference
+  - Venn diagrams and De Morgan's laws
+  - Inclusion-exclusion formula for up to three sets
+  - Cartesian products of sets
+exclusions: []

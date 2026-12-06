@@ -4,7 +4,8 @@ id: statistics
 title: Statistics
 placeholder: false
 topics:
-    - title: Statistics
-      subtopics:
-        - Mean, variance and standard deviation
-        - Frequency distributions and measures of dispersion
+- title: Statistics
+  subtopics:
+  - Mean, variance and standard deviation
+  - Frequency distributions and measures of dispersion
+exclusions: []

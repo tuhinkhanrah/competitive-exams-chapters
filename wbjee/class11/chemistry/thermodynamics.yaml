@@ -4,18 +4,9 @@ id: thermodynamics
 title: Thermodynamics
 placeholder: true
 topics:
-  - title: Chemical Thermodynamics
-    subtopics:
-      - Concepts of system (types of system), surroundings. Work, heat, energy, extensive
-        and intensive properties, state function, Zeroth law of thermodynamics and definition
-        of temperature
-      - First law of thermodynamics - internal energy change ($\Delta U$) and enthalpy
-        change ($\Delta H$), Enthalpy of bond dissociation, combustion, formation, atomization,
-        ionization, solution and sublimation. Transformation of state. Hess's law of
-        constant heat summation, Born-Haber Cycle and its application
-      - Second law of thermodynamics, introduction of entropy as a state function, Gibbs
-        free energy change for spontaneous and non-spontaneous processes, criteria for
-        equilibrium
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Chemical Thermodynamics
+  subtopics:
+  - Concepts of system (types of system), surroundings. Work, heat, energy, extensive and intensive properties, state function, Zeroth law of thermodynamics and definition of temperature
+  - First law of thermodynamics - internal energy change ($\Delta U$) and enthalpy change ($\Delta H$), Enthalpy of bond dissociation, combustion, formation, atomization, ionization, solution and sublimation. Transformation of state. Hess's law of constant heat summation, Born-Haber Cycle and its application
+  - Second law of thermodynamics, introduction of entropy as a state function, Gibbs free energy change for spontaneous and non-spontaneous processes, criteria for equilibrium
+exclusions: []

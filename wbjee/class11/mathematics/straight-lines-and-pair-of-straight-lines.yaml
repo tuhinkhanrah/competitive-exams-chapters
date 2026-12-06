@@ -4,12 +4,13 @@ id: straight-lines-and-pair-of-straight-lines
 title: Straight Lines and Pair of Straight Lines
 placeholder: false
 topics:
-    - title: Coordinates and straight lines
-      subtopics:
-        - Distance, section formula, triangle area and collinearity of three points
-        - Polar coordinates and conversion to and from Cartesian coordinates
-        - Parallel translation of axes; locus and geometric locus problems
-        - Slope and equations of lines in different forms
-        - Parallel and perpendicular conditions, angles and point-to-line distance
-        - Distance between parallel lines and lines through the intersection of two lines
-        - Equations of angle bisectors
+- title: Coordinates and straight lines
+  subtopics:
+  - Distance, section formula, triangle area and collinearity of three points
+  - Polar coordinates and conversion to and from Cartesian coordinates
+  - Parallel translation of axes; locus and geometric locus problems
+  - Slope and equations of lines in different forms
+  - Parallel and perpendicular conditions, angles and point-to-line distance
+  - Distance between parallel lines and lines through the intersection of two lines
+  - Equations of angle bisectors
+exclusions: []

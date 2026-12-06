@@ -4,7 +4,8 @@ id: trigonometric-functions
 title: Trigonometric Functions
 placeholder: false
 topics:
-    - title: Trigonometric functions
-      subtopics:
-        - Trigonometric ratios and functions
-        - Trigonometric identities and their use
+- title: Trigonometric functions
+  subtopics:
+  - Trigonometric ratios and functions
+  - Trigonometric identities and their use
+exclusions: []

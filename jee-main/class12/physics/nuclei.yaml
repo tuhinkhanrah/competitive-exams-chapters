@@ -4,11 +4,7 @@ id: nuclei
 title: Nuclei
 placeholder: true
 topics:
-  - title: Nuclei
-    subtopics:
-      - Composition and size of nucleus, atomic masses, mass-energy relation, mass defect,
-        binding energy per nucleon and its variation with mass number, nuclear fission
-        and fusion
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Nuclei
+  subtopics:
+  - Composition and size of nucleus, atomic masses, mass-energy relation, mass defect, binding energy per nucleon and its variation with mass number, nuclear fission and fusion
+exclusions: []

@@ -4,9 +4,10 @@ id: matrices
 title: Matrices
 placeholder: false
 topics:
-    - title: Matrices
-      subtopics:
-        - Rectangular arrays, equality, addition, scalar multiplication and matrix products
-        - Transpose and elementary row and column transformations
-        - Diagonal, symmetric and skew-symmetric matrices and their properties
-        - Determinants, adjoint, inverse and properties of matrix operations
+- title: Matrices
+  subtopics:
+  - Rectangular arrays, equality, addition, scalar multiplication and matrix products
+  - Transpose and elementary row and column transformations
+  - Diagonal, symmetric and skew-symmetric matrices and their properties
+  - Determinants, adjoint, inverse and properties of matrix operations
+exclusions: []

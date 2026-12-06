@@ -4,6 +4,7 @@ id: applications-of-integrals
 title: Applications of Integrals
 placeholder: false
 topics:
-    - title: Applications of integral calculus
-      subtopics:
-        - Areas bounded by simple curves
+- title: Applications of integral calculus
+  subtopics:
+  - Areas bounded by simple curves
+exclusions: []

@@ -4,12 +4,9 @@ id: dual-nature-of-radiation-and-matter
 title: Dual Nature of Radiation and Matter
 placeholder: true
 topics:
-  - title: Particle Nature of Light and Matter Waves
-    subtopics:
-      - 'Particle nature of light & wave-particle dualism: Photoelectric effect, Hertz
-        and Lenard''s observations'
-      - Einstein's photoelectric equation. Matter waves
-      - wave nature of particles, De Broglie relation and its simple applications
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Particle Nature of Light and Matter Waves
+  subtopics:
+  - 'Particle nature of light & wave-particle dualism: Photoelectric effect, Hertz and Lenard''s observations'
+  - Einstein's photoelectric equation. Matter waves
+  - wave nature of particles, De Broglie relation and its simple applications
+exclusions: []

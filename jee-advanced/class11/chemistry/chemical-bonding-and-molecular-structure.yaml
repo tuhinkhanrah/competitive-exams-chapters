@@ -4,15 +4,12 @@ id: chemical-bonding-and-molecular-structure
 title: Chemical Bonding and Molecular Structure
 placeholder: true
 topics:
-  - title: Chemical Bonding and Molecular Structure
-    subtopics:
-      - Orbital overlap and covalent bond
-      - Hybridisation involving $s, p$ and $d$ orbitals only
-      - Molecular orbital energy diagrams for homonuclear diatomic species (up to $\text{Ne}_2$)
-      - Hydrogen bond
-      - Polarity in molecules, dipole moment
-      - VSEPR model and shapes of molecules (linear, angular, triangular, square planar,
-        pyramidal, square pyramidal, trigonal bipyramidal, tetrahedral and octahedral)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Chemical Bonding and Molecular Structure
+  subtopics:
+  - Orbital overlap and covalent bond
+  - Hybridisation involving $s, p$ and $d$ orbitals only
+  - Molecular orbital energy diagrams for homonuclear diatomic species (up to $\text{Ne}_2$)
+  - Hydrogen bond
+  - Polarity in molecules, dipole moment
+  - VSEPR model and shapes of molecules (linear, angular, triangular, square planar, pyramidal, square pyramidal, trigonal bipyramidal, tetrahedral and octahedral)
+exclusions: []

@@ -4,7 +4,8 @@ id: binomial-theorem
 title: Binomial Theorem
 placeholder: false
 topics:
-    - title: Binomial theorem
-      subtopics:
-        - Binomial theorem for a positive integral index
-        - Properties of binomial coefficients
+- title: Binomial theorem
+  subtopics:
+  - Binomial theorem for a positive integral index
+  - Properties of binomial coefficients
+exclusions: []

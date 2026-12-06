@@ -4,9 +4,7 @@ id: motion-in-a-plane
 title: Motion in a Plane
 placeholder: true
 topics:
-  - title: Motion in a Plane
-    subtopics:
-      - Projectile motion, uniform circular motion
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Motion in a Plane
+  subtopics:
+  - Projectile motion, uniform circular motion
+exclusions: []

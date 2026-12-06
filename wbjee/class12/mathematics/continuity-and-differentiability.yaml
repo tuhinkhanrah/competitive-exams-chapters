@@ -4,9 +4,10 @@ id: continuity-and-differentiability
 title: Continuity and Differentiability
 placeholder: false
 topics:
-    - title: Differential calculus and theorems
-      subtopics:
-        - Continuity, differentiability, derivatives and chain rule
-        - Concept of differential and its applications; second derivatives
-        - Rolle's theorem and Lagrange's mean value theorem (statements), geometric interpretations and elementary applications
-        - L'Hospital's rule (statement) and applications
+- title: Differential calculus and theorems
+  subtopics:
+  - Continuity, differentiability, derivatives and chain rule
+  - Concept of differential and its applications; second derivatives
+  - Rolle's theorem and Lagrange's mean value theorem (statements), geometric interpretations and elementary applications
+  - L'Hospital's rule (statement) and applications
+exclusions: []

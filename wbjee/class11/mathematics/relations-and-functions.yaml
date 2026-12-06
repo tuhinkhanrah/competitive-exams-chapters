@@ -4,8 +4,9 @@ id: relations-and-functions
 title: Relations and Functions
 placeholder: false
 topics:
-    - title: Relations and mappings
-      subtopics:
-        - Domain, codomain and range of relations and mappings
-        - Injective, surjective and bijective mappings
-        - Composition and inverse of mappings
+- title: Relations and mappings
+  subtopics:
+  - Domain, codomain and range of relations and mappings
+  - Injective, surjective and bijective mappings
+  - Composition and inverse of mappings
+exclusions: []

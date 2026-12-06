@@ -4,8 +4,9 @@ id: sequences-and-series
 title: Sequences and Series
 placeholder: false
 topics:
-    - title: Arithmetic and geometric progressions
-      subtopics:
-        - Arithmetic progression and geometric progression
-        - Insertion of arithmetic means and geometric means between two numbers
-        - Relation between the arithmetic mean and geometric mean
+- title: Arithmetic and geometric progressions
+  subtopics:
+  - Arithmetic progression and geometric progression
+  - Insertion of arithmetic means and geometric means between two numbers
+  - Relation between the arithmetic mean and geometric mean
+exclusions: []

@@ -4,9 +4,10 @@ id: complex-numbers
 title: Complex Numbers
 placeholder: false
 topics:
-    - title: Complex numbers
-      subtopics:
-        - Ordered-pair definition, algebra and Argand-plane representation
-        - Conjugate, modulus, amplitude and triangle inequality
-        - Square roots of complex numbers and cube roots of unity
-        - De Moivre's theorem (statement) and elementary applications
+- title: Complex numbers
+  subtopics:
+  - Ordered-pair definition, algebra and Argand-plane representation
+  - Conjugate, modulus, amplitude and triangle inequality
+  - Square roots of complex numbers and cube roots of unity
+  - De Moivre's theorem (statement) and elementary applications
+exclusions: []

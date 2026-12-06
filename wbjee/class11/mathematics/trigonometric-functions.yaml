@@ -4,9 +4,10 @@ id: trigonometric-functions
 title: Trigonometric Functions
 placeholder: false
 topics:
-    - title: Trigonometric functions
-      subtopics:
-        - Trigonometric functions and their domains and ranges
-        - Compound-angle, addition and subtraction formulae
-        - Multiple- and submultiple-angle formulae
-        - General solutions of trigonometric equations
+- title: Trigonometric functions
+  subtopics:
+  - Trigonometric functions and their domains and ranges
+  - Compound-angle, addition and subtraction formulae
+  - Multiple- and submultiple-angle formulae
+  - General solutions of trigonometric equations
+exclusions: []

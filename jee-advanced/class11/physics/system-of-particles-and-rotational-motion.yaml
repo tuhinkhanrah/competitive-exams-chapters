@@ -4,22 +4,19 @@ id: system-of-particles-and-rotational-motion
 title: System of Particles and Rotational Motion
 placeholder: true
 topics:
-  - title: System of Particles
-    subtopics:
-      - Centre of mass and its motion
-      - Impulse
-      - Elastic and inelastic collisions
-  - title: Rigid Body Dynamics
-    subtopics:
-      - Moment of inertia, parallel and perpendicular axes theorems, moment of inertia
-        of uniform bodies with simple geometrical shapes
-      - Angular momentum
-      - Torque
-      - Conservation of angular momentum
-      - Dynamics of rigid bodies with fixed axis of rotation
-      - Rolling without slipping of rings, cylinders and spheres
-      - Equilibrium of rigid bodies
-      - Collision of point masses with rigid bodies
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: System of Particles
+  subtopics:
+  - Centre of mass and its motion
+  - Impulse
+  - Elastic and inelastic collisions
+- title: Rigid Body Dynamics
+  subtopics:
+  - Moment of inertia, parallel and perpendicular axes theorems, moment of inertia of uniform bodies with simple geometrical shapes
+  - Angular momentum
+  - Torque
+  - Conservation of angular momentum
+  - Dynamics of rigid bodies with fixed axis of rotation
+  - Rolling without slipping of rings, cylinders and spheres
+  - Equilibrium of rigid bodies
+  - Collision of point masses with rigid bodies
+exclusions: []

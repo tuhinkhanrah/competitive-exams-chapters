@@ -4,23 +4,19 @@ id: aldehydes-ketones-and-carboxylic-acids
 title: Aldehydes, Ketones and Carboxylic Acids
 placeholder: true
 topics:
-  - title: Aldehydes and Ketones
-    subtopics:
-      - 'Preparation of: aldehydes and ketones from acid chlorides and nitriles'
-      - aldehydes from esters
-      - benzaldehyde from toluene and benzene
-      - 'Reactions: oxidation, reduction, oxime and hydrazone formation'
-      - Aldol condensation, Cannizzaro reaction
-      - Haloform reaction
-      - Nucleophilic addition reaction with $\text{RMgX}$, $\text{NaHSO}_3$, $\text{HCN}$,
-        alcohol, amine
-  - title: Carboxylic Acids
-    subtopics:
-      - Physical properties
-      - 'Preparation: from nitriles, Grignard reagents, hydrolysis of esters and amides'
-      - Preparation of benzoic acid from alkylbenzenes
-      - 'Reactions: reduction, halogenation, formation of esters, acid chlorides and
-        amides'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Aldehydes and Ketones
+  subtopics:
+  - 'Preparation of: aldehydes and ketones from acid chlorides and nitriles'
+  - aldehydes from esters
+  - benzaldehyde from toluene and benzene
+  - 'Reactions: oxidation, reduction, oxime and hydrazone formation'
+  - Aldol condensation, Cannizzaro reaction
+  - Haloform reaction
+  - Nucleophilic addition reaction with $\text{RMgX}$, $\text{NaHSO}_3$, $\text{HCN}$, alcohol, amine
+- title: Carboxylic Acids
+  subtopics:
+  - Physical properties
+  - 'Preparation: from nitriles, Grignard reagents, hydrolysis of esters and amides'
+  - Preparation of benzoic acid from alkylbenzenes
+  - 'Reactions: reduction, halogenation, formation of esters, acid chlorides and amides'
+exclusions: []

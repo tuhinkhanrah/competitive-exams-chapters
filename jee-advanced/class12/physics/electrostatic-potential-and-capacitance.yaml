@@ -4,16 +4,13 @@ id: electrostatic-potential-and-capacitance
 title: Electrostatic Potential and Capacitance
 placeholder: true
 topics:
-  - title: Electrostatics
-    subtopics:
-      - Electric field and potential
-      - Electrical potential energy of a system of point charges and of electrical dipoles
-        in a uniform electrostatic field
-  - title: Capacitance
-    subtopics:
-      - Parallel plate capacitor with and without dielectrics
-      - Capacitors in series and parallel
-      - Energy stored in a capacitor
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electrostatics
+  subtopics:
+  - Electric field and potential
+  - Electrical potential energy of a system of point charges and of electrical dipoles in a uniform electrostatic field
+- title: Capacitance
+  subtopics:
+  - Parallel plate capacitor with and without dielectrics
+  - Capacitors in series and parallel
+  - Energy stored in a capacitor
+exclusions: []

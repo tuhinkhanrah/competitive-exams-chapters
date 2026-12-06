@@ -4,12 +4,9 @@ id: thermodynamics
 title: Thermodynamics
 placeholder: true
 topics:
-  - title: Thermodynamics
-    subtopics:
-      - Thermal equilibrium and concept of temperature, Zeroth law of thermodynamics
-      - Heat, work, and internal energy. First law of thermodynamics, isothermal and
-        adiabatic processes
-      - 'Second law of thermodynamics: reversible and irreversible processes'
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Thermodynamics
+  subtopics:
+  - Thermal equilibrium and concept of temperature, Zeroth law of thermodynamics
+  - Heat, work, and internal energy. First law of thermodynamics, isothermal and adiabatic processes
+  - 'Second law of thermodynamics: reversible and irreversible processes'
+exclusions: []

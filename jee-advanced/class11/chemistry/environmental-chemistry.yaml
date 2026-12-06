@@ -4,14 +4,12 @@ id: environmental-chemistry
 title: Environmental Chemistry
 placeholder: true
 topics:
-  - title: Environmental Chemistry
-    subtopics:
-      - Atmospheric pollution
-      - water pollution
-      - soil pollution
-      - industrial waste
-      - strategies to control environmental pollution
-      - green chemistry
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Environmental Chemistry
+  subtopics:
+  - Atmospheric pollution
+  - water pollution
+  - soil pollution
+  - industrial waste
+  - strategies to control environmental pollution
+  - green chemistry
+exclusions: []

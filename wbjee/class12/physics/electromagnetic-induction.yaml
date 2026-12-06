@@ -4,11 +4,7 @@ id: electromagnetic-induction
 title: Electromagnetic Induction
 placeholder: true
 topics:
-  - title: Electromagnetic Induction
-    subtopics:
-      - Concept of magnetic flux. Faraday's laws, induced emf and current, Lenz's law,
-        and Eddy current. Concept of self and mutual inductance, self-inductance of
-        a solenoid and mutual inductance of two coaxial solenoids (qualitative ideas)
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Electromagnetic Induction
+  subtopics:
+  - Concept of magnetic flux. Faraday's laws, induced emf and current, Lenz's law, and Eddy current. Concept of self and mutual inductance, self-inductance of a solenoid and mutual inductance of two coaxial solenoids (qualitative ideas)
+exclusions: []

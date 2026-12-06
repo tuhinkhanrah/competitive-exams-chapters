@@ -4,13 +4,11 @@ id: current-electricity
 title: Current Electricity
 placeholder: true
 topics:
-  - title: Current Electricity
-    subtopics:
-      - Electric current
-      - Ohm's law
-      - Series and parallel arrangements of resistances and cells
-      - Kirchhoff's laws and simple applications
-      - Heating effect of current
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Current Electricity
+  subtopics:
+  - Electric current
+  - Ohm's law
+  - Series and parallel arrangements of resistances and cells
+  - Kirchhoff's laws and simple applications
+  - Heating effect of current
+exclusions: []

@@ -4,23 +4,21 @@ id: biomolecules
 title: Biomolecules
 placeholder: true
 topics:
-  - title: Carbohydrates
-    subtopics:
-      - Classification
-      - Mono- and di-saccharides (glucose and sucrose)
-      - Oxidation
-      - Reduction
-      - Glycoside formation and hydrolysis of disaccharides (sucrose, maltose, lactose)
-      - Anomers
-  - title: Proteins
-    subtopics:
-      - Amino acids
-      - Peptide linkage
-      - Structure of peptides (primary and secondary)
-      - Types of proteins (fibrous and globular)
-  - title: Nucleic Acids
-    subtopics:
-      - Chemical composition and structure of DNA and RNA
-exclusions:
-- Production course chapter title only; topics and official syllabus coverage require
-  review.
+- title: Carbohydrates
+  subtopics:
+  - Classification
+  - Mono- and di-saccharides (glucose and sucrose)
+  - Oxidation
+  - Reduction
+  - Glycoside formation and hydrolysis of disaccharides (sucrose, maltose, lactose)
+  - Anomers
+- title: Proteins
+  subtopics:
+  - Amino acids
+  - Peptide linkage
+  - Structure of peptides (primary and secondary)
+  - Types of proteins (fibrous and globular)
+- title: Nucleic Acids
+  subtopics:
+  - Chemical composition and structure of DNA and RNA
+exclusions: []

@@ -4,9 +4,10 @@ id: differential-equations
 title: Differential Equations
 placeholder: false
 topics:
-    - title: Ordinary differential equations
-      subtopics:
-        - Order and degree of an ordinary differential equation
-        - Solutions by separation of variables
-        - Homogeneous differential equations
-        - Linear first-order equations dy/dx + p(x)y = q(x)
+- title: Ordinary differential equations
+  subtopics:
+  - Order and degree of an ordinary differential equation
+  - Solutions by separation of variables
+  - Homogeneous differential equations
+  - Linear first-order equations dy/dx + p(x)y = q(x)
+exclusions: []
