@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: classification-of-elements-and-periodicity-in-properties
 title: Classification of Elements and Periodicity in Properties
-placeholder: true
+placeholder: false
 topics:
 - title: Classification of Elements and Periodicity in Properties
   subtopics:

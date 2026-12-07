@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: atoms
 title: Atoms
-placeholder: true
+placeholder: false
 topics:
 - title: Modern Physics
   subtopics:

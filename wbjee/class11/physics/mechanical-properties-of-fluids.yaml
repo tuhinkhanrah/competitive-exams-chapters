@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: mechanical-properties-of-fluids
 title: Mechanical Properties of Fluids
-placeholder: true
+placeholder: false
 topics:
 - title: Fluid Pressure
   subtopics:

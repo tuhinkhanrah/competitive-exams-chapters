@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: thermodynamics
 title: Thermodynamics
-placeholder: true
+placeholder: false
 topics:
 - title: Thermal Physics
   subtopics:

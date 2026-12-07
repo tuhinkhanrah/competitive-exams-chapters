@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: nuclei
 title: Nuclei
-placeholder: true
+placeholder: false
 topics:
 - title: Nuclear Physics
   subtopics:

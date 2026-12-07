@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: current-electricity
 title: Current Electricity
-placeholder: true
+placeholder: false
 topics:
 - title: Current Electricity
   subtopics:

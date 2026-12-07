@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-solid-state
 title: The Solid State
-placeholder: true
+placeholder: false
 topics:
 - title: Solid State
   subtopics:

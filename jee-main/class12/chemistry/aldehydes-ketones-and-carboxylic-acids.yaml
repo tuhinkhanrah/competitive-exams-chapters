@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: aldehydes-ketones-and-carboxylic-acids
 title: Aldehydes, Ketones and Carboxylic Acids
-placeholder: true
+placeholder: false
 topics:
 - title: ORGANIC COMPOUNDS CONTAINING OXYGEN
   subtopics:

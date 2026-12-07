@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: experimental-skills
 title: Experimental Skills
-placeholder: true
+placeholder: false
 topics:
 - title: Experimental Skills
   subtopics:

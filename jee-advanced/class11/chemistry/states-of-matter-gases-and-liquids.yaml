@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: states-of-matter-gases-and-liquids
 title: 'States of Matter: Gases and Liquids'
-placeholder: true
+placeholder: false
 topics:
 - title: Gases
   subtopics:

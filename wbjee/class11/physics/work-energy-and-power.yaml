@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: work-energy-and-power
 title: Work, Energy and Power
-placeholder: true
+placeholder: false
 topics:
 - title: Work, Power, Energy
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: practical-organic-chemistry
 title: Practical Organic Chemistry
-placeholder: true
+placeholder: false
 topics:
 - title: Groups I to V
   subtopics:

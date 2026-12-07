@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: structure-of-atom
 title: Structure of Atom
-placeholder: true
+placeholder: false
 topics:
 - title: ATOMIC STRUCTURE
   subtopics:

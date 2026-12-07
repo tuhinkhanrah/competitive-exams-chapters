@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: mechanical-properties-of-solids
 title: Mechanical Properties of Solids
-placeholder: true
+placeholder: false
 topics:
 - title: Elasticity
   subtopics:

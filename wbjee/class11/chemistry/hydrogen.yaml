@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: hydrogen
 title: Hydrogen
-placeholder: true
+placeholder: false
 topics:
 - title: Hydrides
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-d-and-f-block-elements
 title: The d-and f-Block Elements
-placeholder: true
+placeholder: false
 topics:
 - title: Transition Metals
   subtopics:

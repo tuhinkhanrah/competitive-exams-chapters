@@ -57,7 +57,7 @@ The collected subject syllabus references are organized under
 - [Physics](./syllabus-references/physics-syllabus.md)
 
 Use the exam-specific official syllabus prompts in
-[`academic-content-pipeline/prompts/generator/syllabus`](../academic-content-pipeline/prompts/generator/syllabus)
+[`academic-content-pipeline/prompts/exams/syllabus`](../academic-content-pipeline/prompts/exams/syllabus)
 as the authority for exam coverage. Use the collected subject references to
 guide chapter boundaries, names, and topic grouping; do not include reference
 topics that are outside the applicable official syllabus.
@@ -78,10 +78,9 @@ WBJEE Class 11 also has a `Mathematical Induction` chapter because the official
 syllabus includes it, although it is absent from the collected Mathematics
 reference.
 
-Treat these YAMLs as syllabus compilations that still need review against the
-relevant official prompt and reference before content generation. Physics and
-Chemistry chapter files remain marked as placeholders until that review is
-complete.
+These YAMLs are reviewed syllabus compilations. Updating a placeholder flag
+changes the source-file checksum even when the syllabus text is unchanged, so
+existing generated-artifact provenance may be reported as stale.
 
 The [pipeline](../academic-content-pipeline/README.md#shared-chapter-sources-and-offline-index)
 normalizes these inputs to Markdown for the existing generators. It derives

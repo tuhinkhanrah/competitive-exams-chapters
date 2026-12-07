@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: kinetic-theory-of-gases
 title: Kinetic Theory of Gases
-placeholder: true
+placeholder: false
 topics:
 - title: Kinetic Theory of Gases
   subtopics:

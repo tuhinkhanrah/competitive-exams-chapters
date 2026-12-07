@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-p-block-elements
 title: The p-Block Elements
-placeholder: true
+placeholder: false
 topics:
 - title: p-Block Elements
   subtopics:

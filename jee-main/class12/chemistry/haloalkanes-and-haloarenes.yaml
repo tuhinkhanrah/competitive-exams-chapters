@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: haloalkanes-and-haloarenes
 title: Haloalkanes and Haloarenes
-placeholder: true
+placeholder: false
 topics:
 - title: ORGANIC COMPOUNDS CONTAINING HALOGENS
   subtopics:

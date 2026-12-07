@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: some-basic-concepts-of-chemistry
 title: Some Basic Concepts of Chemistry
-placeholder: true
+placeholder: false
 topics:
 - title: General Topics
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-bonding-and-molecular-structure
 title: Chemical Bonding and Molecular Structure
-placeholder: true
+placeholder: false
 topics:
 - title: Chemical Bonding and Molecular Structure
   subtopics:

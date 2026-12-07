@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: principles-related-to-practical-chemistry
 title: Principles Related to Practical Chemistry
-placeholder: true
+placeholder: false
 topics:
 - title: PRINCIPLES RELATED TO PRACTICAL CHEMISTRY
   subtopics:

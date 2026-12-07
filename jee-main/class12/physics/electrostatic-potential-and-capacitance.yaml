@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: electrostatic-potential-and-capacitance
 title: Electrostatic Potential and Capacitance
-placeholder: true
+placeholder: false
 topics:
 - title: Electric Potential
   subtopics:

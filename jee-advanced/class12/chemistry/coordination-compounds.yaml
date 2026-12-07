@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: coordination-compounds
 title: Coordination Compounds
-placeholder: true
+placeholder: false
 topics:
 - title: Coordination Compounds
   subtopics:

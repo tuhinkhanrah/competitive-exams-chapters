@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: motion-in-a-plane
 title: Motion in a Plane
-placeholder: true
+placeholder: false
 topics:
 - title: Kinematics
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemical-kinetics
 title: Chemical Kinetics
-placeholder: true
+placeholder: false
 topics:
 - title: Chemical Kinetics
   subtopics:

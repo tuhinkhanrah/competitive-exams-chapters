@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: units-and-measurements
 title: Units and Measurements
-placeholder: true
+placeholder: false
 topics:
 - title: Physical World, Measurements, Units & Dimensions
   subtopics:

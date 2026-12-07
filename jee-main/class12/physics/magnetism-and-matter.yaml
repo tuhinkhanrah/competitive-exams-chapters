@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: magnetism-and-matter
 title: Magnetism and Matter
-placeholder: true
+placeholder: false
 topics:
 - title: Magnetism
   subtopics:

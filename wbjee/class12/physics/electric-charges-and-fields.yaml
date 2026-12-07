@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: electric-charges-and-fields
 title: Electric Charges and Fields
-placeholder: true
+placeholder: false
 topics:
 - title: Electrostatics
   subtopics:

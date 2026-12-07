@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: general-principles-and-processes-of-isolation-of-elements
 title: General Principles And Processes Of Isolation Of Elements
-placeholder: true
+placeholder: false
 topics:
 - title: Isolation of Metals
   subtopics:

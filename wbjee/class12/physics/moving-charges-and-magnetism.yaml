@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: moving-charges-and-magnetism
 title: Moving Charges and Magnetism
-placeholder: true
+placeholder: false
 topics:
 - title: Magnetic Effect of Current and Magnetism
   subtopics:

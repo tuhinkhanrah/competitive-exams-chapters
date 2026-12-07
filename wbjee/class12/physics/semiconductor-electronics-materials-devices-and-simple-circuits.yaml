@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: semiconductor-electronics-materials-devices-and-simple-circuits
 title: 'Semiconductor Electronics: Materials, Devices And Simple Circuits'
-placeholder: true
+placeholder: false
 topics:
 - title: Solid State Electronics
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: dual-nature-of-radiation-and-matter
 title: Dual Nature of Radiation and Matter
-placeholder: true
+placeholder: false
 topics:
 - title: Modern Physics
   subtopics:

@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: qualitative-and-quantitative-analysis
 title: Qualitative and Quantitative Analysis
-placeholder: true
+placeholder: false
 topics:
 - title: Qualitative and Quantitative Analysis
   subtopics:

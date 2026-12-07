@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: motion-in-a-straight-line
 title: Motion in a Straight Line
-placeholder: true
+placeholder: false
 topics:
 - title: Motion in a Straight Line
   subtopics:

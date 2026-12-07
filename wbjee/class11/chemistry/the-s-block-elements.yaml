@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: the-s-block-elements
 title: The s-Block Elements
-placeholder: true
+placeholder: false
 topics:
 - title: s-Block Elements (Group 1 and Group 2 Elements)
   subtopics:

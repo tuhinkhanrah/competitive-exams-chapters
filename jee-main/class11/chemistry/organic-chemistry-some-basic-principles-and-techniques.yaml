@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: organic-chemistry-some-basic-principles-and-techniques
 title: Organic Chemistry – Some Basic Principles and Techniques
-placeholder: true
+placeholder: false
 topics:
 - title: Purification Methods
   subtopics:

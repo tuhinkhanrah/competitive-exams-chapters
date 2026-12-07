@@ -2,7 +2,7 @@ schema_version: 1
 document_type: chapter-syllabus
 id: chemistry-in-everyday-life
 title: Chemistry in Everyday Life
-placeholder: true
+placeholder: false
 topics:
 - title: Chemistry in Everyday Life
   subtopics:
